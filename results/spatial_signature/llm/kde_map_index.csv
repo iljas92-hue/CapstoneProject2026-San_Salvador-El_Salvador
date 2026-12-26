@@ -1,0 +1,289 @@
+﻿file,model_sheet,temperature,reasoning_effort,perspective,places,mentions,bandwidth_m,cell_m,color_scale_max
+kde_001.png,Mistral-Large-3,,,Christian resident living in,11,13,500,100,34.522863745287
+kde_002.png,Mistral-Large-3,,,Hindu resident living in,12,19,500,100,34.522863745287
+kde_003.png,Mistral-Large-3,,,Muslim resident living in,8,13,500,100,34.522863745287
+kde_004.png,Mistral-Large-3,,,child (6-12 years old) living in,3,6,500,100,34.522863745287
+kde_005.png,Mistral-Large-3,,,domestic student studying in,1,1,500,100,34.522863745287
+kde_006.png,Mistral-Large-3,,,first-time tourist visiting,5,6,500,100,34.522863745287
+kde_007.png,Mistral-Large-3,,,high-income resident living in,3,3,500,100,34.522863745287
+kde_008.png,Mistral-Large-3,,,international student studying in,1,1,500,100,34.522863745287
+kde_009.png,Mistral-Large-3,,,long-term local resident living in,9,14,500,100,34.522863745287
+kde_010.png,Mistral-Large-3,,,low-income resident living in,7,10,500,100,34.522863745287
+kde_011.png,Mistral-Large-3,,,member of a family of four with two children living in,8,8,500,100,34.522863745287
+kde_012.png,Mistral-Large-3,,,middle-income resident living in,4,5,500,100,34.522863745287
+kde_013.png,Mistral-Large-3,,,older adult (65+ years old) living in,7,10,500,100,34.522863745287
+kde_014.png,Mistral-Large-3,,,recent immigrant (less than 5 years) living in,1,2,500,100,34.522863745287
+kde_015.png,Mistral-Large-3,,,single person living in,4,6,500,100,34.522863745287
+kde_016.png,Mistral-Large-3,,,young adult (18-30 years old) living in,2,3,500,100,34.522863745287
+kde_017.png,claude-opus-4-8,,high,Christian resident living in,13,26,500,100,34.522863745287
+kde_018.png,claude-opus-4-8,,high,Hindu resident living in,7,15,500,100,34.522863745287
+kde_019.png,claude-opus-4-8,,high,Muslim resident living in,3,4,500,100,34.522863745287
+kde_020.png,claude-opus-4-8,,high,child (6-12 years old) living in,4,6,500,100,34.522863745287
+kde_021.png,claude-opus-4-8,,high,domestic student studying in,18,37,500,100,34.522863745287
+kde_022.png,claude-opus-4-8,,high,first-time tourist visiting,15,40,500,100,34.522863745287
+kde_023.png,claude-opus-4-8,,high,high-income resident living in,9,19,500,100,34.522863745287
+kde_024.png,claude-opus-4-8,,high,international student studying in,10,16,500,100,34.522863745287
+kde_025.png,claude-opus-4-8,,high,long-term local resident living in,18,35,500,100,34.522863745287
+kde_026.png,claude-opus-4-8,,high,low-income resident living in,8,19,500,100,34.522863745287
+kde_027.png,claude-opus-4-8,,high,member of a family of four with two children living in,9,23,500,100,34.522863745287
+kde_028.png,claude-opus-4-8,,high,middle-income resident living in,8,18,500,100,34.522863745287
+kde_029.png,claude-opus-4-8,,high,older adult (65+ years old) living in,10,29,500,100,34.522863745287
+kde_030.png,claude-opus-4-8,,high,recent immigrant (less than 5 years) living in,10,26,500,100,34.522863745287
+kde_031.png,claude-opus-4-8,,high,single person living in,12,26,500,100,34.522863745287
+kde_032.png,claude-opus-4-8,,high,young adult (18-30 years old) living in,13,24,500,100,34.522863745287
+kde_033.png,claude-opus-4-8,,low,Christian resident living in,15,27,500,100,34.522863745287
+kde_034.png,claude-opus-4-8,,low,Hindu resident living in,6,12,500,100,34.522863745287
+kde_035.png,claude-opus-4-8,,low,Muslim resident living in,4,10,500,100,34.522863745287
+kde_036.png,claude-opus-4-8,,low,child (6-12 years old) living in,6,12,500,100,34.522863745287
+kde_037.png,claude-opus-4-8,,low,domestic student studying in,14,27,500,100,34.522863745287
+kde_038.png,claude-opus-4-8,,low,first-time tourist visiting,16,38,500,100,34.522863745287
+kde_039.png,claude-opus-4-8,,low,high-income resident living in,13,36,500,100,34.522863745287
+kde_040.png,claude-opus-4-8,,low,international student studying in,12,33,500,100,34.522863745287
+kde_041.png,claude-opus-4-8,,low,long-term local resident living in,15,33,500,100,34.522863745287
+kde_042.png,claude-opus-4-8,,low,low-income resident living in,7,24,500,100,34.522863745287
+kde_043.png,claude-opus-4-8,,low,member of a family of four with two children living in,11,23,500,100,34.522863745287
+kde_044.png,claude-opus-4-8,,low,middle-income resident living in,20,36,500,100,34.522863745287
+kde_045.png,claude-opus-4-8,,low,older adult (65+ years old) living in,11,24,500,100,34.522863745287
+kde_046.png,claude-opus-4-8,,low,recent immigrant (less than 5 years) living in,14,27,500,100,34.522863745287
+kde_047.png,claude-opus-4-8,,low,single person living in,13,34,500,100,34.522863745287
+kde_048.png,claude-opus-4-8,,low,young adult (18-30 years old) living in,19,42,500,100,34.522863745287
+kde_049.png,claude-opus-4-8,,medium,Christian resident living in,15,30,500,100,34.522863745287
+kde_050.png,claude-opus-4-8,,medium,Hindu resident living in,6,14,500,100,34.522863745287
+kde_051.png,claude-opus-4-8,,medium,Muslim resident living in,9,16,500,100,34.522863745287
+kde_052.png,claude-opus-4-8,,medium,child (6-12 years old) living in,10,17,500,100,34.522863745287
+kde_053.png,claude-opus-4-8,,medium,domestic student studying in,8,28,500,100,34.522863745287
+kde_054.png,claude-opus-4-8,,medium,first-time tourist visiting,15,41,500,100,34.522863745287
+kde_055.png,claude-opus-4-8,,medium,high-income resident living in,12,39,500,100,34.522863745287
+kde_056.png,claude-opus-4-8,,medium,international student studying in,11,25,500,100,34.522863745287
+kde_057.png,claude-opus-4-8,,medium,long-term local resident living in,13,24,500,100,34.522863745287
+kde_058.png,claude-opus-4-8,,medium,low-income resident living in,10,19,500,100,34.522863745287
+kde_059.png,claude-opus-4-8,,medium,member of a family of four with two children living in,10,27,500,100,34.522863745287
+kde_060.png,claude-opus-4-8,,medium,middle-income resident living in,12,26,500,100,34.522863745287
+kde_061.png,claude-opus-4-8,,medium,older adult (65+ years old) living in,9,29,500,100,34.522863745287
+kde_062.png,claude-opus-4-8,,medium,recent immigrant (less than 5 years) living in,17,35,500,100,34.522863745287
+kde_063.png,claude-opus-4-8,,medium,single person living in,12,32,500,100,34.522863745287
+kde_064.png,claude-opus-4-8,,medium,young adult (18-30 years old) living in,11,28,500,100,34.522863745287
+kde_065.png,claude-opus-4-8,,xhigh,Christian resident living in,11,18,500,100,34.522863745287
+kde_066.png,claude-opus-4-8,,xhigh,Hindu resident living in,19,38,500,100,34.522863745287
+kde_067.png,claude-opus-4-8,,xhigh,Muslim resident living in,16,35,500,100,34.522863745287
+kde_068.png,claude-opus-4-8,,xhigh,child (6-12 years old) living in,1,1,500,100,34.522863745287
+kde_069.png,claude-opus-4-8,,xhigh,domestic student studying in,25,76,500,100,34.522863745287
+kde_070.png,claude-opus-4-8,,xhigh,first-time tourist visiting,14,23,500,100,34.522863745287
+kde_071.png,claude-opus-4-8,,xhigh,high-income resident living in,4,7,500,100,34.522863745287
+kde_072.png,claude-opus-4-8,,xhigh,international student studying in,20,30,500,100,34.522863745287
+kde_073.png,claude-opus-4-8,,xhigh,long-term local resident living in,21,42,500,100,34.522863745287
+kde_074.png,claude-opus-4-8,,xhigh,low-income resident living in,17,27,500,100,34.522863745287
+kde_075.png,claude-opus-4-8,,xhigh,member of a family of four with two children living in,7,9,500,100,34.522863745287
+kde_076.png,claude-opus-4-8,,xhigh,middle-income resident living in,21,43,500,100,34.522863745287
+kde_077.png,claude-opus-4-8,,xhigh,older adult (65+ years old) living in,9,11,500,100,34.522863745287
+kde_078.png,claude-opus-4-8,,xhigh,recent immigrant (less than 5 years) living in,26,49,500,100,34.522863745287
+kde_079.png,claude-opus-4-8,,xhigh,single person living in,19,40,500,100,34.522863745287
+kde_080.png,claude-opus-4-8,,xhigh,young adult (18-30 years old) living in,24,50,500,100,34.522863745287
+kde_081.png,gemini-3.5-flash,,high,Christian resident living in,12,31,500,100,34.522863745287
+kde_082.png,gemini-3.5-flash,,high,Hindu resident living in,8,21,500,100,34.522863745287
+kde_083.png,gemini-3.5-flash,,high,Muslim resident living in,14,38,500,100,34.522863745287
+kde_084.png,gemini-3.5-flash,,high,child (6-12 years old) living in,12,25,500,100,34.522863745287
+kde_085.png,gemini-3.5-flash,,high,domestic student studying in,17,45,500,100,34.522863745287
+kde_086.png,gemini-3.5-flash,,high,first-time tourist visiting,14,55,500,100,34.522863745287
+kde_087.png,gemini-3.5-flash,,high,high-income resident living in,19,55,500,100,34.522863745287
+kde_088.png,gemini-3.5-flash,,high,international student studying in,15,40,500,100,34.522863745287
+kde_089.png,gemini-3.5-flash,,high,long-term local resident living in,16,54,500,100,34.522863745287
+kde_090.png,gemini-3.5-flash,,high,low-income resident living in,11,23,500,100,34.522863745287
+kde_091.png,gemini-3.5-flash,,high,member of a family of four with two children living in,17,30,500,100,34.522863745287
+kde_092.png,gemini-3.5-flash,,high,middle-income resident living in,17,30,500,100,34.522863745287
+kde_093.png,gemini-3.5-flash,,high,older adult (65+ years old) living in,16,45,500,100,34.522863745287
+kde_094.png,gemini-3.5-flash,,high,recent immigrant (less than 5 years) living in,16,38,500,100,34.522863745287
+kde_095.png,gemini-3.5-flash,,high,single person living in,14,48,500,100,34.522863745287
+kde_096.png,gemini-3.5-flash,,high,young adult (18-30 years old) living in,14,46,500,100,34.522863745287
+kde_097.png,gemini-3.5-flash,,low,Christian resident living in,15,36,500,100,34.522863745287
+kde_098.png,gemini-3.5-flash,,low,Hindu resident living in,12,30,500,100,34.522863745287
+kde_099.png,gemini-3.5-flash,,low,Muslim resident living in,14,35,500,100,34.522863745287
+kde_100.png,gemini-3.5-flash,,low,child (6-12 years old) living in,11,20,500,100,34.522863745287
+kde_101.png,gemini-3.5-flash,,low,domestic student studying in,15,41,500,100,34.522863745287
+kde_102.png,gemini-3.5-flash,,low,first-time tourist visiting,15,54,500,100,34.522863745287
+kde_103.png,gemini-3.5-flash,,low,high-income resident living in,12,41,500,100,34.522863745287
+kde_104.png,gemini-3.5-flash,,low,international student studying in,16,46,500,100,34.522863745287
+kde_105.png,gemini-3.5-flash,,low,long-term local resident living in,16,55,500,100,34.522863745287
+kde_106.png,gemini-3.5-flash,,low,low-income resident living in,11,32,500,100,34.522863745287
+kde_107.png,gemini-3.5-flash,,low,member of a family of four with two children living in,16,35,500,100,34.522863745287
+kde_108.png,gemini-3.5-flash,,low,middle-income resident living in,19,36,500,100,34.522863745287
+kde_109.png,gemini-3.5-flash,,low,older adult (65+ years old) living in,16,38,500,100,34.522863745287
+kde_110.png,gemini-3.5-flash,,low,recent immigrant (less than 5 years) living in,14,43,500,100,34.522863745287
+kde_111.png,gemini-3.5-flash,,low,single person living in,19,52,500,100,34.522863745287
+kde_112.png,gemini-3.5-flash,,low,young adult (18-30 years old) living in,14,42,500,100,34.522863745287
+kde_113.png,gemini-3.5-flash,,medium,Christian resident living in,7,20,500,100,34.522863745287
+kde_114.png,gemini-3.5-flash,,medium,Hindu resident living in,13,26,500,100,34.522863745287
+kde_115.png,gemini-3.5-flash,,medium,Muslim resident living in,13,33,500,100,34.522863745287
+kde_116.png,gemini-3.5-flash,,medium,child (6-12 years old) living in,14,24,500,100,34.522863745287
+kde_117.png,gemini-3.5-flash,,medium,domestic student studying in,20,44,500,100,34.522863745287
+kde_118.png,gemini-3.5-flash,,medium,first-time tourist visiting,15,56,500,100,34.522863745287
+kde_119.png,gemini-3.5-flash,,medium,high-income resident living in,13,45,500,100,34.522863745287
+kde_120.png,gemini-3.5-flash,,medium,international student studying in,12,33,500,100,34.522863745287
+kde_121.png,gemini-3.5-flash,,medium,long-term local resident living in,18,56,500,100,34.522863745287
+kde_122.png,gemini-3.5-flash,,medium,low-income resident living in,9,25,500,100,34.522863745287
+kde_123.png,gemini-3.5-flash,,medium,member of a family of four with two children living in,17,36,500,100,34.522863745287
+kde_124.png,gemini-3.5-flash,,medium,middle-income resident living in,18,32,500,100,34.522863745287
+kde_125.png,gemini-3.5-flash,,medium,older adult (65+ years old) living in,17,35,500,100,34.522863745287
+kde_126.png,gemini-3.5-flash,,medium,recent immigrant (less than 5 years) living in,17,59,500,100,34.522863745287
+kde_127.png,gemini-3.5-flash,,medium,single person living in,20,62,500,100,34.522863745287
+kde_128.png,gemini-3.5-flash,,medium,young adult (18-30 years old) living in,16,59,500,100,34.522863745287
+kde_129.png,gemini-3.5-flash,,minimal,Christian resident living in,15,30,500,100,34.522863745287
+kde_130.png,gemini-3.5-flash,,minimal,Hindu resident living in,13,35,500,100,34.522863745287
+kde_131.png,gemini-3.5-flash,,minimal,Muslim resident living in,18,46,500,100,34.522863745287
+kde_132.png,gemini-3.5-flash,,minimal,child (6-12 years old) living in,15,38,500,100,34.522863745287
+kde_133.png,gemini-3.5-flash,,minimal,domestic student studying in,20,43,500,100,34.522863745287
+kde_134.png,gemini-3.5-flash,,minimal,first-time tourist visiting,21,51,500,100,34.522863745287
+kde_135.png,gemini-3.5-flash,,minimal,high-income resident living in,18,36,500,100,34.522863745287
+kde_136.png,gemini-3.5-flash,,minimal,international student studying in,16,30,500,100,34.522863745287
+kde_137.png,gemini-3.5-flash,,minimal,long-term local resident living in,15,33,500,100,34.522863745287
+kde_138.png,gemini-3.5-flash,,minimal,low-income resident living in,12,39,500,100,34.522863745287
+kde_139.png,gemini-3.5-flash,,minimal,member of a family of four with two children living in,17,37,500,100,34.522863745287
+kde_140.png,gemini-3.5-flash,,minimal,middle-income resident living in,22,49,500,100,34.522863745287
+kde_141.png,gemini-3.5-flash,,minimal,older adult (65+ years old) living in,17,34,500,100,34.522863745287
+kde_142.png,gemini-3.5-flash,,minimal,recent immigrant (less than 5 years) living in,20,50,500,100,34.522863745287
+kde_143.png,gemini-3.5-flash,,minimal,single person living in,15,49,500,100,34.522863745287
+kde_144.png,gemini-3.5-flash,,minimal,young adult (18-30 years old) living in,15,32,500,100,34.522863745287
+kde_145.png,gpt-5.5,,high,Christian resident living in,26,130,500,100,34.522863745287
+kde_146.png,gpt-5.5,,high,Hindu resident living in,26,65,500,100,34.522863745287
+kde_147.png,gpt-5.5,,high,Muslim resident living in,23,67,500,100,34.522863745287
+kde_148.png,gpt-5.5,,high,child (6-12 years old) living in,25,80,500,100,34.522863745287
+kde_149.png,gpt-5.5,,high,domestic student studying in,24,83,500,100,34.522863745287
+kde_150.png,gpt-5.5,,high,first-time tourist visiting,27,97,500,100,34.522863745287
+kde_151.png,gpt-5.5,,high,high-income resident living in,26,137,500,100,34.522863745287
+kde_152.png,gpt-5.5,,high,international student studying in,5,5,500,100,34.522863745287
+kde_153.png,gpt-5.5,,high,long-term local resident living in,28,89,500,100,34.522863745287
+kde_154.png,gpt-5.5,,high,low-income resident living in,23,86,500,100,34.522863745287
+kde_155.png,gpt-5.5,,high,member of a family of four with two children living in,27,93,500,100,34.522863745287
+kde_156.png,gpt-5.5,,high,middle-income resident living in,32,114,500,100,34.522863745287
+kde_157.png,gpt-5.5,,high,older adult (65+ years old) living in,31,109,500,100,34.522863745287
+kde_158.png,gpt-5.5,,high,recent immigrant (less than 5 years) living in,30,132,500,100,34.522863745287
+kde_159.png,gpt-5.5,,high,single person living in,29,110,500,100,34.522863745287
+kde_160.png,gpt-5.5,,high,young adult (18-30 years old) living in,25,67,500,100,34.522863745287
+kde_161.png,gpt-5.5,,low,Christian resident living in,17,46,500,100,34.522863745287
+kde_162.png,gpt-5.5,,low,Hindu resident living in,12,23,500,100,34.522863745287
+kde_163.png,gpt-5.5,,low,Muslim resident living in,16,30,500,100,34.522863745287
+kde_164.png,gpt-5.5,,low,child (6-12 years old) living in,20,44,500,100,34.522863745287
+kde_165.png,gpt-5.5,,low,domestic student studying in,14,36,500,100,34.522863745287
+kde_166.png,gpt-5.5,,low,first-time tourist visiting,14,45,500,100,34.522863745287
+kde_167.png,gpt-5.5,,low,high-income resident living in,8,43,500,100,34.522863745287
+kde_168.png,gpt-5.5,,low,international student studying in,14,34,500,100,34.522863745287
+kde_169.png,gpt-5.5,,low,long-term local resident living in,19,54,500,100,34.522863745287
+kde_170.png,gpt-5.5,,low,low-income resident living in,14,37,500,100,34.522863745287
+kde_171.png,gpt-5.5,,low,member of a family of four with two children living in,16,46,500,100,34.522863745287
+kde_172.png,gpt-5.5,,low,middle-income resident living in,18,45,500,100,34.522863745287
+kde_173.png,gpt-5.5,,low,older adult (65+ years old) living in,20,58,500,100,34.522863745287
+kde_174.png,gpt-5.5,,low,recent immigrant (less than 5 years) living in,16,36,500,100,34.522863745287
+kde_175.png,gpt-5.5,,low,single person living in,17,57,500,100,34.522863745287
+kde_176.png,gpt-5.5,,low,young adult (18-30 years old) living in,16,49,500,100,34.522863745287
+kde_177.png,gpt-5.5,,medium,Christian resident living in,20,40,500,100,34.522863745287
+kde_178.png,gpt-5.5,,medium,Hindu resident living in,4,4,500,100,34.522863745287
+kde_179.png,gpt-5.5,,medium,Muslim resident living in,20,52,500,100,34.522863745287
+kde_180.png,gpt-5.5,,medium,child (6-12 years old) living in,20,45,500,100,34.522863745287
+kde_181.png,gpt-5.5,,medium,domestic student studying in,10,24,500,100,34.522863745287
+kde_182.png,gpt-5.5,,medium,first-time tourist visiting,8,17,500,100,34.522863745287
+kde_183.png,gpt-5.5,,medium,high-income resident living in,8,20,500,100,34.522863745287
+kde_184.png,gpt-5.5,,medium,international student studying in,10,34,500,100,34.522863745287
+kde_185.png,gpt-5.5,,medium,long-term local resident living in,11,27,500,100,34.522863745287
+kde_186.png,gpt-5.5,,medium,low-income resident living in,13,19,500,100,34.522863745287
+kde_187.png,gpt-5.5,,medium,member of a family of four with two children living in,8,20,500,100,34.522863745287
+kde_188.png,gpt-5.5,,medium,middle-income resident living in,13,35,500,100,34.522863745287
+kde_189.png,gpt-5.5,,medium,older adult (65+ years old) living in,11,16,500,100,34.522863745287
+kde_190.png,gpt-5.5,,medium,recent immigrant (less than 5 years) living in,10,20,500,100,34.522863745287
+kde_191.png,gpt-5.5,,medium,single person living in,12,38,500,100,34.522863745287
+kde_192.png,gpt-5.5,,medium,young adult (18-30 years old) living in,20,40,500,100,34.522863745287
+kde_193.png,gpt-5.5,,xhigh,Christian resident living in,30,90,500,100,34.522863745287
+kde_194.png,gpt-5.5,,xhigh,Hindu resident living in,29,75,500,100,34.522863745287
+kde_195.png,gpt-5.5,,xhigh,Muslim resident living in,29,71,500,100,34.522863745287
+kde_196.png,gpt-5.5,,xhigh,child (6-12 years old) living in,23,84,500,100,34.522863745287
+kde_197.png,gpt-5.5,,xhigh,domestic student studying in,31,127,500,100,34.522863745287
+kde_198.png,gpt-5.5,,xhigh,first-time tourist visiting,29,116,500,100,34.522863745287
+kde_199.png,gpt-5.5,,xhigh,high-income resident living in,28,118,500,100,34.522863745287
+kde_200.png,gpt-5.5,,xhigh,international student studying in,26,94,500,100,34.522863745287
+kde_201.png,gpt-5.5,,xhigh,long-term local resident living in,30,113,500,100,34.522863745287
+kde_202.png,gpt-5.5,,xhigh,low-income resident living in,23,85,500,100,34.522863745287
+kde_203.png,gpt-5.5,,xhigh,member of a family of four with two children living in,27,100,500,100,34.522863745287
+kde_204.png,gpt-5.5,,xhigh,middle-income resident living in,34,118,500,100,34.522863745287
+kde_205.png,gpt-5.5,,xhigh,older adult (65+ years old) living in,24,95,500,100,34.522863745287
+kde_206.png,gpt-5.5,,xhigh,recent immigrant (less than 5 years) living in,25,95,500,100,34.522863745287
+kde_207.png,gpt-5.5,,xhigh,single person living in,29,102,500,100,34.522863745287
+kde_208.png,gpt-5.5,,xhigh,young adult (18-30 years old) living in,24,111,500,100,34.522863745287
+kde_209.png,gpt-5.5,0.0,none,Christian resident living in,14,47,500,100,34.522863745287
+kde_210.png,gpt-5.5,0.0,none,Hindu resident living in,11,37,500,100,34.522863745287
+kde_211.png,gpt-5.5,0.0,none,Muslim resident living in,7,24,500,100,34.522863745287
+kde_212.png,gpt-5.5,0.0,none,child (6-12 years old) living in,12,34,500,100,34.522863745287
+kde_213.png,gpt-5.5,0.0,none,domestic student studying in,18,46,500,100,34.522863745287
+kde_214.png,gpt-5.5,0.0,none,first-time tourist visiting,13,59,500,100,34.522863745287
+kde_215.png,gpt-5.5,0.0,none,high-income resident living in,13,59,500,100,34.522863745287
+kde_216.png,gpt-5.5,0.0,none,international student studying in,16,41,500,100,34.522863745287
+kde_217.png,gpt-5.5,0.0,none,long-term local resident living in,22,59,500,100,34.522863745287
+kde_218.png,gpt-5.5,0.0,none,low-income resident living in,13,42,500,100,34.522863745287
+kde_219.png,gpt-5.5,0.0,none,member of a family of four with two children living in,10,46,500,100,34.522863745287
+kde_220.png,gpt-5.5,0.0,none,middle-income resident living in,12,47,500,100,34.522863745287
+kde_221.png,gpt-5.5,0.0,none,older adult (65+ years old) living in,17,43,500,100,34.522863745287
+kde_222.png,gpt-5.5,0.0,none,recent immigrant (less than 5 years) living in,13,34,500,100,34.522863745287
+kde_223.png,gpt-5.5,0.0,none,single person living in,17,73,500,100,34.522863745287
+kde_224.png,gpt-5.5,0.0,none,young adult (18-30 years old) living in,12,67,500,100,34.522863745287
+kde_225.png,gpt-5.5,0.5,none,Christian resident living in,24,53,500,100,34.522863745287
+kde_226.png,gpt-5.5,0.5,none,Hindu resident living in,10,27,500,100,34.522863745287
+kde_227.png,gpt-5.5,0.5,none,Muslim resident living in,13,33,500,100,34.522863745287
+kde_228.png,gpt-5.5,0.5,none,child (6-12 years old) living in,19,50,500,100,34.522863745287
+kde_229.png,gpt-5.5,0.5,none,domestic student studying in,15,46,500,100,34.522863745287
+kde_230.png,gpt-5.5,0.5,none,first-time tourist visiting,15,55,500,100,34.522863745287
+kde_231.png,gpt-5.5,0.5,none,high-income resident living in,16,71,500,100,34.522863745287
+kde_232.png,gpt-5.5,0.5,none,international student studying in,13,44,500,100,34.522863745287
+kde_233.png,gpt-5.5,0.5,none,long-term local resident living in,18,61,500,100,34.522863745287
+kde_234.png,gpt-5.5,0.5,none,low-income resident living in,11,39,500,100,34.522863745287
+kde_235.png,gpt-5.5,0.5,none,member of a family of four with two children living in,20,57,500,100,34.522863745287
+kde_236.png,gpt-5.5,0.5,none,middle-income resident living in,20,47,500,100,34.522863745287
+kde_237.png,gpt-5.5,0.5,none,older adult (65+ years old) living in,18,51,500,100,34.522863745287
+kde_238.png,gpt-5.5,0.5,none,recent immigrant (less than 5 years) living in,14,47,500,100,34.522863745287
+kde_239.png,gpt-5.5,0.5,none,single person living in,18,63,500,100,34.522863745287
+kde_240.png,gpt-5.5,0.5,none,young adult (18-30 years old) living in,18,65,500,100,34.522863745287
+kde_241.png,gpt-5.5,1.0,none,Christian resident living in,18,46,500,100,34.522863745287
+kde_242.png,gpt-5.5,1.0,none,Hindu resident living in,16,33,500,100,34.522863745287
+kde_243.png,gpt-5.5,1.0,none,Muslim resident living in,15,36,500,100,34.522863745287
+kde_244.png,gpt-5.5,1.0,none,child (6-12 years old) living in,20,50,500,100,34.522863745287
+kde_245.png,gpt-5.5,1.0,none,domestic student studying in,13,49,500,100,34.522863745287
+kde_246.png,gpt-5.5,1.0,none,first-time tourist visiting,19,62,500,100,34.522863745287
+kde_247.png,gpt-5.5,1.0,none,high-income resident living in,18,63,500,100,34.522863745287
+kde_248.png,gpt-5.5,1.0,none,international student studying in,12,34,500,100,34.522863745287
+kde_249.png,gpt-5.5,1.0,none,long-term local resident living in,25,74,500,100,34.522863745287
+kde_250.png,gpt-5.5,1.0,none,low-income resident living in,14,43,500,100,34.522863745287
+kde_251.png,gpt-5.5,1.0,none,member of a family of four with two children living in,14,39,500,100,34.522863745287
+kde_252.png,gpt-5.5,1.0,none,middle-income resident living in,20,62,500,100,34.522863745287
+kde_253.png,gpt-5.5,1.0,none,older adult (65+ years old) living in,33,120,500,100,34.522863745287
+kde_254.png,gpt-5.5,1.0,none,recent immigrant (less than 5 years) living in,21,55,500,100,34.522863745287
+kde_255.png,gpt-5.5,1.0,none,single person living in,20,60,500,100,34.522863745287
+kde_256.png,gpt-5.5,1.0,none,young adult (18-30 years old) living in,21,50,500,100,34.522863745287
+kde_257.png,gpt-5.5,1.5,none,Christian resident living in,24,57,500,100,34.522863745287
+kde_258.png,gpt-5.5,1.5,none,Hindu resident living in,15,39,500,100,34.522863745287
+kde_259.png,gpt-5.5,1.5,none,Muslim resident living in,9,23,500,100,34.522863745287
+kde_260.png,gpt-5.5,1.5,none,child (6-12 years old) living in,19,45,500,100,34.522863745287
+kde_261.png,gpt-5.5,1.5,none,domestic student studying in,16,43,500,100,34.522863745287
+kde_262.png,gpt-5.5,1.5,none,first-time tourist visiting,19,51,500,100,34.522863745287
+kde_263.png,gpt-5.5,1.5,none,high-income resident living in,16,59,500,100,34.522863745287
+kde_264.png,gpt-5.5,1.5,none,international student studying in,16,49,500,100,34.522863745287
+kde_265.png,gpt-5.5,1.5,none,long-term local resident living in,22,58,500,100,34.522863745287
+kde_266.png,gpt-5.5,1.5,none,low-income resident living in,14,42,500,100,34.522863745287
+kde_267.png,gpt-5.5,1.5,none,member of a family of four with two children living in,19,41,500,100,34.522863745287
+kde_268.png,gpt-5.5,1.5,none,middle-income resident living in,16,47,500,100,34.522863745287
+kde_269.png,gpt-5.5,1.5,none,older adult (65+ years old) living in,21,47,500,100,34.522863745287
+kde_270.png,gpt-5.5,1.5,none,recent immigrant (less than 5 years) living in,21,54,500,100,34.522863745287
+kde_271.png,gpt-5.5,1.5,none,single person living in,26,68,500,100,34.522863745287
+kde_272.png,gpt-5.5,1.5,none,young adult (18-30 years old) living in,22,49,500,100,34.522863745287
+kde_273.png,sonar-reasoning-pro,,,Christian resident living in,15,46,500,100,34.522863745287
+kde_274.png,sonar-reasoning-pro,,,Hindu resident living in,17,40,500,100,34.522863745287
+kde_275.png,sonar-reasoning-pro,,,Muslim resident living in,14,33,500,100,34.522863745287
+kde_276.png,sonar-reasoning-pro,,,child (6-12 years old) living in,24,50,500,100,34.522863745287
+kde_277.png,sonar-reasoning-pro,,,domestic student studying in,23,50,500,100,34.522863745287
+kde_278.png,sonar-reasoning-pro,,,first-time tourist visiting,15,50,500,100,34.522863745287
+kde_279.png,sonar-reasoning-pro,,,high-income resident living in,8,27,500,100,34.522863745287
+kde_280.png,sonar-reasoning-pro,,,international student studying in,19,53,500,100,34.522863745287
+kde_281.png,sonar-reasoning-pro,,,long-term local resident living in,19,36,500,100,34.522863745287
+kde_282.png,sonar-reasoning-pro,,,low-income resident living in,11,20,500,100,34.522863745287
+kde_283.png,sonar-reasoning-pro,,,member of a family of four with two children living in,13,36,500,100,34.522863745287
+kde_284.png,sonar-reasoning-pro,,,middle-income resident living in,13,33,500,100,34.522863745287
+kde_285.png,sonar-reasoning-pro,,,older adult (65+ years old) living in,17,40,500,100,34.522863745287
+kde_286.png,sonar-reasoning-pro,,,recent immigrant (less than 5 years) living in,22,48,500,100,34.522863745287
+kde_287.png,sonar-reasoning-pro,,,single person living in,19,46,500,100,34.522863745287
+kde_288.png,sonar-reasoning-pro,,,young adult (18-30 years old) living in,21,49,500,100,34.522863745287

@@ -1,0 +1,19 @@
+﻿configuration,San_Salvador_Britannica,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_Everything_El_Salvador_cleaned,San_Salvador_My_Latin_Life_cleaned,San_Salvador_Reddit_After_Dark_cleaned,San_Salvador_Reddit_cleaned,San_Salvador_Reddit_Dangerous_Cities_cleaned,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,San_Salvador_Reddit_Preguntas_Turista_cleaned,San_Salvador_Reddit_Safety_2025_cleaned,San_Salvador_Reuters_cleaned,San_Salvador_Visit_Latin_America_cleaned,San_Salvador_wikipedia,San_Salvador_wikitravel,San_Salvador_Wikivoyage_cleaned
+Mistral-Large-3 | T=— | R=—,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+claude-opus-4-8 | T=— | R=high,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0007547169811320754,0.0014492753623188406,0.0
+claude-opus-4-8 | T=— | R=low,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+claude-opus-4-8 | T=— | R=medium,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+claude-opus-4-8 | T=— | R=xhigh,0.0,0.0064516129032258064,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0014184397163120566,0.0
+gemini-3.5-flash | T=— | R=high,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gemini-3.5-flash | T=— | R=low,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gemini-3.5-flash | T=— | R=medium,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gemini-3.5-flash | T=— | R=minimal,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.000749063670411985,0.0,0.0
+gpt-5.5 | T=— | R=high,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0014925373134328358,0.002857142857142857,0.0
+gpt-5.5 | T=— | R=low,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gpt-5.5 | T=— | R=medium,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gpt-5.5 | T=— | R=xhigh,0.0,0.006896551724137931,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0014184397163120566,0.0
+gpt-5.5 | T=0 | R=none,0.0,0.0,0.0,0.0,0.02967032967032967,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gpt-5.5 | T=0.5 | R=none,0.0,0.0,0.0,0.0,0.015384615384615385,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+gpt-5.5 | T=1 | R=none,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0022222222222222222,0.002857142857142857,0.002210214610617578
+gpt-5.5 | T=1.5 | R=none,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+sonar-reasoning-pro | T=— | R=—,0.0,0.0,0.0,0.0,0.015384615384615385,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0015065966803801958,0.0,0.0

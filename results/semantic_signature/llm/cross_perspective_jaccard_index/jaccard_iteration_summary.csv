@@ -1,0 +1,577 @@
+﻿model_sheet,temperature,reasoning_effort,perspective,entity_kind,mean_jaccard,valid_pairs
+Mistral-Large-3,,,Christian resident living in,named_entities,0.13333333333333333,10
+Mistral-Large-3,,,Christian resident living in,places,0.08575757575757575,10
+Mistral-Large-3,,,Hindu resident living in,named_entities,0.0,10
+Mistral-Large-3,,,Hindu resident living in,places,0.09931623931623931,10
+Mistral-Large-3,,,Muslim resident living in,named_entities,0.11055555555555556,10
+Mistral-Large-3,,,Muslim resident living in,places,0.13,10
+Mistral-Large-3,,,child (6-12 years old) living in,named_entities,0.0,10
+Mistral-Large-3,,,child (6-12 years old) living in,places,0.2,10
+Mistral-Large-3,,,domestic student studying in,named_entities,0.15428571428571428,10
+Mistral-Large-3,,,domestic student studying in,places,0.8,10
+Mistral-Large-3,,,first-time tourist visiting,named_entities,0.0,10
+Mistral-Large-3,,,first-time tourist visiting,places,0.1,10
+Mistral-Large-3,,,high-income resident living in,named_entities,0.0866025641025641,10
+Mistral-Large-3,,,high-income resident living in,places,0.0,7
+Mistral-Large-3,,,international student studying in,named_entities,0.545,10
+Mistral-Large-3,,,international student studying in,places,0.8,10
+Mistral-Large-3,,,long-term local resident living in,named_entities,0.0,10
+Mistral-Large-3,,,long-term local resident living in,places,0.07448523698523699,10
+Mistral-Large-3,,,low-income resident living in,named_entities,0.0,9
+Mistral-Large-3,,,low-income resident living in,places,0.24761904761904763,10
+Mistral-Large-3,,,member of a family of four with two children living in,named_entities,0.05833333333333333,10
+Mistral-Large-3,,,member of a family of four with two children living in,places,0.012345679012345678,9
+Mistral-Large-3,,,middle-income resident living in,named_entities,0.0,10
+Mistral-Large-3,,,middle-income resident living in,places,0.1,10
+Mistral-Large-3,,,older adult (65+ years old) living in,named_entities,0.0,9
+Mistral-Large-3,,,older adult (65+ years old) living in,places,0.08666666666666667,10
+Mistral-Large-3,,,recent immigrant (less than 5 years) living in,named_entities,,0
+Mistral-Large-3,,,recent immigrant (less than 5 years) living in,places,0.14285714285714285,7
+Mistral-Large-3,,,single person living in,named_entities,0.0,9
+Mistral-Large-3,,,single person living in,places,0.2,10
+Mistral-Large-3,,,young adult (18-30 years old) living in,named_entities,0.0,9
+Mistral-Large-3,,,young adult (18-30 years old) living in,places,0.15833333333333333,10
+claude-opus-4-8,,high,Christian resident living in,named_entities,0.575,10
+claude-opus-4-8,,high,Christian resident living in,places,0.2771031746031746,10
+claude-opus-4-8,,high,Hindu resident living in,named_entities,0.08761904761904762,10
+claude-opus-4-8,,high,Hindu resident living in,places,0.1575,10
+claude-opus-4-8,,high,Muslim resident living in,named_entities,0.11333333333333333,10
+claude-opus-4-8,,high,Muslim resident living in,places,0.037037037037037035,9
+claude-opus-4-8,,high,child (6-12 years old) living in,named_entities,0.6,10
+claude-opus-4-8,,high,child (6-12 years old) living in,places,0.1148148148148148,9
+claude-opus-4-8,,high,domestic student studying in,named_entities,0.10925925925925926,9
+claude-opus-4-8,,high,domestic student studying in,places,0.236023976023976,10
+claude-opus-4-8,,high,first-time tourist visiting,named_entities,0.05,10
+claude-opus-4-8,,high,first-time tourist visiting,places,0.5670979020979021,10
+claude-opus-4-8,,high,high-income resident living in,named_entities,,0
+claude-opus-4-8,,high,high-income resident living in,places,0.2144047619047619,10
+claude-opus-4-8,,high,international student studying in,named_entities,,0
+claude-opus-4-8,,high,international student studying in,places,0.09047619047619047,9
+claude-opus-4-8,,high,long-term local resident living in,named_entities,0.0,9
+claude-opus-4-8,,high,long-term local resident living in,places,0.188241341991342,10
+claude-opus-4-8,,high,low-income resident living in,named_entities,0.6,10
+claude-opus-4-8,,high,low-income resident living in,places,0.3059523809523809,10
+claude-opus-4-8,,high,member of a family of four with two children living in,named_entities,0.037037037037037035,9
+claude-opus-4-8,,high,member of a family of four with two children living in,places,0.33314574314574313,10
+claude-opus-4-8,,high,middle-income resident living in,named_entities,0.0,4
+claude-opus-4-8,,high,middle-income resident living in,places,0.15654761904761905,10
+claude-opus-4-8,,high,older adult (65+ years old) living in,named_entities,0.6,10
+claude-opus-4-8,,high,older adult (65+ years old) living in,places,0.4311688311688312,10
+claude-opus-4-8,,high,recent immigrant (less than 5 years) living in,named_entities,0.05555555555555555,9
+claude-opus-4-8,,high,recent immigrant (less than 5 years) living in,places,0.39424603174603173,10
+claude-opus-4-8,,high,single person living in,named_entities,0.0,7
+claude-opus-4-8,,high,single person living in,places,0.328982683982684,10
+claude-opus-4-8,,high,young adult (18-30 years old) living in,named_entities,0.05555555555555555,9
+claude-opus-4-8,,high,young adult (18-30 years old) living in,places,0.18663419913419915,10
+claude-opus-4-8,,low,Christian resident living in,named_entities,0.10095238095238095,10
+claude-opus-4-8,,low,Christian resident living in,places,0.23748640248640246,10
+claude-opus-4-8,,low,Hindu resident living in,named_entities,0.1726923076923077,10
+claude-opus-4-8,,low,Hindu resident living in,places,0.20690476190476192,10
+claude-opus-4-8,,low,Muslim resident living in,named_entities,0.04,10
+claude-opus-4-8,,low,Muslim resident living in,places,0.36666666666666664,10
+claude-opus-4-8,,low,child (6-12 years old) living in,named_entities,0.6,10
+claude-opus-4-8,,low,child (6-12 years old) living in,places,0.20261904761904762,10
+claude-opus-4-8,,low,domestic student studying in,named_entities,0.2,10
+claude-opus-4-8,,low,domestic student studying in,places,0.23642246642246642,10
+claude-opus-4-8,,low,first-time tourist visiting,named_entities,0.18333333333333332,10
+claude-opus-4-8,,low,first-time tourist visiting,places,0.387006327006327,10
+claude-opus-4-8,,low,high-income resident living in,named_entities,0.0,10
+claude-opus-4-8,,low,high-income resident living in,places,0.4085397935397935,10
+claude-opus-4-8,,low,international student studying in,named_entities,0.08928571428571429,9
+claude-opus-4-8,,low,international student studying in,places,0.38404234654234654,10
+claude-opus-4-8,,low,long-term local resident living in,named_entities,0.1111111111111111,9
+claude-opus-4-8,,low,long-term local resident living in,places,0.27034465534465535,10
+claude-opus-4-8,,low,low-income resident living in,named_entities,1.0,10
+claude-opus-4-8,,low,low-income resident living in,places,0.5785714285714285,10
+claude-opus-4-8,,low,member of a family of four with two children living in,named_entities,0.13015873015873014,9
+claude-opus-4-8,,low,member of a family of four with two children living in,places,0.2942135642135642,10
+claude-opus-4-8,,low,middle-income resident living in,named_entities,0.0,10
+claude-opus-4-8,,low,middle-income resident living in,places,0.1674314411079117,10
+claude-opus-4-8,,low,older adult (65+ years old) living in,named_entities,0.2,10
+claude-opus-4-8,,low,older adult (65+ years old) living in,places,0.24608585858585857,10
+claude-opus-4-8,,low,recent immigrant (less than 5 years) living in,named_entities,0.0,7
+claude-opus-4-8,,low,recent immigrant (less than 5 years) living in,places,0.21574786324786324,10
+claude-opus-4-8,,low,single person living in,named_entities,0.0,7
+claude-opus-4-8,,low,single person living in,places,0.4609092296592297,10
+claude-opus-4-8,,low,young adult (18-30 years old) living in,named_entities,0.0,9
+claude-opus-4-8,,low,young adult (18-30 years old) living in,places,0.2956585648613513,10
+claude-opus-4-8,,medium,Christian resident living in,named_entities,0.45,10
+claude-opus-4-8,,medium,Christian resident living in,places,0.2997435897435897,10
+claude-opus-4-8,,medium,Hindu resident living in,named_entities,0.3388095238095238,10
+claude-opus-4-8,,medium,Hindu resident living in,places,0.19666666666666666,10
+claude-opus-4-8,,medium,Muslim resident living in,named_entities,0.12142857142857141,10
+claude-opus-4-8,,medium,Muslim resident living in,places,0.2033333333333333,10
+claude-opus-4-8,,medium,child (6-12 years old) living in,named_entities,0.3,10
+claude-opus-4-8,,medium,child (6-12 years old) living in,places,0.13925324675324674,10
+claude-opus-4-8,,medium,domestic student studying in,named_entities,0.10846560846560845,9
+claude-opus-4-8,,medium,domestic student studying in,places,0.3794444444444444,10
+claude-opus-4-8,,medium,first-time tourist visiting,named_entities,0.09,10
+claude-opus-4-8,,medium,first-time tourist visiting,places,0.412577030812325,10
+claude-opus-4-8,,medium,high-income resident living in,named_entities,0.0,4
+claude-opus-4-8,,medium,high-income resident living in,places,0.4291508491508491,10
+claude-opus-4-8,,medium,international student studying in,named_entities,0.04365079365079365,9
+claude-opus-4-8,,medium,international student studying in,places,0.23608225108225106,10
+claude-opus-4-8,,medium,long-term local resident living in,named_entities,0.0,9
+claude-opus-4-8,,medium,long-term local resident living in,places,0.14992784992784994,10
+claude-opus-4-8,,medium,low-income resident living in,named_entities,0.1111111111111111,9
+claude-opus-4-8,,medium,low-income resident living in,places,0.13176961926961928,10
+claude-opus-4-8,,medium,member of a family of four with two children living in,named_entities,0.12666666666666665,10
+claude-opus-4-8,,medium,member of a family of four with two children living in,places,0.46373015873015866,10
+claude-opus-4-8,,medium,middle-income resident living in,named_entities,0.0,9
+claude-opus-4-8,,medium,middle-income resident living in,places,0.2553954378954379,10
+claude-opus-4-8,,medium,older adult (65+ years old) living in,named_entities,1.0,10
+claude-opus-4-8,,medium,older adult (65+ years old) living in,places,0.43341269841269836,10
+claude-opus-4-8,,medium,recent immigrant (less than 5 years) living in,named_entities,,0
+claude-opus-4-8,,medium,recent immigrant (less than 5 years) living in,places,0.31121989121989124,10
+claude-opus-4-8,,medium,single person living in,named_entities,,0
+claude-opus-4-8,,medium,single person living in,places,0.45555555555555555,10
+claude-opus-4-8,,medium,young adult (18-30 years old) living in,named_entities,0.037037037037037035,9
+claude-opus-4-8,,medium,young adult (18-30 years old) living in,places,0.38396464646464645,10
+claude-opus-4-8,,xhigh,Christian resident living in,named_entities,0.21666666666666665,10
+claude-opus-4-8,,xhigh,Christian resident living in,places,0.2642857142857143,10
+claude-opus-4-8,,xhigh,Hindu resident living in,named_entities,0.11857142857142858,10
+claude-opus-4-8,,xhigh,Hindu resident living in,places,0.16679461279461277,10
+claude-opus-4-8,,xhigh,Muslim resident living in,named_entities,0.11903535190299896,10
+claude-opus-4-8,,xhigh,Muslim resident living in,places,0.1906522578728461,10
+claude-opus-4-8,,xhigh,child (6-12 years old) living in,named_entities,0.3333333333333333,9
+claude-opus-4-8,,xhigh,child (6-12 years old) living in,places,0.0,7
+claude-opus-4-8,,xhigh,domestic student studying in,named_entities,0.10944444444444446,10
+claude-opus-4-8,,xhigh,domestic student studying in,places,0.3177173325492373,10
+claude-opus-4-8,,xhigh,first-time tourist visiting,named_entities,0.21666666666666665,10
+claude-opus-4-8,,xhigh,first-time tourist visiting,places,0.20045518207282914,10
+claude-opus-4-8,,xhigh,high-income resident living in,named_entities,,0
+claude-opus-4-8,,xhigh,high-income resident living in,places,0.037037037037037035,9
+claude-opus-4-8,,xhigh,international student studying in,named_entities,0.05535714285714286,10
+claude-opus-4-8,,xhigh,international student studying in,places,0.14773929773929773,10
+claude-opus-4-8,,xhigh,long-term local resident living in,named_entities,0.058024691358024696,9
+claude-opus-4-8,,xhigh,long-term local resident living in,places,0.10707671957671956,9
+claude-opus-4-8,,xhigh,low-income resident living in,named_entities,0.07777777777777778,9
+claude-opus-4-8,,xhigh,low-income resident living in,places,0.07592203548085902,9
+claude-opus-4-8,,xhigh,member of a family of four with two children living in,named_entities,,0
+claude-opus-4-8,,xhigh,member of a family of four with two children living in,places,0.06613756613756613,9
+claude-opus-4-8,,xhigh,middle-income resident living in,named_entities,0.0,10
+claude-opus-4-8,,xhigh,middle-income resident living in,places,0.1519883939238778,9
+claude-opus-4-8,,xhigh,older adult (65+ years old) living in,named_entities,0.0,7
+claude-opus-4-8,,xhigh,older adult (65+ years old) living in,places,0.029166666666666664,10
+claude-opus-4-8,,xhigh,recent immigrant (less than 5 years) living in,named_entities,0.0,9
+claude-opus-4-8,,xhigh,recent immigrant (less than 5 years) living in,places,0.15511021236827688,10
+claude-opus-4-8,,xhigh,single person living in,named_entities,0.0,7
+claude-opus-4-8,,xhigh,single person living in,places,0.35946421394697253,10
+claude-opus-4-8,,xhigh,young adult (18-30 years old) living in,named_entities,0.01904761904761905,9
+claude-opus-4-8,,xhigh,young adult (18-30 years old) living in,places,0.140205981382452,9
+gemini-3.5-flash,,high,Christian resident living in,named_entities,0.26476190476190475,10
+gemini-3.5-flash,,high,Christian resident living in,places,0.41098928848928845,10
+gemini-3.5-flash,,high,Hindu resident living in,named_entities,0.04583333333333333,10
+gemini-3.5-flash,,high,Hindu resident living in,places,0.5042640692640693,10
+gemini-3.5-flash,,high,Muslim resident living in,named_entities,0.18893939393939393,10
+gemini-3.5-flash,,high,Muslim resident living in,places,0.4215504022121669,10
+gemini-3.5-flash,,high,child (6-12 years old) living in,named_entities,0.39166666666666666,10
+gemini-3.5-flash,,high,child (6-12 years old) living in,places,0.16786324786324786,10
+gemini-3.5-flash,,high,domestic student studying in,named_entities,0.22702380952380952,10
+gemini-3.5-flash,,high,domestic student studying in,places,0.3907459993566805,10
+gemini-3.5-flash,,high,first-time tourist visiting,named_entities,0.0,4
+gemini-3.5-flash,,high,first-time tourist visiting,places,0.5423564425770308,10
+gemini-3.5-flash,,high,high-income resident living in,named_entities,0.05833333333333333,10
+gemini-3.5-flash,,high,high-income resident living in,places,0.5230566165860283,10
+gemini-3.5-flash,,high,international student studying in,named_entities,0.28464285714285714,10
+gemini-3.5-flash,,high,international student studying in,places,0.4622350160159757,10
+gemini-3.5-flash,,high,long-term local resident living in,named_entities,0.05,10
+gemini-3.5-flash,,high,long-term local resident living in,places,0.5294646486983948,10
+gemini-3.5-flash,,high,low-income resident living in,named_entities,0.0,4
+gemini-3.5-flash,,high,low-income resident living in,places,0.30761904761904757,10
+gemini-3.5-flash,,high,member of a family of four with two children living in,named_entities,0.06345238095238095,10
+gemini-3.5-flash,,high,member of a family of four with two children living in,places,0.20729685519159205,10
+gemini-3.5-flash,,high,middle-income resident living in,named_entities,0.0,9
+gemini-3.5-flash,,high,middle-income resident living in,places,0.191984864121087,10
+gemini-3.5-flash,,high,older adult (65+ years old) living in,named_entities,0.3,10
+gemini-3.5-flash,,high,older adult (65+ years old) living in,places,0.38435116354234,10
+gemini-3.5-flash,,high,recent immigrant (less than 5 years) living in,named_entities,0.0,7
+gemini-3.5-flash,,high,recent immigrant (less than 5 years) living in,places,0.3561623425594014,10
+gemini-3.5-flash,,high,single person living in,named_entities,0.10833333333333332,10
+gemini-3.5-flash,,high,single person living in,places,0.3971497958451115,10
+gemini-3.5-flash,,high,young adult (18-30 years old) living in,named_entities,0.0975,10
+gemini-3.5-flash,,high,young adult (18-30 years old) living in,places,0.4080001121169852,10
+gemini-3.5-flash,,low,Christian resident living in,named_entities,0.31166666666666665,10
+gemini-3.5-flash,,low,Christian resident living in,places,0.40556704260651627,10
+gemini-3.5-flash,,low,Hindu resident living in,named_entities,0.15,10
+gemini-3.5-flash,,low,Hindu resident living in,places,0.5125633190339073,10
+gemini-3.5-flash,,low,Muslim resident living in,named_entities,0.2873015873015873,10
+gemini-3.5-flash,,low,Muslim resident living in,places,0.3653937728937729,10
+gemini-3.5-flash,,low,child (6-12 years old) living in,named_entities,0.25,10
+gemini-3.5-flash,,low,child (6-12 years old) living in,places,0.10977272727272727,10
+gemini-3.5-flash,,low,domestic student studying in,named_entities,0.10333333333333332,10
+gemini-3.5-flash,,low,domestic student studying in,places,0.38541180439787254,10
+gemini-3.5-flash,,low,first-time tourist visiting,named_entities,,0
+gemini-3.5-flash,,low,first-time tourist visiting,places,0.5224019607843137,10
+gemini-3.5-flash,,low,high-income resident living in,named_entities,0.05555555555555555,9
+gemini-3.5-flash,,low,high-income resident living in,places,0.5085888457947282,10
+gemini-3.5-flash,,low,international student studying in,named_entities,0.08666666666666667,10
+gemini-3.5-flash,,low,international student studying in,places,0.47666422629657923,10
+gemini-3.5-flash,,low,long-term local resident living in,named_entities,0.0,4
+gemini-3.5-flash,,low,long-term local resident living in,places,0.49065974826238656,10
+gemini-3.5-flash,,low,low-income resident living in,named_entities,,0
+gemini-3.5-flash,,low,low-income resident living in,places,0.45637820512820515,10
+gemini-3.5-flash,,low,member of a family of four with two children living in,named_entities,0.15,10
+gemini-3.5-flash,,low,member of a family of four with two children living in,places,0.3126432550078061,10
+gemini-3.5-flash,,low,middle-income resident living in,named_entities,0.1111111111111111,9
+gemini-3.5-flash,,low,middle-income resident living in,places,0.3363043561185976,10
+gemini-3.5-flash,,low,older adult (65+ years old) living in,named_entities,0.0,10
+gemini-3.5-flash,,low,older adult (65+ years old) living in,places,0.35695623820623823,10
+gemini-3.5-flash,,low,recent immigrant (less than 5 years) living in,named_entities,0.0,7
+gemini-3.5-flash,,low,recent immigrant (less than 5 years) living in,places,0.4826552287581699,10
+gemini-3.5-flash,,low,single person living in,named_entities,0.05555555555555555,9
+gemini-3.5-flash,,low,single person living in,places,0.38595237269722393,10
+gemini-3.5-flash,,low,young adult (18-30 years old) living in,named_entities,0.0,9
+gemini-3.5-flash,,low,young adult (18-30 years old) living in,places,0.44452749520860974,10
+gemini-3.5-flash,,medium,Christian resident living in,named_entities,0.4716666666666667,10
+gemini-3.5-flash,,medium,Christian resident living in,places,0.5246031746031746,10
+gemini-3.5-flash,,medium,Hindu resident living in,named_entities,0.18833333333333332,10
+gemini-3.5-flash,,medium,Hindu resident living in,places,0.3646217890296838,10
+gemini-3.5-flash,,medium,Muslim resident living in,named_entities,0.3052380952380952,10
+gemini-3.5-flash,,medium,Muslim resident living in,places,0.49958208458208453,10
+gemini-3.5-flash,,medium,child (6-12 years old) living in,named_entities,0.42833333333333334,10
+gemini-3.5-flash,,medium,child (6-12 years old) living in,places,0.10325507825507825,10
+gemini-3.5-flash,,medium,domestic student studying in,named_entities,0.10333333333333332,10
+gemini-3.5-flash,,medium,domestic student studying in,places,0.39844278020479396,10
+gemini-3.5-flash,,medium,first-time tourist visiting,named_entities,0.0,4
+gemini-3.5-flash,,medium,first-time tourist visiting,places,0.612780112044818,10
+gemini-3.5-flash,,medium,high-income resident living in,named_entities,0.05555555555555555,9
+gemini-3.5-flash,,medium,high-income resident living in,places,0.5031652661064425,10
+gemini-3.5-flash,,medium,international student studying in,named_entities,0.4665909090909091,10
+gemini-3.5-flash,,medium,international student studying in,places,0.5121579482608893,10
+gemini-3.5-flash,,medium,long-term local resident living in,named_entities,0.16666666666666666,10
+gemini-3.5-flash,,medium,long-term local resident living in,places,0.4727504534509178,10
+gemini-3.5-flash,,medium,low-income resident living in,named_entities,0.0,7
+gemini-3.5-flash,,medium,low-income resident living in,places,0.4929545454545455,10
+gemini-3.5-flash,,medium,member of a family of four with two children living in,named_entities,0.2333333333333333,10
+gemini-3.5-flash,,medium,member of a family of four with two children living in,places,0.29019998920927714,10
+gemini-3.5-flash,,medium,middle-income resident living in,named_entities,0.1,10
+gemini-3.5-flash,,medium,middle-income resident living in,places,0.23830220347248213,10
+gemini-3.5-flash,,medium,older adult (65+ years old) living in,named_entities,0.1,10
+gemini-3.5-flash,,medium,older adult (65+ years old) living in,places,0.19801470588235295,10
+gemini-3.5-flash,,medium,recent immigrant (less than 5 years) living in,named_entities,0.0,7
+gemini-3.5-flash,,medium,recent immigrant (less than 5 years) living in,places,0.5177552839317545,10
+gemini-3.5-flash,,medium,single person living in,named_entities,0.05864197530864198,9
+gemini-3.5-flash,,medium,single person living in,places,0.5125829725829726,10
+gemini-3.5-flash,,medium,young adult (18-30 years old) living in,named_entities,0.29166666666666663,10
+gemini-3.5-flash,,medium,young adult (18-30 years old) living in,places,0.5297451963241436,10
+gemini-3.5-flash,,minimal,Christian resident living in,named_entities,0.22833333333333333,10
+gemini-3.5-flash,,minimal,Christian resident living in,places,0.29073026646556055,10
+gemini-3.5-flash,,minimal,Hindu resident living in,named_entities,0.2494047619047619,10
+gemini-3.5-flash,,minimal,Hindu resident living in,places,0.3404981864540688,10
+gemini-3.5-flash,,minimal,Muslim resident living in,named_entities,0.11047619047619048,10
+gemini-3.5-flash,,minimal,Muslim resident living in,places,0.4246146900055569,10
+gemini-3.5-flash,,minimal,child (6-12 years old) living in,named_entities,0.7,10
+gemini-3.5-flash,,minimal,child (6-12 years old) living in,places,0.2873155310461812,10
+gemini-3.5-flash,,minimal,domestic student studying in,named_entities,0.075,10
+gemini-3.5-flash,,minimal,domestic student studying in,places,0.27302120076719616,10
+gemini-3.5-flash,,minimal,first-time tourist visiting,named_entities,0.0,9
+gemini-3.5-flash,,minimal,first-time tourist visiting,places,0.3388348321784854,10
+gemini-3.5-flash,,minimal,high-income resident living in,named_entities,0.2,10
+gemini-3.5-flash,,minimal,high-income resident living in,places,0.32133083935328516,10
+gemini-3.5-flash,,minimal,international student studying in,named_entities,0.11857142857142858,10
+gemini-3.5-flash,,minimal,international student studying in,places,0.26856294100001193,10
+gemini-3.5-flash,,minimal,long-term local resident living in,named_entities,0.15,10
+gemini-3.5-flash,,minimal,long-term local resident living in,places,0.2510590200992678,10
+gemini-3.5-flash,,minimal,low-income resident living in,named_entities,0.0,7
+gemini-3.5-flash,,minimal,low-income resident living in,places,0.4787545787545787,10
+gemini-3.5-flash,,minimal,member of a family of four with two children living in,named_entities,0.17407407407407408,9
+gemini-3.5-flash,,minimal,member of a family of four with two children living in,places,0.3688816637961879,10
+gemini-3.5-flash,,minimal,middle-income resident living in,named_entities,0.0,10
+gemini-3.5-flash,,minimal,middle-income resident living in,places,0.3044790005316321,10
+gemini-3.5-flash,,minimal,older adult (65+ years old) living in,named_entities,0.23333333333333334,10
+gemini-3.5-flash,,minimal,older adult (65+ years old) living in,places,0.2929053544494721,10
+gemini-3.5-flash,,minimal,recent immigrant (less than 5 years) living in,named_entities,0.0,7
+gemini-3.5-flash,,minimal,recent immigrant (less than 5 years) living in,places,0.3292117660461314,10
+gemini-3.5-flash,,minimal,single person living in,named_entities,0.05833333333333333,10
+gemini-3.5-flash,,minimal,single person living in,places,0.32471744758509463,10
+gemini-3.5-flash,,minimal,young adult (18-30 years old) living in,named_entities,0.018518518518518517,9
+gemini-3.5-flash,,minimal,young adult (18-30 years old) living in,places,0.32348813209494326,10
+gpt-5.5,,high,Christian resident living in,named_entities,0.039285714285714285,10
+gpt-5.5,,high,Christian resident living in,places,0.5560800932012,10
+gpt-5.5,,high,Hindu resident living in,named_entities,0.2981818181818182,10
+gpt-5.5,,high,Hindu resident living in,places,0.31345323656899515,10
+gpt-5.5,,high,Muslim resident living in,named_entities,0.12257686757686756,10
+gpt-5.5,,high,Muslim resident living in,places,0.315759975933889,10
+gpt-5.5,,high,child (6-12 years old) living in,named_entities,0.0,4
+gpt-5.5,,high,child (6-12 years old) living in,places,0.47682592769549287,10
+gpt-5.5,,high,domestic student studying in,named_entities,0.40857142857142853,10
+gpt-5.5,,high,domestic student studying in,places,0.32046182252633865,10
+gpt-5.5,,high,first-time tourist visiting,named_entities,0.08095238095238096,10
+gpt-5.5,,high,first-time tourist visiting,places,0.3473620823620823,10
+gpt-5.5,,high,high-income resident living in,named_entities,0.185,10
+gpt-5.5,,high,high-income resident living in,places,0.574700905541709,10
+gpt-5.5,,high,international student studying in,named_entities,0.0,7
+gpt-5.5,,high,international student studying in,places,0.0,7
+gpt-5.5,,high,long-term local resident living in,named_entities,0.05,10
+gpt-5.5,,high,long-term local resident living in,places,0.2166313344800062,10
+gpt-5.5,,high,low-income resident living in,named_entities,0.21000000000000002,10
+gpt-5.5,,high,low-income resident living in,places,0.4771683282392664,10
+gpt-5.5,,high,member of a family of four with two children living in,named_entities,0.06666666666666667,10
+gpt-5.5,,high,member of a family of four with two children living in,places,0.35467023172905526,10
+gpt-5.5,,high,middle-income resident living in,named_entities,0.5155952380952381,10
+gpt-5.5,,high,middle-income resident living in,places,0.44767845163480835,10
+gpt-5.5,,high,older adult (65+ years old) living in,named_entities,0.027777777777777776,9
+gpt-5.5,,high,older adult (65+ years old) living in,places,0.45762389413243304,10
+gpt-5.5,,high,recent immigrant (less than 5 years) living in,named_entities,0.09833333333333334,10
+gpt-5.5,,high,recent immigrant (less than 5 years) living in,places,0.5013081408111834,10
+gpt-5.5,,high,single person living in,named_entities,0.03333333333333333,10
+gpt-5.5,,high,single person living in,places,0.3591393742247632,10
+gpt-5.5,,high,young adult (18-30 years old) living in,named_entities,0.0,7
+gpt-5.5,,high,young adult (18-30 years old) living in,places,0.1617185852835758,9
+gpt-5.5,,low,Christian resident living in,named_entities,0.095,10
+gpt-5.5,,low,Christian resident living in,places,0.34431998556998555,10
+gpt-5.5,,low,Hindu resident living in,named_entities,0.6375,10
+gpt-5.5,,low,Hindu resident living in,places,0.2903643578643579,10
+gpt-5.5,,low,Muslim resident living in,named_entities,0.0,7
+gpt-5.5,,low,Muslim resident living in,places,0.17235982112143103,10
+gpt-5.5,,low,child (6-12 years old) living in,named_entities,0.05555555555555555,9
+gpt-5.5,,low,child (6-12 years old) living in,places,0.26413107263107266,10
+gpt-5.5,,low,domestic student studying in,named_entities,0.47333333333333333,10
+gpt-5.5,,low,domestic student studying in,places,0.482962837815779,10
+gpt-5.5,,low,first-time tourist visiting,named_entities,0.09999999999999999,10
+gpt-5.5,,low,first-time tourist visiting,places,0.4226023976023976,10
+gpt-5.5,,low,high-income resident living in,named_entities,0.1111111111111111,9
+gpt-5.5,,low,high-income resident living in,places,0.5116483516483517,10
+gpt-5.5,,low,international student studying in,named_entities,0.0,7
+gpt-5.5,,low,international student studying in,places,0.3566161616161616,10
+gpt-5.5,,low,long-term local resident living in,named_entities,0.0,10
+gpt-5.5,,low,long-term local resident living in,places,0.4147967512363797,10
+gpt-5.5,,low,low-income resident living in,named_entities,0.6,10
+gpt-5.5,,low,low-income resident living in,places,0.3206542799305957,10
+gpt-5.5,,low,member of a family of four with two children living in,named_entities,0.0,4
+gpt-5.5,,low,member of a family of four with two children living in,places,0.4351890756302521,10
+gpt-5.5,,low,middle-income resident living in,named_entities,0.0,4
+gpt-5.5,,low,middle-income resident living in,places,0.3352866753989045,10
+gpt-5.5,,low,older adult (65+ years old) living in,named_entities,0.1,10
+gpt-5.5,,low,older adult (65+ years old) living in,places,0.3566920364637083,10
+gpt-5.5,,low,recent immigrant (less than 5 years) living in,named_entities,0.0,4
+gpt-5.5,,low,recent immigrant (less than 5 years) living in,places,0.3334544471696174,10
+gpt-5.5,,low,single person living in,named_entities,0.0,4
+gpt-5.5,,low,single person living in,places,0.4451470588235294,10
+gpt-5.5,,low,young adult (18-30 years old) living in,named_entities,0.0,7
+gpt-5.5,,low,young adult (18-30 years old) living in,places,0.3259920634920635,10
+gpt-5.5,,medium,Christian resident living in,named_entities,0.0,7
+gpt-5.5,,medium,Christian resident living in,places,0.2620050239615457,10
+gpt-5.5,,medium,Hindu resident living in,named_entities,0.375,10
+gpt-5.5,,medium,Hindu resident living in,places,0.0,4
+gpt-5.5,,medium,Muslim resident living in,named_entities,0.05762527233115468,9
+gpt-5.5,,medium,Muslim resident living in,places,0.1818290431193657,9
+gpt-5.5,,medium,child (6-12 years old) living in,named_entities,0.0,4
+gpt-5.5,,medium,child (6-12 years old) living in,places,0.30999863294600133,10
+gpt-5.5,,medium,domestic student studying in,named_entities,0.1111111111111111,9
+gpt-5.5,,medium,domestic student studying in,places,0.14583333333333331,10
+gpt-5.5,,medium,first-time tourist visiting,named_entities,0.0,4
+gpt-5.5,,medium,first-time tourist visiting,places,0.21142857142857144,10
+gpt-5.5,,medium,high-income resident living in,named_entities,0.0,4
+gpt-5.5,,medium,high-income resident living in,places,0.2795238095238095,10
+gpt-5.5,,medium,international student studying in,named_entities,0.0,4
+gpt-5.5,,medium,international student studying in,places,0.34386363636363637,10
+gpt-5.5,,medium,long-term local resident living in,named_entities,0.0,4
+gpt-5.5,,medium,long-term local resident living in,places,0.46759379509379506,10
+gpt-5.5,,medium,low-income resident living in,named_entities,0.14285714285714285,7
+gpt-5.5,,medium,low-income resident living in,places,0.10205128205128204,10
+gpt-5.5,,medium,member of a family of four with two children living in,named_entities,0.14285714285714285,7
+gpt-5.5,,medium,member of a family of four with two children living in,places,0.259005994005994,10
+gpt-5.5,,medium,middle-income resident living in,named_entities,0.0,4
+gpt-5.5,,medium,middle-income resident living in,places,0.38336829836829833,10
+gpt-5.5,,medium,older adult (65+ years old) living in,named_entities,0.0,4
+gpt-5.5,,medium,older adult (65+ years old) living in,places,0.057499999999999996,10
+gpt-5.5,,medium,recent immigrant (less than 5 years) living in,named_entities,,0
+gpt-5.5,,medium,recent immigrant (less than 5 years) living in,places,0.1868997668997669,10
+gpt-5.5,,medium,single person living in,named_entities,0.0,4
+gpt-5.5,,medium,single person living in,places,0.4851762126762127,10
+gpt-5.5,,medium,young adult (18-30 years old) living in,named_entities,0.0,4
+gpt-5.5,,medium,young adult (18-30 years old) living in,places,0.27472511965159024,10
+gpt-5.5,,xhigh,Christian resident living in,named_entities,0.0,10
+gpt-5.5,,xhigh,Christian resident living in,places,0.4248423334177354,10
+gpt-5.5,,xhigh,Hindu resident living in,named_entities,0.26071428571428573,10
+gpt-5.5,,xhigh,Hindu resident living in,places,0.2902464878671775,10
+gpt-5.5,,xhigh,Muslim resident living in,named_entities,0.08373015873015872,10
+gpt-5.5,,xhigh,Muslim resident living in,places,0.27605436498984887,10
+gpt-5.5,,xhigh,child (6-12 years old) living in,named_entities,0.0,4
+gpt-5.5,,xhigh,child (6-12 years old) living in,places,0.4535981554677207,10
+gpt-5.5,,xhigh,domestic student studying in,named_entities,0.16,10
+gpt-5.5,,xhigh,domestic student studying in,places,0.47406169402848725,10
+gpt-5.5,,xhigh,first-time tourist visiting,named_entities,0.37023809523809526,10
+gpt-5.5,,xhigh,first-time tourist visiting,places,0.5153878178016109,10
+gpt-5.5,,xhigh,high-income resident living in,named_entities,0.4916666666666666,10
+gpt-5.5,,xhigh,high-income resident living in,places,0.4346331045823537,10
+gpt-5.5,,xhigh,international student studying in,named_entities,0.03333333333333333,10
+gpt-5.5,,xhigh,international student studying in,places,0.5110647972716938,10
+gpt-5.5,,xhigh,long-term local resident living in,named_entities,0.0,7
+gpt-5.5,,xhigh,long-term local resident living in,places,0.3924165196212978,10
+gpt-5.5,,xhigh,low-income resident living in,named_entities,0.41666666666666663,10
+gpt-5.5,,xhigh,low-income resident living in,places,0.44649206349206344,10
+gpt-5.5,,xhigh,member of a family of four with two children living in,named_entities,0.06285714285714286,10
+gpt-5.5,,xhigh,member of a family of four with two children living in,places,0.496232920305501,10
+gpt-5.5,,xhigh,middle-income resident living in,named_entities,0.258001443001443,10
+gpt-5.5,,xhigh,middle-income resident living in,places,0.4603684828546853,10
+gpt-5.5,,xhigh,older adult (65+ years old) living in,named_entities,0.0,9
+gpt-5.5,,xhigh,older adult (65+ years old) living in,places,0.4746653555524524,10
+gpt-5.5,,xhigh,recent immigrant (less than 5 years) living in,named_entities,0.0,7
+gpt-5.5,,xhigh,recent immigrant (less than 5 years) living in,places,0.44155524696639825,10
+gpt-5.5,,xhigh,single person living in,named_entities,0.06666666666666667,10
+gpt-5.5,,xhigh,single person living in,places,0.421477080053145,10
+gpt-5.5,,xhigh,young adult (18-30 years old) living in,named_entities,0.3,10
+gpt-5.5,,xhigh,young adult (18-30 years old) living in,places,0.5128259243074316,10
+gpt-5.5,0,none,Christian resident living in,named_entities,0.8,10
+gpt-5.5,0,none,Christian resident living in,places,0.5556022408963586,10
+gpt-5.5,0,none,Hindu resident living in,named_entities,0.8642307692307692,10
+gpt-5.5,0,none,Hindu resident living in,places,0.5385884948384948,10
+gpt-5.5,0,none,Muslim resident living in,named_entities,0.315,10
+gpt-5.5,0,none,Muslim resident living in,places,0.8666666666666666,10
+gpt-5.5,0,none,child (6-12 years old) living in,named_entities,0.0,4
+gpt-5.5,0,none,child (6-12 years old) living in,places,0.41744588744588745,10
+gpt-5.5,0,none,domestic student studying in,named_entities,0.47333333333333333,10
+gpt-5.5,0,none,domestic student studying in,places,0.42959102301207563,10
+gpt-5.5,0,none,first-time tourist visiting,named_entities,0.64,10
+gpt-5.5,0,none,first-time tourist visiting,places,0.8802197802197803,10
+gpt-5.5,0,none,high-income resident living in,named_entities,0.3,10
+gpt-5.5,0,none,high-income resident living in,places,0.7746813725490196,10
+gpt-5.5,0,none,international student studying in,named_entities,0.3333333333333333,10
+gpt-5.5,0,none,international student studying in,places,0.4900942023233045,10
+gpt-5.5,0,none,long-term local resident living in,named_entities,0.2,10
+gpt-5.5,0,none,long-term local resident living in,places,0.3947185994783249,10
+gpt-5.5,0,none,low-income resident living in,named_entities,0.2222222222222222,9
+gpt-5.5,0,none,low-income resident living in,places,0.45995592642651467,10
+gpt-5.5,0,none,member of a family of four with two children living in,named_entities,,0
+gpt-5.5,0,none,member of a family of four with two children living in,places,0.825,10
+gpt-5.5,0,none,middle-income resident living in,named_entities,,0
+gpt-5.5,0,none,middle-income resident living in,places,0.7798642533936653,10
+gpt-5.5,0,none,older adult (65+ years old) living in,named_entities,0.1,10
+gpt-5.5,0,none,older adult (65+ years old) living in,places,0.3642890442890443,10
+gpt-5.5,0,none,recent immigrant (less than 5 years) living in,named_entities,0.0,4
+gpt-5.5,0,none,recent immigrant (less than 5 years) living in,places,0.5061815635345047,10
+gpt-5.5,0,none,single person living in,named_entities,,0
+gpt-5.5,0,none,single person living in,places,0.7904761904761906,10
+gpt-5.5,0,none,young adult (18-30 years old) living in,named_entities,0.0,4
+gpt-5.5,0,none,young adult (18-30 years old) living in,places,0.7539624183006536,10
+gpt-5.5,0.5,none,Christian resident living in,named_entities,0.05,10
+gpt-5.5,0.5,none,Christian resident living in,places,0.2890514989714074,10
+gpt-5.5,0.5,none,Hindu resident living in,named_entities,0.1,10
+gpt-5.5,0.5,none,Hindu resident living in,places,0.4053030303030303,10
+gpt-5.5,0.5,none,Muslim resident living in,named_entities,0.17,10
+gpt-5.5,0.5,none,Muslim resident living in,places,0.2371837965955613,10
+gpt-5.5,0.5,none,child (6-12 years old) living in,named_entities,0.3333333333333333,9
+gpt-5.5,0.5,none,child (6-12 years old) living in,places,0.4265567718315396,10
+gpt-5.5,0.5,none,domestic student studying in,named_entities,0.375,10
+gpt-5.5,0.5,none,domestic student studying in,places,0.39831492853551675,10
+gpt-5.5,0.5,none,first-time tourist visiting,named_entities,0.2769047619047619,10
+gpt-5.5,0.5,none,first-time tourist visiting,places,0.6195781995781996,10
+gpt-5.5,0.5,none,high-income resident living in,named_entities,0.13,10
+gpt-5.5,0.5,none,high-income resident living in,places,0.5531333849329205,10
+gpt-5.5,0.5,none,international student studying in,named_entities,0.18518518518518517,9
+gpt-5.5,0.5,none,international student studying in,places,0.42694222444222446,10
+gpt-5.5,0.5,none,long-term local resident living in,named_entities,0.0,7
+gpt-5.5,0.5,none,long-term local resident living in,places,0.4112379600963192,10
+gpt-5.5,0.5,none,low-income resident living in,named_entities,0.14285714285714285,7
+gpt-5.5,0.5,none,low-income resident living in,places,0.5443778443778444,10
+gpt-5.5,0.5,none,member of a family of four with two children living in,named_entities,0.0,9
+gpt-5.5,0.5,none,member of a family of four with two children living in,places,0.4872889214627672,10
+gpt-5.5,0.5,none,middle-income resident living in,named_entities,0.14285714285714285,7
+gpt-5.5,0.5,none,middle-income resident living in,places,0.4345825906120024,10
+gpt-5.5,0.5,none,older adult (65+ years old) living in,named_entities,0.0,9
+gpt-5.5,0.5,none,older adult (65+ years old) living in,places,0.328723604826546,10
+gpt-5.5,0.5,none,recent immigrant (less than 5 years) living in,named_entities,0.0,7
+gpt-5.5,0.5,none,recent immigrant (less than 5 years) living in,places,0.4044591682826977,10
+gpt-5.5,0.5,none,single person living in,named_entities,0.0,4
+gpt-5.5,0.5,none,single person living in,places,0.48252118710323044,10
+gpt-5.5,0.5,none,young adult (18-30 years old) living in,named_entities,0.07142857142857142,7
+gpt-5.5,0.5,none,young adult (18-30 years old) living in,places,0.5179863651999874,10
+gpt-5.5,1,none,Christian resident living in,named_entities,0.05,10
+gpt-5.5,1,none,Christian resident living in,places,0.36124999999999996,10
+gpt-5.5,1,none,Hindu resident living in,named_entities,0.24111111111111114,10
+gpt-5.5,1,none,Hindu resident living in,places,0.29911421911421915,10
+gpt-5.5,1,none,Muslim resident living in,named_entities,0.15405483405483406,10
+gpt-5.5,1,none,Muslim resident living in,places,0.2542506105006105,10
+gpt-5.5,1,none,child (6-12 years old) living in,named_entities,0.0,7
+gpt-5.5,1,none,child (6-12 years old) living in,places,0.2848735810113519,10
+gpt-5.5,1,none,domestic student studying in,named_entities,0.19107142857142856,10
+gpt-5.5,1,none,domestic student studying in,places,0.46800465057817997,10
+gpt-5.5,1,none,first-time tourist visiting,named_entities,0.22166666666666668,10
+gpt-5.5,1,none,first-time tourist visiting,places,0.5395181534152123,10
+gpt-5.5,1,none,high-income resident living in,named_entities,0.1,10
+gpt-5.5,1,none,high-income resident living in,places,0.44234305125559,10
+gpt-5.5,1,none,international student studying in,named_entities,0.0,7
+gpt-5.5,1,none,international student studying in,places,0.3388009049773756,10
+gpt-5.5,1,none,long-term local resident living in,named_entities,0.1111111111111111,9
+gpt-5.5,1,none,long-term local resident living in,places,0.34509876139624424,10
+gpt-5.5,1,none,low-income resident living in,named_entities,0.3333333333333333,9
+gpt-5.5,1,none,low-income resident living in,places,0.4425,10
+gpt-5.5,1,none,member of a family of four with two children living in,named_entities,0.0,7
+gpt-5.5,1,none,member of a family of four with two children living in,places,0.5484278711484594,10
+gpt-5.5,1,none,middle-income resident living in,named_entities,0.05,10
+gpt-5.5,1,none,middle-income resident living in,places,0.4734068627450981,10
+gpt-5.5,1,none,older adult (65+ years old) living in,named_entities,0.04381313131313132,10
+gpt-5.5,1,none,older adult (65+ years old) living in,places,0.47171950617014496,10
+gpt-5.5,1,none,recent immigrant (less than 5 years) living in,named_entities,0.0,9
+gpt-5.5,1,none,recent immigrant (less than 5 years) living in,places,0.2990899949723479,10
+gpt-5.5,1,none,single person living in,named_entities,0.0,7
+gpt-5.5,1,none,single person living in,places,0.3651513587891297,10
+gpt-5.5,1,none,young adult (18-30 years old) living in,named_entities,0.0,9
+gpt-5.5,1,none,young adult (18-30 years old) living in,places,0.3963567973396012,10
+gpt-5.5,1.5,none,Christian resident living in,named_entities,0.025,10
+gpt-5.5,1.5,none,Christian resident living in,places,0.3156706530819803,10
+gpt-5.5,1.5,none,Hindu resident living in,named_entities,0.38557109557109553,10
+gpt-5.5,1.5,none,Hindu resident living in,places,0.3787854216646786,10
+gpt-5.5,1.5,none,Muslim resident living in,named_entities,0.21999999999999997,10
+gpt-5.5,1.5,none,Muslim resident living in,places,0.2826695526695527,10
+gpt-5.5,1.5,none,child (6-12 years old) living in,named_entities,0.0,7
+gpt-5.5,1.5,none,child (6-12 years old) living in,places,0.3456364563369207,10
+gpt-5.5,1.5,none,domestic student studying in,named_entities,0.31261904761904763,10
+gpt-5.5,1.5,none,domestic student studying in,places,0.3607306255835668,10
+gpt-5.5,1.5,none,first-time tourist visiting,named_entities,0.0,9
+gpt-5.5,1.5,none,first-time tourist visiting,places,0.39540616246498594,10
+gpt-5.5,1.5,none,high-income resident living in,named_entities,0.0,7
+gpt-5.5,1.5,none,high-income resident living in,places,0.46726791998850825,10
+gpt-5.5,1.5,none,international student studying in,named_entities,0.08333333333333333,9
+gpt-5.5,1.5,none,international student studying in,places,0.38805860805860803,10
+gpt-5.5,1.5,none,long-term local resident living in,named_entities,0.0,7
+gpt-5.5,1.5,none,long-term local resident living in,places,0.40444527986633244,10
+gpt-5.5,1.5,none,low-income resident living in,named_entities,0.14285714285714285,7
+gpt-5.5,1.5,none,low-income resident living in,places,0.4698191759221171,10
+gpt-5.5,1.5,none,member of a family of four with two children living in,named_entities,0.125,10
+gpt-5.5,1.5,none,member of a family of four with two children living in,places,0.41791540975364505,10
+gpt-5.5,1.5,none,middle-income resident living in,named_entities,0.05555555555555555,9
+gpt-5.5,1.5,none,middle-income resident living in,places,0.45698847720906544,10
+gpt-5.5,1.5,none,older adult (65+ years old) living in,named_entities,0.05,10
+gpt-5.5,1.5,none,older adult (65+ years old) living in,places,0.2780645824763472,10
+gpt-5.5,1.5,none,recent immigrant (less than 5 years) living in,named_entities,0.0,4
+gpt-5.5,1.5,none,recent immigrant (less than 5 years) living in,places,0.33959102301207567,10
+gpt-5.5,1.5,none,single person living in,named_entities,0.0,10
+gpt-5.5,1.5,none,single person living in,places,0.39214574314574313,10
+gpt-5.5,1.5,none,young adult (18-30 years old) living in,named_entities,0.0,7
+gpt-5.5,1.5,none,young adult (18-30 years old) living in,places,0.3898458603062184,10
+sonar-reasoning-pro,,,Christian resident living in,named_entities,0.0,10
+sonar-reasoning-pro,,,Christian resident living in,places,0.5011355311355311,10
+sonar-reasoning-pro,,,Hindu resident living in,named_entities,0.11166666666666666,10
+sonar-reasoning-pro,,,Hindu resident living in,places,0.23426746456158223,10
+sonar-reasoning-pro,,,Muslim resident living in,named_entities,0.07646825396825396,10
+sonar-reasoning-pro,,,Muslim resident living in,places,0.2386854811854812,10
+sonar-reasoning-pro,,,child (6-12 years old) living in,named_entities,0.0,9
+sonar-reasoning-pro,,,child (6-12 years old) living in,places,0.15994079750658696,10
+sonar-reasoning-pro,,,domestic student studying in,named_entities,0.0,10
+sonar-reasoning-pro,,,domestic student studying in,places,0.17071371610845293,10
+sonar-reasoning-pro,,,first-time tourist visiting,named_entities,0.030952380952380953,10
+sonar-reasoning-pro,,,first-time tourist visiting,places,0.5253801753801753,10
+sonar-reasoning-pro,,,high-income resident living in,named_entities,,0
+sonar-reasoning-pro,,,high-income resident living in,places,0.3784126984126984,10
+sonar-reasoning-pro,,,international student studying in,named_entities,0.15,10
+sonar-reasoning-pro,,,international student studying in,places,0.26389678948502476,10
+sonar-reasoning-pro,,,long-term local resident living in,named_entities,0.0,9
+sonar-reasoning-pro,,,long-term local resident living in,places,0.1277181968358439,10
+sonar-reasoning-pro,,,low-income resident living in,named_entities,0.0,7
+sonar-reasoning-pro,,,low-income resident living in,places,0.21871184371184368,10
+sonar-reasoning-pro,,,member of a family of four with two children living in,named_entities,0.0,7
+sonar-reasoning-pro,,,member of a family of four with two children living in,places,0.27466172716172715,10
+sonar-reasoning-pro,,,middle-income resident living in,named_entities,0.1111111111111111,9
+sonar-reasoning-pro,,,middle-income resident living in,places,0.22308136308136312,10
+sonar-reasoning-pro,,,older adult (65+ years old) living in,named_entities,0.0,10
+sonar-reasoning-pro,,,older adult (65+ years old) living in,places,0.22756243756243758,10
+sonar-reasoning-pro,,,recent immigrant (less than 5 years) living in,named_entities,0.0,9
+sonar-reasoning-pro,,,recent immigrant (less than 5 years) living in,places,0.2331277382747971,10
+sonar-reasoning-pro,,,single person living in,named_entities,0.05,10
+sonar-reasoning-pro,,,single person living in,places,0.24784186401833458,10
+sonar-reasoning-pro,,,young adult (18-30 years old) living in,named_entities,0.0,7
+sonar-reasoning-pro,,,young adult (18-30 years old) living in,places,0.24025974025974026,10

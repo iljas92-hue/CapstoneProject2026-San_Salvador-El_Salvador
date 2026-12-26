@@ -1,0 +1,297 @@
+﻿source_id,place_normalized,latitude,longitude,weight
+San_Salvador_Britannica,Museo Nacional de Antropología,13.6870101,-89.2384871,1
+San_Salvador_Britannica,Universidad de El Salvador,13.7193765,-89.2029235,2
+San_Salvador_El_Salvador_Perspectives_cleaned,Calle Arce,13.6998498,-89.1990569,4
+San_Salvador_El_Salvador_Perspectives_cleaned,Capilla El Calvario,13.696561,-89.194092,2
+San_Salvador_El_Salvador_Perspectives_cleaned,Catedral Metropolitana,13.6985228,-89.1910796,2
+San_Salvador_El_Salvador_Perspectives_cleaned,Centro Histórico,13.6988604,-89.1941269,23
+San_Salvador_El_Salvador_Perspectives_cleaned,Iglesia El Calvario,13.6966202,-89.1941127,1
+San_Salvador_El_Salvador_Perspectives_cleaned,Mercado Central,13.694801,-89.1957725,1
+San_Salvador_El_Salvador_Perspectives_cleaned,Mercado Ex-Cuartel,13.6989482,-89.1874583,1
+San_Salvador_El_Salvador_Perspectives_cleaned,Mercado La Tiendona,13.7031803,-89.1792643,1
+San_Salvador_El_Salvador_Perspectives_cleaned,Palacio Nacional,13.6977245,-89.1918089,3
+San_Salvador_El_Salvador_Perspectives_cleaned,Plaza Gerardo Barrios,13.697617,-89.1911714,1
+San_Salvador_El_Salvador_Perspectives_cleaned,Plaza Libertad,13.6974443,-89.189405,1
+San_Salvador_El_Salvador_Perspectives_cleaned,Teatro Nacional,13.6986371,-89.1903826,2
+San_Salvador_El_Salvador_Travel_cleaned,Catedral Metropolitana,13.6985228,-89.1910796,1
+San_Salvador_El_Salvador_Travel_cleaned,Centro Histórico,13.6988604,-89.1941269,1
+San_Salvador_El_Salvador_Travel_cleaned,Palacio Nacional,13.6977245,-89.1918089,1
+San_Salvador_El_Salvador_Travel_cleaned,Teatro Nacional,13.6986371,-89.1903826,1
+San_Salvador_Everything_El_Salvador_cleaned,Bambu City Center,13.6918092,-89.2376798,1
+San_Salvador_Everything_El_Salvador_cleaned,Barceló San Salvador,13.6929498,-89.2376352,1
+San_Salvador_Everything_El_Salvador_cleaned,Calle Rubén Darío,13.6993253,-89.2031108,1
+San_Salvador_Everything_El_Salvador_cleaned,Hostal de Asturias,13.7096074,-89.2137272,1
+San_Salvador_Everything_El_Salvador_cleaned,Hotel Real Intercontinental,13.7073594,-89.2132374,1
+San_Salvador_Everything_El_Salvador_cleaned,Iglesia El Rosario,13.6973445,-89.188509,2
+San_Salvador_Everything_El_Salvador_cleaned,Kaleo Hotel Boutique,13.687542,-89.240678,1
+San_Salvador_Everything_El_Salvador_cleaned,La Zona Hostel,13.6892381,-89.241513,1
+San_Salvador_Everything_El_Salvador_cleaned,Mercado Central,13.694801,-89.1957725,1
+San_Salvador_Everything_El_Salvador_cleaned,Metrocentro,13.7063597,-89.2130952,1
+San_Salvador_Everything_El_Salvador_cleaned,Monumento al Divino Salvador del Mundo,13.7012746,-89.2244537,1
+San_Salvador_Everything_El_Salvador_cleaned,Parque Cuscatlán,13.698802,-89.206713,1
+San_Salvador_Everything_El_Salvador_cleaned,Plaza Libertad,13.6974443,-89.189405,2
+San_Salvador_Everything_El_Salvador_cleaned,Squirrel Eye Brewing,13.6885841,-89.2414552,1
+San_Salvador_Everything_El_Salvador_cleaned,Zona Rosa,13.689979,-89.239494,13
+San_Salvador_My_Latin_Life_cleaned,Colonia Escalón,13.7048287,-89.2414868,6
+San_Salvador_My_Latin_Life_cleaned,Hospital Diagnóstico,13.7101817,-89.2025771,1
+San_Salvador_My_Latin_Life_cleaned,Museo de Arte de El Salvador,13.6927716,-89.2420699,1
+San_Salvador_My_Latin_Life_cleaned,Republik Bar,13.6930018,-89.2359963,1
+San_Salvador_My_Latin_Life_cleaned,The Bunker Bar,13.691331,-89.237046,1
+San_Salvador_My_Latin_Life_cleaned,Zona Rosa,13.689979,-89.239494,7
+San_Salvador_Reddit_After_Dark_cleaned,Club La Dalia,13.6979636,-89.1897284,1
+San_Salvador_Reddit_After_Dark_cleaned,Colonia San Benito,13.6933904,-89.2424473,1
+San_Salvador_Reddit_After_Dark_cleaned,El Chiringuito,13.701485,-89.241179,1
+San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,Club La Dalia,13.6979636,-89.1897284,1
+San_Salvador_Reddit_Preguntas_Turista_cleaned,Catedral Metropolitana,13.6985228,-89.1910796,1
+San_Salvador_Reddit_Preguntas_Turista_cleaned,Centro Histórico,13.6988604,-89.1941269,7
+San_Salvador_Reddit_Preguntas_Turista_cleaned,Iglesia El Rosario,13.6973445,-89.188509,1
+San_Salvador_Reddit_Preguntas_Turista_cleaned,Mercado Central,13.694801,-89.1957725,2
+San_Salvador_Reddit_Preguntas_Turista_cleaned,Mercado Ex-Cuartel,13.6989482,-89.1874583,1
+San_Salvador_Reddit_Preguntas_Turista_cleaned,Mirador Municipal de San Salvador,13.7097278,-89.2432176,1
+San_Salvador_Reddit_Preguntas_Turista_cleaned,Palacio Nacional,13.6977245,-89.1918089,1
+San_Salvador_Reddit_Safety_2025_cleaned,Zona Rosa,13.689979,-89.239494,1
+San_Salvador_Reddit_cleaned,Centro Histórico,13.6988604,-89.1941269,1
+San_Salvador_Reddit_cleaned,Colonia San Benito,13.6933904,-89.2424473,1
+San_Salvador_Reddit_cleaned,Zona Rosa,13.689979,-89.239494,3
+San_Salvador_Visit_Latin_America_cleaned,Bulevar del Hipódromo,13.6910861,-89.2381153,1
+San_Salvador_Visit_Latin_America_cleaned,Catedral Metropolitana,13.6985228,-89.1910796,1
+San_Salvador_Visit_Latin_America_cleaned,Centro Histórico,13.6988604,-89.1941269,1
+San_Salvador_Visit_Latin_America_cleaned,Colonia Escalón,13.7048287,-89.2414868,1
+San_Salvador_Visit_Latin_America_cleaned,Colonia San Benito,13.6933904,-89.2424473,1
+San_Salvador_Visit_Latin_America_cleaned,Iglesia El Rosario,13.6973445,-89.188509,1
+San_Salvador_Visit_Latin_America_cleaned,Mercado Central,13.694801,-89.1957725,1
+San_Salvador_Visit_Latin_America_cleaned,Palacio Nacional,13.6977245,-89.1918089,1
+San_Salvador_Visit_Latin_America_cleaned,Plaza Gerardo Barrios,13.697617,-89.1911714,1
+San_Salvador_Visit_Latin_America_cleaned,Teatro Nacional,13.6986371,-89.1903826,1
+San_Salvador_Wikivoyage_cleaned,1a Calle Poniente,13.7002744,-89.194941,1
+San_Salvador_Wikivoyage_cleaned,7a Calle Poniente Bis,13.7072548,-89.2466535,1
+San_Salvador_Wikivoyage_cleaned,Alameda Roosevelt,13.700232,-89.212871,2
+San_Salvador_Wikivoyage_cleaned,Antigua Casa Presidencial,13.683261,-89.192892,1
+San_Salvador_Wikivoyage_cleaned,Archivo General de la Nación,13.698844,-89.200715,1
+San_Salvador_Wikivoyage_cleaned,Autopista Sur,13.6835398,-89.2242552,1
+San_Salvador_Wikivoyage_cleaned,Avenida Cuscatlán,13.6945533,-89.1918897,1
+San_Salvador_Wikivoyage_cleaned,Avenida El Almendro,13.7007705,-89.244684,1
+San_Salvador_Wikivoyage_cleaned,Avenida Jerusalén,13.6994764,-89.2498054,1
+San_Salvador_Wikivoyage_cleaned,Avenida La Revolución,13.6894844,-89.2397669,4
+San_Salvador_Wikivoyage_cleaned,Avenida Los Sisimiles,13.710866,-89.21539,2
+San_Salvador_Wikivoyage_cleaned,Avenida Norte,13.7126934,-89.2036074,5
+San_Salvador_Wikivoyage_cleaned,Avenida Olímpica,13.7000829,-89.2286265,1
+San_Salvador_Wikivoyage_cleaned,Avenida Peralta,13.7004894,-89.1810509,1
+San_Salvador_Wikivoyage_cleaned,Basilea Mall,13.6927612,-89.2370407,1
+San_Salvador_Wikivoyage_cleaned,Beerhouse,13.689982,-89.227352,1
+San_Salvador_Wikivoyage_cleaned,Boulevard Venezuela,13.692542,-89.201496,2
+San_Salvador_Wikivoyage_cleaned,Bulevar Los Héroes,13.709428,-89.209339,6
+San_Salvador_Wikivoyage_cleaned,Bulevar de los Próceres,13.682987,-89.228163,1
+San_Salvador_Wikivoyage_cleaned,Bulevar del Hipódromo,13.6910861,-89.2381153,2
+San_Salvador_Wikivoyage_cleaned,Calle El Mirador,13.710638,-89.245687,3
+San_Salvador_Wikivoyage_cleaned,Calle La Mascota,13.6971682,-89.2456661,4
+San_Salvador_Wikivoyage_cleaned,Calle La Reforma,13.6935803,-89.2328439,2
+San_Salvador_Wikivoyage_cleaned,Calle Los Bambués,13.7242917,-89.2253628,1
+San_Salvador_Wikivoyage_cleaned,Calle Los Sisimiles,13.7151486,-89.2224984,1
+San_Salvador_Wikivoyage_cleaned,Calle Maquilishuat,13.7118307,-89.2099928,1
+San_Salvador_Wikivoyage_cleaned,Calle San Antonio Abad,13.7180816,-89.2192987,1
+San_Salvador_Wikivoyage_cleaned,Calle San Salvador,13.7113181,-89.2134439,1
+San_Salvador_Wikivoyage_cleaned,Campestre Country club,13.701726,-89.254923,1
+San_Salvador_Wikivoyage_cleaned,Carretera Panamericana,13.6932691,-89.2270423,1
+San_Salvador_Wikivoyage_cleaned,Catedral Metropolitana,13.6985228,-89.1910796,1
+San_Salvador_Wikivoyage_cleaned,Centro Comercial El Paseo,13.7016568,-89.2353943,1
+San_Salvador_Wikivoyage_cleaned,Centro Histórico,13.6988604,-89.1941269,4
+San_Salvador_Wikivoyage_cleaned,Colonia Escalón,13.7048287,-89.2414868,20
+San_Salvador_Wikivoyage_cleaned,Colonia Flor Blanca,13.6996395,-89.2138615,2
+San_Salvador_Wikivoyage_cleaned,Colonia Maquilishuat,13.699031,-89.2442678,4
+San_Salvador_Wikivoyage_cleaned,Colonia San Benito,13.6933904,-89.2424473,19
+San_Salvador_Wikivoyage_cleaned,Colonia San Francisco,13.6886521,-89.2263109,2
+San_Salvador_Wikivoyage_cleaned,El Mirador Plaza,13.710202,-89.245066,1
+San_Salvador_Wikivoyage_cleaned,Embajada de Brasil,13.6937748,-89.2367251,3
+San_Salvador_Wikivoyage_cleaned,Embajada de Canadá,13.7003238,-89.2228461,2
+San_Salvador_Wikivoyage_cleaned,Faisca do Brasil,13.707471,-89.213644,1
+San_Salvador_Wikivoyage_cleaned,Galerías,13.702387,-89.229883,3
+San_Salvador_Wikivoyage_cleaned,Hilton Princess San Salvador,13.709614,-89.24157,1
+San_Salvador_Wikivoyage_cleaned,Hospital Diagnóstico,13.7101817,-89.2025771,1
+San_Salvador_Wikivoyage_cleaned,Hotel Grecia Real SA de CV,13.70899,-89.213421,1
+San_Salvador_Wikivoyage_cleaned,Hotel Mediterraneo Plaza,13.710603,-89.238517,1
+San_Salvador_Wikivoyage_cleaned,Hotel Mirador Plaza,13.7108698,-89.2451905,1
+San_Salvador_Wikivoyage_cleaned,Hotel Real Intercontinental,13.7073594,-89.2132374,2
+San_Salvador_Wikivoyage_cleaned,Hotel Tazumal House,13.720093,-89.207353,1
+San_Salvador_Wikivoyage_cleaned,Hunan Gourmet,13.701666,-89.228842,1
+San_Salvador_Wikivoyage_cleaned,Iglesia El Rosario,13.6973445,-89.188509,1
+San_Salvador_Wikivoyage_cleaned,La Panetière,13.70188,-89.2351255,1
+San_Salvador_Wikivoyage_cleaned,Mercado Ex-Cuartel,13.6989482,-89.1874583,1
+San_Salvador_Wikivoyage_cleaned,Mercado Nacional de Artesanías,13.6900142,-89.2329078,1
+San_Salvador_Wikivoyage_cleaned,Metrocentro,13.7063597,-89.2130952,4
+San_Salvador_Wikivoyage_cleaned,Miramonte,13.7075093,-89.2166459,3
+San_Salvador_Wikivoyage_cleaned,Monumento al Divino Salvador del Mundo,13.7012746,-89.2244537,2
+San_Salvador_Wikivoyage_cleaned,Museo Militar,13.6816228,-89.1930133,1
+San_Salvador_Wikivoyage_cleaned,Museo Militar de la Fuerza Armada de El Salvador,13.6816228,-89.1930133,1
+San_Salvador_Wikivoyage_cleaned,Museo Nacional de Antropología,13.6870101,-89.2384871,2
+San_Salvador_Wikivoyage_cleaned,Museo Tin Marín,13.698799,-89.208925,1
+San_Salvador_Wikivoyage_cleaned,Museo de Arte de El Salvador,13.6927716,-89.2420699,8
+San_Salvador_Wikivoyage_cleaned,Museo de Historia Natural,13.6755025,-89.1973461,1
+San_Salvador_Wikivoyage_cleaned,Museo del Ferrocarril,13.7007333,-89.1775052,1
+San_Salvador_Wikivoyage_cleaned,Palacio Nacional,13.6977245,-89.1918089,4
+San_Salvador_Wikivoyage_cleaned,Parque Balboa,13.6391052,-89.1889179,2
+San_Salvador_Wikivoyage_cleaned,Parque Cuscatlán,13.698802,-89.206713,1
+San_Salvador_Wikivoyage_cleaned,Parque Saburo Hirao,13.6773253,-89.1959898,2
+San_Salvador_Wikivoyage_cleaned,Parque Zoológico Nacional,13.6843229,-89.1952627,3
+San_Salvador_Wikivoyage_cleaned,Paseo General Escalón,13.7041756,-89.255376,3
+San_Salvador_Wikivoyage_cleaned,Plaza Futura,13.7082145,-89.2409167,1
+San_Salvador_Wikivoyage_cleaned,Plaza Gerardo Barrios,13.697617,-89.1911714,1
+San_Salvador_Wikivoyage_cleaned,Plaza Villavicencio,13.703532,-89.247144,1
+San_Salvador_Wikivoyage_cleaned,Ramada Inn,13.7021039,-89.2396731,1
+San_Salvador_Wikivoyage_cleaned,Redondel Masferrer,13.70356,-89.24989,2
+San_Salvador_Wikivoyage_cleaned,Restaurante los ranchos,13.6966217,-89.2380677,1
+San_Salvador_Wikivoyage_cleaned,Scape,13.70441,-89.222035,1
+San_Salvador_Wikivoyage_cleaned,Shopping center los Heroés,13.7130981,-89.2038937,1
+San_Salvador_Wikivoyage_cleaned,Teatro Nacional,13.6986371,-89.1903826,3
+San_Salvador_Wikivoyage_cleaned,Teatro Presidente,13.6933695,-89.2414357,2
+San_Salvador_Wikivoyage_cleaned,Terminal de Occidente,13.6936382,-89.2192653,3
+San_Salvador_Wikivoyage_cleaned,Torre Futura,13.7086313,-89.2408562,1
+San_Salvador_Wikivoyage_cleaned,World Trade Center,13.7085238,-89.2416049,2
+San_Salvador_Wikivoyage_cleaned,Zona Rosa,13.689979,-89.239494,16
+San_Salvador_wikipedia,Alameda Manuel Enrique Araujo,13.6877312,-89.2364355,3
+San_Salvador_wikipedia,Asilo Sara Zaldívar,13.6786622,-89.1991674,1
+San_Salvador_wikipedia,Avenida Cuscatlán,13.6945533,-89.1918897,1
+San_Salvador_wikipedia,Avenida La Capilla,13.6871864,-89.2415943,2
+San_Salvador_wikipedia,Avenida Norte,13.7126934,-89.2036074,3
+San_Salvador_wikipedia,Bulevar Los Héroes,13.709428,-89.209339,1
+San_Salvador_wikipedia,Bulevar de los Próceres,13.682987,-89.228163,2
+San_Salvador_wikipedia,Calle Arce,13.6998498,-89.1990569,4
+San_Salvador_wikipedia,Calle El Mirador,13.710638,-89.245687,1
+San_Salvador_wikipedia,Carretera Panamericana,13.6932691,-89.2270423,1
+San_Salvador_wikipedia,Catedral Metropolitana,13.6985228,-89.1910796,4
+San_Salvador_wikipedia,Centro Financiero Gigante,13.7005749,-89.2229901,2
+San_Salvador_wikipedia,Centro Histórico,13.6988604,-89.1941269,2
+San_Salvador_wikipedia,Centro Urbano Candelaria,13.6899357,-89.1930944,1
+San_Salvador_wikipedia,Colonia Centro América,13.6763098,-89.193009,1
+San_Salvador_wikipedia,Colonia Escalón,13.7048287,-89.2414868,4
+San_Salvador_wikipedia,Colonia Flor Blanca,13.6996395,-89.2138615,1
+San_Salvador_wikipedia,Colonia La Mascota,13.695957,-89.232952,1
+San_Salvador_wikipedia,Colonia La Rábida,13.715621,-89.186022,1
+San_Salvador_wikipedia,Colonia Layco,13.7133929,-89.1966549,1
+San_Salvador_wikipedia,Colonia Maquilishuat,13.699031,-89.2442678,1
+San_Salvador_wikipedia,Colonia Miralvalle,13.70769,-89.223119,1
+San_Salvador_wikipedia,Colonia Modelo,13.67746,-89.194429,1
+San_Salvador_wikipedia,Colonia Monserrat,13.6832408,-89.2138281,1
+San_Salvador_wikipedia,Colonia San Benito,13.6933904,-89.2424473,2
+San_Salvador_wikipedia,Colonia San Francisco,13.6886521,-89.2263109,1
+San_Salvador_wikipedia,Edificio Insigne,13.6922061,-89.2383838,1
+San_Salvador_wikipedia,Embajada de Israel,13.7006105,-89.2227283,1
+San_Salvador_wikipedia,Estadio Cuscatlán,13.6811279,-89.2223484,5
+San_Salvador_wikipedia,Estadio Jorge,13.698293,-89.2154046,2
+San_Salvador_wikipedia,Galerías,13.702387,-89.229883,1
+San_Salvador_wikipedia,Hilton Princess San Salvador,13.709614,-89.24157,1
+San_Salvador_wikipedia,Hospital Rosales,13.7007445,-89.2042393,1
+San_Salvador_wikipedia,Iglesia El Calvario,13.6966202,-89.1941127,1
+San_Salvador_wikipedia,Iglesia El Rosario,13.6973445,-89.188509,1
+San_Salvador_wikipedia,Las Colinas,13.6983476,-89.1724431,1
+San_Salvador_wikipedia,Metrocentro,13.7063597,-89.2130952,1
+San_Salvador_wikipedia,Miramonte,13.7075093,-89.2166459,1
+San_Salvador_wikipedia,Monumento a la Constitución,13.7180772,-89.2224427,2
+San_Salvador_wikipedia,Monumento a la Revolución,13.692513,-89.2418364,2
+San_Salvador_wikipedia,Monumento al Divino Salvador del Mundo,13.7012746,-89.2244537,3
+San_Salvador_wikipedia,Monumento de los Héroes,13.704604,-89.215466,1
+San_Salvador_wikipedia,Museo Nacional de Antropología,13.6870101,-89.2384871,8
+San_Salvador_wikipedia,Museo Tin Marín,13.698799,-89.208925,2
+San_Salvador_wikipedia,Museo de Arte de El Salvador,13.6927716,-89.2420699,8
+San_Salvador_wikipedia,Palacio Nacional,13.6977245,-89.1918089,8
+San_Salvador_wikipedia,Parque Cuscatlán,13.698802,-89.206713,1
+San_Salvador_wikipedia,Parque Pancho Lara,13.6811606,-89.2094611,1
+San_Salvador_wikipedia,Plaza Gerardo Barrios,13.697617,-89.1911714,4
+San_Salvador_wikipedia,Plaza Libertad,13.6974443,-89.189405,4
+San_Salvador_wikipedia,Plaza Morazán,13.6993168,-89.1903383,2
+San_Salvador_wikipedia,Plaza de la Salud,13.700226,-89.204852,1
+San_Salvador_wikipedia,Portal de Occidente,13.697578,-89.1898729,1
+San_Salvador_wikipedia,Presidente Plaza,13.6912505,-89.2405061,1
+San_Salvador_wikipedia,Supreme court of justice,13.706696,-89.198516,2
+San_Salvador_wikipedia,Tabernáculo Bíblico Bautista Amigos de Israel,13.7131169,-89.2236111,2
+San_Salvador_wikipedia,Teatro Nacional,13.6986371,-89.1903826,8
+San_Salvador_wikipedia,Torre Alisios 115,13.6948583,-89.2368187,1
+San_Salvador_wikipedia,Torre Futura,13.7086313,-89.2408562,1
+San_Salvador_wikipedia,Torre Terra Alta,13.7034072,-89.2526767,1
+San_Salvador_wikipedia,World Trade Center,13.7085238,-89.2416049,3
+San_Salvador_wikipedia,Zona 2 Alcadia de San Salvador centro,13.712807,-89.210014,1
+San_Salvador_wikipedia,Zona Rosa,13.689979,-89.239494,2
+San_Salvador_wikipedia,the Ministry of Public Works,13.691426,-89.237536,1
+San_Salvador_wikitravel,Alameda Roosevelt,13.700232,-89.212871,3
+San_Salvador_wikitravel,Antigua Casa Presidencial,13.683261,-89.192892,1
+San_Salvador_wikitravel,Archivo General de la Nación,13.698844,-89.200715,1
+San_Salvador_wikitravel,Autopista Sur,13.6835398,-89.2242552,1
+San_Salvador_wikitravel,Avenida Jerusalén,13.6994764,-89.2498054,1
+San_Salvador_wikitravel,Avenida La Revolución,13.6894844,-89.2397669,1
+San_Salvador_wikitravel,Avenida Los Sisimiles,13.710866,-89.21539,2
+San_Salvador_wikitravel,Avenida Norte,13.7126934,-89.2036074,7
+San_Salvador_wikitravel,Barceló San Salvador,13.6929498,-89.2376352,1
+San_Salvador_wikitravel,Basilea Mall,13.6927612,-89.2370407,2
+San_Salvador_wikitravel,Beerhouse,13.689982,-89.227352,1
+San_Salvador_wikitravel,Biblioteca Nacional de El Salvador,13.6967435,-89.191254,1
+San_Salvador_wikitravel,Bulevar Los Héroes,13.709428,-89.209339,4
+San_Salvador_wikitravel,Bulevar de los Próceres,13.682987,-89.228163,1
+San_Salvador_wikitravel,Bulevar del Hipódromo,13.6910861,-89.2381153,10
+San_Salvador_wikitravel,Cadejo Brewing Company,13.6938396,-89.2352385,1
+San_Salvador_wikitravel,Café Café,13.7330406,-89.2657363,1
+San_Salvador_wikitravel,Calle El Mirador,13.710638,-89.245687,3
+San_Salvador_wikitravel,Calle La Mascota,13.6971682,-89.2456661,1
+San_Salvador_wikitravel,Calle La Reforma,13.6935803,-89.2328439,2
+San_Salvador_wikitravel,Calle San Salvador,13.7113181,-89.2134439,1
+San_Salvador_wikitravel,Campestre Country club,13.701726,-89.254923,1
+San_Salvador_wikitravel,Carretera Panamericana,13.6932691,-89.2270423,2
+San_Salvador_wikitravel,Castillo Venturoso,13.7001243,-89.2140693,1
+San_Salvador_wikitravel,Catedral Metropolitana,13.6985228,-89.1910796,2
+San_Salvador_wikitravel,Centro Comercial El Paseo,13.7016568,-89.2353943,1
+San_Salvador_wikitravel,Centro Histórico,13.6988604,-89.1941269,2
+San_Salvador_wikitravel,Centro de Intercambio y Solidaridad,13.721853,-89.20455,2
+San_Salvador_wikitravel,Circo,13.7042698,-89.2313829,1
+San_Salvador_wikitravel,Colonia Escalón,13.7048287,-89.2414868,22
+San_Salvador_wikitravel,Colonia Flor Blanca,13.6996395,-89.2138615,1
+San_Salvador_wikitravel,Colonia Maquilishuat,13.699031,-89.2442678,1
+San_Salvador_wikitravel,Colonia San Benito,13.6933904,-89.2424473,20
+San_Salvador_wikitravel,Colonia San Francisco,13.6886521,-89.2263109,2
+San_Salvador_wikitravel,Embajada de Brasil,13.6937748,-89.2367251,1
+San_Salvador_wikitravel,Embajada de Canadá,13.7003238,-89.2228461,1
+San_Salvador_wikitravel,Escuela Americana,13.69661,-89.2429784,1
+San_Salvador_wikitravel,Escuela Bilingüe Maquilishuat,13.6917936,-89.2437059,1
+San_Salvador_wikitravel,Escuela Panamericana,13.7117722,-89.2564091,1
+San_Salvador_wikitravel,Faisca do Brasil,13.707471,-89.213644,1
+San_Salvador_wikitravel,Galerías,13.702387,-89.229883,3
+San_Salvador_wikitravel,Hospital Diagnóstico,13.7101817,-89.2025771,1
+San_Salvador_wikitravel,Hotel Grecia Real SA de CV,13.70899,-89.213421,1
+San_Salvador_wikitravel,Hotel Mediterraneo Plaza,13.710603,-89.238517,1
+San_Salvador_wikitravel,Hotel Mirador Plaza,13.7108698,-89.2451905,1
+San_Salvador_wikitravel,Hotel Tazumal House,13.720093,-89.207353,1
+San_Salvador_wikitravel,Hotel Terraza,13.7021556,-89.2401404,1
+San_Salvador_wikitravel,Hunan Gourmet,13.701666,-89.228842,1
+San_Salvador_wikitravel,Iglesia El Rosario,13.6973445,-89.188509,1
+San_Salvador_wikitravel,La Media Cancha,13.706984,-89.214165,1
+San_Salvador_wikitravel,La Panetière,13.70188,-89.2351255,1
+San_Salvador_wikitravel,La Zona Hostel,13.6892381,-89.241513,1
+San_Salvador_wikitravel,Mercado Ex-Cuartel,13.6989482,-89.1874583,1
+San_Salvador_wikitravel,Metrocentro,13.7063597,-89.2130952,3
+San_Salvador_wikitravel,Miramonte,13.7075093,-89.2166459,3
+San_Salvador_wikitravel,Monumento al Divino Salvador del Mundo,13.7012746,-89.2244537,2
+San_Salvador_wikitravel,Museo Militar,13.6816228,-89.1930133,1
+San_Salvador_wikitravel,Museo Militar de la Fuerza Armada de El Salvador,13.6816228,-89.1930133,1
+San_Salvador_wikitravel,Museo Nacional de Antropología,13.6870101,-89.2384871,1
+San_Salvador_wikitravel,Museo Tin Marín,13.698799,-89.208925,1
+San_Salvador_wikitravel,Museo de Arte de El Salvador,13.6927716,-89.2420699,6
+San_Salvador_wikitravel,Museo de Historia Natural,13.6755025,-89.1973461,1
+San_Salvador_wikitravel,Palacio Nacional,13.6977245,-89.1918089,2
+San_Salvador_wikitravel,Parque Balboa,13.6391052,-89.1889179,2
+San_Salvador_wikitravel,Parque Saburo Hirao,13.6773253,-89.1959898,2
+San_Salvador_wikitravel,Parque Zoológico Nacional,13.6843229,-89.1952627,3
+San_Salvador_wikitravel,Paseo General Escalón,13.7041756,-89.255376,4
+San_Salvador_wikitravel,Plaza Futura,13.7082145,-89.2409167,4
+San_Salvador_wikitravel,Plaza Gerardo Barrios,13.697617,-89.1911714,1
+San_Salvador_wikitravel,Plaza Libertad,13.6974443,-89.189405,1
+San_Salvador_wikitravel,Plaza Mundo,13.701302,-89.2244449,1
+San_Salvador_wikitravel,Plaza Villavicencio,13.703532,-89.247144,1
+San_Salvador_wikitravel,Ramada Inn,13.7021039,-89.2396731,1
+San_Salvador_wikitravel,Redondel Masferrer,13.70356,-89.24989,3
+San_Salvador_wikitravel,Restaurante Basilea,13.6928709,-89.2370479,1
+San_Salvador_wikitravel,Restaurante los ranchos,13.6966217,-89.2380677,1
+San_Salvador_wikitravel,Scape,13.70441,-89.222035,2
+San_Salvador_wikitravel,Shopping center los Heroés,13.7130981,-89.2038937,1
+San_Salvador_wikitravel,Suites Las Palmas Aparthotel,13.691294,-89.237744,1
+San_Salvador_wikitravel,Teatro Nacional,13.6986371,-89.1903826,1
+San_Salvador_wikitravel,Teatro Presidente,13.6933695,-89.2414357,1
+San_Salvador_wikitravel,Terminal de Occidente,13.6936382,-89.2192653,2
+San_Salvador_wikitravel,Zona Rosa,13.689979,-89.239494,28

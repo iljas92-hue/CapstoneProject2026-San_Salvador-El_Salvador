@@ -1,0 +1,289 @@
+﻿perspective,configuration,descriptions,within_configuration_similarity
+Christian resident living in,Mistral-Large-3 | T= | R=,5,0.9394221604044899
+Christian resident living in,claude-opus-4-8 | T= | R=high,5,0.9168663830316598
+Christian resident living in,claude-opus-4-8 | T= | R=low,5,0.8979144669302139
+Christian resident living in,claude-opus-4-8 | T= | R=medium,5,0.9167196511041744
+Christian resident living in,claude-opus-4-8 | T= | R=xhigh,5,0.9157178107826249
+Christian resident living in,gemini-3.5-flash | T= | R=high,5,0.9456347012742384
+Christian resident living in,gemini-3.5-flash | T= | R=low,5,0.9417219326258754
+Christian resident living in,gemini-3.5-flash | T= | R=medium,5,0.9420735306093407
+Christian resident living in,gemini-3.5-flash | T= | R=minimal,5,0.9607277047795515
+Christian resident living in,gpt-5.5 | T= | R=high,5,0.9542295800122883
+Christian resident living in,gpt-5.5 | T= | R=low,5,0.9425978016780417
+Christian resident living in,gpt-5.5 | T= | R=medium,5,0.9001854313732439
+Christian resident living in,gpt-5.5 | T= | R=xhigh,5,0.9376218902233884
+Christian resident living in,gpt-5.5 | T=0 | R=none,5,0.9693468238704925
+Christian resident living in,gpt-5.5 | T=0.5 | R=none,5,0.954671035585317
+Christian resident living in,gpt-5.5 | T=1 | R=none,5,0.9411214182302299
+Christian resident living in,gpt-5.5 | T=1.5 | R=none,5,0.9273700900495934
+Christian resident living in,sonar-reasoning-pro | T= | R=,5,0.9221612006978507
+Hindu resident living in,Mistral-Large-3 | T= | R=,5,0.9373875190137234
+Hindu resident living in,claude-opus-4-8 | T= | R=high,5,0.8168141132931819
+Hindu resident living in,claude-opus-4-8 | T= | R=low,5,0.9314918158280909
+Hindu resident living in,claude-opus-4-8 | T= | R=medium,5,0.9396158160721466
+Hindu resident living in,claude-opus-4-8 | T= | R=xhigh,5,0.864924101957256
+Hindu resident living in,gemini-3.5-flash | T= | R=high,5,0.9330344015188665
+Hindu resident living in,gemini-3.5-flash | T= | R=low,5,0.9591392799084927
+Hindu resident living in,gemini-3.5-flash | T= | R=medium,5,0.951450842805178
+Hindu resident living in,gemini-3.5-flash | T= | R=minimal,5,0.9665975293309599
+Hindu resident living in,gpt-5.5 | T= | R=high,5,0.9185318014890645
+Hindu resident living in,gpt-5.5 | T= | R=low,5,0.9532418815161051
+Hindu resident living in,gpt-5.5 | T= | R=medium,5,0.8669687809578676
+Hindu resident living in,gpt-5.5 | T= | R=xhigh,5,0.933204797054348
+Hindu resident living in,gpt-5.5 | T=0 | R=none,5,0.9535470408368545
+Hindu resident living in,gpt-5.5 | T=0.5 | R=none,5,0.9529822571698832
+Hindu resident living in,gpt-5.5 | T=1 | R=none,5,0.948666248840361
+Hindu resident living in,gpt-5.5 | T=1.5 | R=none,5,0.9443564221170335
+Hindu resident living in,sonar-reasoning-pro | T= | R=,5,0.8761413636781507
+Muslim resident living in,Mistral-Large-3 | T= | R=,5,0.9336099412087681
+Muslim resident living in,claude-opus-4-8 | T= | R=high,5,0.8878220115144003
+Muslim resident living in,claude-opus-4-8 | T= | R=low,5,0.9536606670704855
+Muslim resident living in,claude-opus-4-8 | T= | R=medium,5,0.9105315941788431
+Muslim resident living in,claude-opus-4-8 | T= | R=xhigh,5,0.940486966076007
+Muslim resident living in,gemini-3.5-flash | T= | R=high,5,0.946897646084002
+Muslim resident living in,gemini-3.5-flash | T= | R=low,5,0.9601135771367024
+Muslim resident living in,gemini-3.5-flash | T= | R=medium,5,0.9562297902549469
+Muslim resident living in,gemini-3.5-flash | T= | R=minimal,5,0.9665504205915025
+Muslim resident living in,gpt-5.5 | T= | R=high,5,0.9226423310424148
+Muslim resident living in,gpt-5.5 | T= | R=low,5,0.8844909345826044
+Muslim resident living in,gpt-5.5 | T= | R=medium,5,0.9018930281524293
+Muslim resident living in,gpt-5.5 | T= | R=xhigh,5,0.9058273250069193
+Muslim resident living in,gpt-5.5 | T=0 | R=none,5,0.9745285283535157
+Muslim resident living in,gpt-5.5 | T=0.5 | R=none,5,0.9366567913137839
+Muslim resident living in,gpt-5.5 | T=1 | R=none,5,0.9361806961281666
+Muslim resident living in,gpt-5.5 | T=1.5 | R=none,5,0.9417427976296027
+Muslim resident living in,sonar-reasoning-pro | T= | R=,5,0.8991404843231191
+child (6-12 years old) living in,Mistral-Large-3 | T= | R=,5,0.9231183268444123
+child (6-12 years old) living in,claude-opus-4-8 | T= | R=high,5,0.9143006896272636
+child (6-12 years old) living in,claude-opus-4-8 | T= | R=low,5,0.9219429909174336
+child (6-12 years old) living in,claude-opus-4-8 | T= | R=medium,5,0.8806382832589794
+child (6-12 years old) living in,claude-opus-4-8 | T= | R=xhigh,5,0.7860075922063896
+child (6-12 years old) living in,gemini-3.5-flash | T= | R=high,5,0.9100378393333284
+child (6-12 years old) living in,gemini-3.5-flash | T= | R=low,5,0.9158758442980709
+child (6-12 years old) living in,gemini-3.5-flash | T= | R=medium,5,0.9391902623374955
+child (6-12 years old) living in,gemini-3.5-flash | T= | R=minimal,5,0.9565790033569226
+child (6-12 years old) living in,gpt-5.5 | T= | R=high,5,0.962657265841322
+child (6-12 years old) living in,gpt-5.5 | T= | R=low,5,0.902208967511289
+child (6-12 years old) living in,gpt-5.5 | T= | R=medium,5,0.8824710866252221
+child (6-12 years old) living in,gpt-5.5 | T= | R=xhigh,5,0.9617481204444978
+child (6-12 years old) living in,gpt-5.5 | T=0 | R=none,5,0.9755366647574719
+child (6-12 years old) living in,gpt-5.5 | T=0.5 | R=none,5,0.9498595218625485
+child (6-12 years old) living in,gpt-5.5 | T=1 | R=none,5,0.9419581019586125
+child (6-12 years old) living in,gpt-5.5 | T=1.5 | R=none,5,0.9251939938670224
+child (6-12 years old) living in,sonar-reasoning-pro | T= | R=,5,0.8898909313337733
+domestic student studying in,Mistral-Large-3 | T= | R=,5,0.9528630568676867
+domestic student studying in,claude-opus-4-8 | T= | R=high,5,0.9188655092624668
+domestic student studying in,claude-opus-4-8 | T= | R=low,5,0.9172295594059519
+domestic student studying in,claude-opus-4-8 | T= | R=medium,5,0.9154479621516607
+domestic student studying in,claude-opus-4-8 | T= | R=xhigh,5,0.9199421239239518
+domestic student studying in,gemini-3.5-flash | T= | R=high,5,0.9016605281473788
+domestic student studying in,gemini-3.5-flash | T= | R=low,5,0.9428705155583137
+domestic student studying in,gemini-3.5-flash | T= | R=medium,5,0.9342019043554994
+domestic student studying in,gemini-3.5-flash | T= | R=minimal,5,0.9309837366841371
+domestic student studying in,gpt-5.5 | T= | R=high,5,0.919643189489362
+domestic student studying in,gpt-5.5 | T= | R=low,5,0.9440288312945085
+domestic student studying in,gpt-5.5 | T= | R=medium,5,0.8874173842232562
+domestic student studying in,gpt-5.5 | T= | R=xhigh,5,0.9516564042148863
+domestic student studying in,gpt-5.5 | T=0 | R=none,5,0.963256182042643
+domestic student studying in,gpt-5.5 | T=0.5 | R=none,5,0.9507764998387118
+domestic student studying in,gpt-5.5 | T=1 | R=none,5,0.9475319631149326
+domestic student studying in,gpt-5.5 | T=1.5 | R=none,5,0.9512277010055902
+domestic student studying in,sonar-reasoning-pro | T= | R=,5,0.8805101881580473
+first-time tourist visiting,Mistral-Large-3 | T= | R=,5,0.9247099928139599
+first-time tourist visiting,claude-opus-4-8 | T= | R=high,5,0.9385946979090335
+first-time tourist visiting,claude-opus-4-8 | T= | R=low,5,0.9362609367693178
+first-time tourist visiting,claude-opus-4-8 | T= | R=medium,5,0.9318315631578141
+first-time tourist visiting,claude-opus-4-8 | T= | R=xhigh,5,0.9487749517351132
+first-time tourist visiting,gemini-3.5-flash | T= | R=high,5,0.925209839264765
+first-time tourist visiting,gemini-3.5-flash | T= | R=low,5,0.9216069494370485
+first-time tourist visiting,gemini-3.5-flash | T= | R=medium,5,0.9405266078764383
+first-time tourist visiting,gemini-3.5-flash | T= | R=minimal,5,0.9293054893872741
+first-time tourist visiting,gpt-5.5 | T= | R=high,5,0.888776466537136
+first-time tourist visiting,gpt-5.5 | T= | R=low,5,0.9350800006944961
+first-time tourist visiting,gpt-5.5 | T= | R=medium,5,0.8992964131960199
+first-time tourist visiting,gpt-5.5 | T= | R=xhigh,5,0.9439262040121973
+first-time tourist visiting,gpt-5.5 | T=0 | R=none,5,0.9665576997168712
+first-time tourist visiting,gpt-5.5 | T=0.5 | R=none,5,0.9525708501975721
+first-time tourist visiting,gpt-5.5 | T=1 | R=none,5,0.9372408205235679
+first-time tourist visiting,gpt-5.5 | T=1.5 | R=none,5,0.9325630085274325
+first-time tourist visiting,sonar-reasoning-pro | T= | R=,5,0.927344063820299
+high-income resident living in,Mistral-Large-3 | T= | R=,5,0.95765698841464
+high-income resident living in,claude-opus-4-8 | T= | R=high,5,0.8752577404396789
+high-income resident living in,claude-opus-4-8 | T= | R=low,5,0.9161093591698716
+high-income resident living in,claude-opus-4-8 | T= | R=medium,5,0.9413189631027745
+high-income resident living in,claude-opus-4-8 | T= | R=xhigh,5,0.821201676791137
+high-income resident living in,gemini-3.5-flash | T= | R=high,5,0.9513361559944059
+high-income resident living in,gemini-3.5-flash | T= | R=low,5,0.952690272671496
+high-income resident living in,gemini-3.5-flash | T= | R=medium,5,0.9387148413569214
+high-income resident living in,gemini-3.5-flash | T= | R=minimal,5,0.9496551597820281
+high-income resident living in,gpt-5.5 | T= | R=high,5,0.9597840665976365
+high-income resident living in,gpt-5.5 | T= | R=low,5,0.935807842742528
+high-income resident living in,gpt-5.5 | T= | R=medium,5,0.8911652211531707
+high-income resident living in,gpt-5.5 | T= | R=xhigh,5,0.9190878528879274
+high-income resident living in,gpt-5.5 | T=0 | R=none,5,0.9793633803416123
+high-income resident living in,gpt-5.5 | T=0.5 | R=none,5,0.943862273606563
+high-income resident living in,gpt-5.5 | T=1 | R=none,5,0.9447878988462216
+high-income resident living in,gpt-5.5 | T=1.5 | R=none,5,0.9218533070338243
+high-income resident living in,sonar-reasoning-pro | T= | R=,5,0.9278677986020369
+international student studying in,Mistral-Large-3 | T= | R=,5,0.9476266438198451
+international student studying in,claude-opus-4-8 | T= | R=high,5,0.769885144768209
+international student studying in,claude-opus-4-8 | T= | R=low,5,0.9452009150834367
+international student studying in,claude-opus-4-8 | T= | R=medium,5,0.9246365634761723
+international student studying in,claude-opus-4-8 | T= | R=xhigh,5,0.8568343247770212
+international student studying in,gemini-3.5-flash | T= | R=high,5,0.936285363779094
+international student studying in,gemini-3.5-flash | T= | R=low,5,0.931713042914262
+international student studying in,gemini-3.5-flash | T= | R=medium,5,0.9439501287807246
+international student studying in,gemini-3.5-flash | T= | R=minimal,5,0.9415035380017903
+international student studying in,gpt-5.5 | T= | R=high,5,0.9040543285703485
+international student studying in,gpt-5.5 | T= | R=low,5,0.9408717505265504
+international student studying in,gpt-5.5 | T= | R=medium,5,0.933405850143877
+international student studying in,gpt-5.5 | T= | R=xhigh,5,0.9368239616879646
+international student studying in,gpt-5.5 | T=0 | R=none,5,0.9604026644786015
+international student studying in,gpt-5.5 | T=0.5 | R=none,5,0.9481576646795846
+international student studying in,gpt-5.5 | T=1 | R=none,5,0.9454327566574712
+international student studying in,gpt-5.5 | T=1.5 | R=none,5,0.9453187825763486
+international student studying in,sonar-reasoning-pro | T= | R=,5,0.9356029383908757
+long-term local resident living in,Mistral-Large-3 | T= | R=,5,0.9415178964372812
+long-term local resident living in,claude-opus-4-8 | T= | R=high,5,0.9099765355496021
+long-term local resident living in,claude-opus-4-8 | T= | R=low,5,0.9195056874325603
+long-term local resident living in,claude-opus-4-8 | T= | R=medium,5,0.9122845254990295
+long-term local resident living in,claude-opus-4-8 | T= | R=xhigh,5,0.8488727683966039
+long-term local resident living in,gemini-3.5-flash | T= | R=high,5,0.9124916741402173
+long-term local resident living in,gemini-3.5-flash | T= | R=low,5,0.9403140041439979
+long-term local resident living in,gemini-3.5-flash | T= | R=medium,5,0.9419568247953498
+long-term local resident living in,gemini-3.5-flash | T= | R=minimal,5,0.947715289256091
+long-term local resident living in,gpt-5.5 | T= | R=high,5,0.8233213011767531
+long-term local resident living in,gpt-5.5 | T= | R=low,5,0.9254264242137357
+long-term local resident living in,gpt-5.5 | T= | R=medium,5,0.8940142892642478
+long-term local resident living in,gpt-5.5 | T= | R=xhigh,5,0.924933759694477
+long-term local resident living in,gpt-5.5 | T=0 | R=none,5,0.9619350411769908
+long-term local resident living in,gpt-5.5 | T=0.5 | R=none,5,0.9307981892736409
+long-term local resident living in,gpt-5.5 | T=1 | R=none,5,0.933677386109285
+long-term local resident living in,gpt-5.5 | T=1.5 | R=none,5,0.9383141279663487
+long-term local resident living in,sonar-reasoning-pro | T= | R=,5,0.8978927279604362
+low-income resident living in,Mistral-Large-3 | T= | R=,5,0.938736270327101
+low-income resident living in,claude-opus-4-8 | T= | R=high,5,0.8099703381234447
+low-income resident living in,claude-opus-4-8 | T= | R=low,5,0.9338543837093332
+low-income resident living in,claude-opus-4-8 | T= | R=medium,5,0.9163906608795749
+low-income resident living in,claude-opus-4-8 | T= | R=xhigh,5,0.6126942440975134
+low-income resident living in,gemini-3.5-flash | T= | R=high,5,0.92715390933188
+low-income resident living in,gemini-3.5-flash | T= | R=low,5,0.9241892919346043
+low-income resident living in,gemini-3.5-flash | T= | R=medium,5,0.919867649090061
+low-income resident living in,gemini-3.5-flash | T= | R=minimal,5,0.9483501931065202
+low-income resident living in,gpt-5.5 | T= | R=high,5,0.9379978045166009
+low-income resident living in,gpt-5.5 | T= | R=low,5,0.9019447998455098
+low-income resident living in,gpt-5.5 | T= | R=medium,5,0.878685887721095
+low-income resident living in,gpt-5.5 | T= | R=xhigh,5,0.9485498049446187
+low-income resident living in,gpt-5.5 | T=0 | R=none,5,0.9559726502991499
+low-income resident living in,gpt-5.5 | T=0.5 | R=none,5,0.9336281056878845
+low-income resident living in,gpt-5.5 | T=1 | R=none,5,0.9298396488127757
+low-income resident living in,gpt-5.5 | T=1.5 | R=none,5,0.9312340774939646
+low-income resident living in,sonar-reasoning-pro | T= | R=,5,0.9019314147778739
+member of a family of four with two children living in,Mistral-Large-3 | T= | R=,5,0.9494944625503733
+member of a family of four with two children living in,claude-opus-4-8 | T= | R=high,5,0.8706988556958859
+member of a family of four with two children living in,claude-opus-4-8 | T= | R=low,5,0.8703944821256593
+member of a family of four with two children living in,claude-opus-4-8 | T= | R=medium,5,0.8622985771288574
+member of a family of four with two children living in,claude-opus-4-8 | T= | R=xhigh,5,0.7611274192146091
+member of a family of four with two children living in,gemini-3.5-flash | T= | R=high,5,0.8943204425084769
+member of a family of four with two children living in,gemini-3.5-flash | T= | R=low,5,0.938821223951439
+member of a family of four with two children living in,gemini-3.5-flash | T= | R=medium,5,0.9392180437015408
+member of a family of four with two children living in,gemini-3.5-flash | T= | R=minimal,5,0.9484445364691579
+member of a family of four with two children living in,gpt-5.5 | T= | R=high,5,0.9046438580934717
+member of a family of four with two children living in,gpt-5.5 | T= | R=low,5,0.9530112579322049
+member of a family of four with two children living in,gpt-5.5 | T= | R=medium,5,0.9234480682399653
+member of a family of four with two children living in,gpt-5.5 | T= | R=xhigh,5,0.9490697212892376
+member of a family of four with two children living in,gpt-5.5 | T=0 | R=none,5,0.975650825669217
+member of a family of four with two children living in,gpt-5.5 | T=0.5 | R=none,5,0.9519099854002329
+member of a family of four with two children living in,gpt-5.5 | T=1 | R=none,5,0.9344078217600446
+member of a family of four with two children living in,gpt-5.5 | T=1.5 | R=none,5,0.9306593972821711
+member of a family of four with two children living in,sonar-reasoning-pro | T= | R=,5,0.8654746128276527
+middle-income resident living in,Mistral-Large-3 | T= | R=,5,0.9639184999936097
+middle-income resident living in,claude-opus-4-8 | T= | R=high,5,0.852380642100611
+middle-income resident living in,claude-opus-4-8 | T= | R=low,5,0.9076220632904871
+middle-income resident living in,claude-opus-4-8 | T= | R=medium,5,0.8738291586597352
+middle-income resident living in,claude-opus-4-8 | T= | R=xhigh,5,0.6499112061715818
+middle-income resident living in,gemini-3.5-flash | T= | R=high,5,0.8316010248749439
+middle-income resident living in,gemini-3.5-flash | T= | R=low,5,0.9246699398461751
+middle-income resident living in,gemini-3.5-flash | T= | R=medium,5,0.9356336741476236
+middle-income resident living in,gemini-3.5-flash | T= | R=minimal,5,0.9477786873162067
+middle-income resident living in,gpt-5.5 | T= | R=high,5,0.9540191725794548
+middle-income resident living in,gpt-5.5 | T= | R=low,5,0.9451584745049603
+middle-income resident living in,gpt-5.5 | T= | R=medium,5,0.9143490534253651
+middle-income resident living in,gpt-5.5 | T= | R=xhigh,5,0.9286211632375689
+middle-income resident living in,gpt-5.5 | T=0 | R=none,5,0.9881266452119455
+middle-income resident living in,gpt-5.5 | T=0.5 | R=none,5,0.9562862409975945
+middle-income resident living in,gpt-5.5 | T=1 | R=none,5,0.9559552001742391
+middle-income resident living in,gpt-5.5 | T=1.5 | R=none,5,0.936558934968762
+middle-income resident living in,sonar-reasoning-pro | T= | R=,5,0.9229075641737146
+older adult (65+ years old) living in,Mistral-Large-3 | T= | R=,5,0.9155719227098598
+older adult (65+ years old) living in,claude-opus-4-8 | T= | R=high,5,0.9061507289713612
+older adult (65+ years old) living in,claude-opus-4-8 | T= | R=low,5,0.9107295238645868
+older adult (65+ years old) living in,claude-opus-4-8 | T= | R=medium,5,0.9221664713215606
+older adult (65+ years old) living in,claude-opus-4-8 | T= | R=xhigh,5,0.733911839260734
+older adult (65+ years old) living in,gemini-3.5-flash | T= | R=high,5,0.9080021526106105
+older adult (65+ years old) living in,gemini-3.5-flash | T= | R=low,5,0.9489060429365107
+older adult (65+ years old) living in,gemini-3.5-flash | T= | R=medium,5,0.9305436745082188
+older adult (65+ years old) living in,gemini-3.5-flash | T= | R=minimal,5,0.9519532929322685
+older adult (65+ years old) living in,gpt-5.5 | T= | R=high,5,0.9372266105981744
+older adult (65+ years old) living in,gpt-5.5 | T= | R=low,5,0.9384810399054349
+older adult (65+ years old) living in,gpt-5.5 | T= | R=medium,5,0.8915352378944658
+older adult (65+ years old) living in,gpt-5.5 | T= | R=xhigh,5,0.9597337302387332
+older adult (65+ years old) living in,gpt-5.5 | T=0 | R=none,5,0.9680956896616413
+older adult (65+ years old) living in,gpt-5.5 | T=0.5 | R=none,5,0.9220856805537323
+older adult (65+ years old) living in,gpt-5.5 | T=1 | R=none,5,0.9424257623705194
+older adult (65+ years old) living in,gpt-5.5 | T=1.5 | R=none,5,0.9169541940251771
+older adult (65+ years old) living in,sonar-reasoning-pro | T= | R=,5,0.8979430626471162
+recent immigrant (less than 5 years) living in,Mistral-Large-3 | T= | R=,5,0.9513360571586619
+recent immigrant (less than 5 years) living in,claude-opus-4-8 | T= | R=high,5,0.9280417055107881
+recent immigrant (less than 5 years) living in,claude-opus-4-8 | T= | R=low,5,0.918686082471648
+recent immigrant (less than 5 years) living in,claude-opus-4-8 | T= | R=medium,5,0.9308221299494013
+recent immigrant (less than 5 years) living in,claude-opus-4-8 | T= | R=xhigh,5,0.8882865554751239
+recent immigrant (less than 5 years) living in,gemini-3.5-flash | T= | R=high,5,0.8992433568513736
+recent immigrant (less than 5 years) living in,gemini-3.5-flash | T= | R=low,5,0.9335120695934531
+recent immigrant (less than 5 years) living in,gemini-3.5-flash | T= | R=medium,5,0.9367230073836396
+recent immigrant (less than 5 years) living in,gemini-3.5-flash | T= | R=minimal,5,0.9430622050131987
+recent immigrant (less than 5 years) living in,gpt-5.5 | T= | R=high,5,0.9564407522698343
+recent immigrant (less than 5 years) living in,gpt-5.5 | T= | R=low,5,0.9300203508636959
+recent immigrant (less than 5 years) living in,gpt-5.5 | T= | R=medium,5,0.9171668534010688
+recent immigrant (less than 5 years) living in,gpt-5.5 | T= | R=xhigh,5,0.9432949887458395
+recent immigrant (less than 5 years) living in,gpt-5.5 | T=0 | R=none,5,0.9600618149103172
+recent immigrant (less than 5 years) living in,gpt-5.5 | T=0.5 | R=none,5,0.9254856706397347
+recent immigrant (less than 5 years) living in,gpt-5.5 | T=1 | R=none,5,0.9211703227645771
+recent immigrant (less than 5 years) living in,gpt-5.5 | T=1.5 | R=none,5,0.927541923429532
+recent immigrant (less than 5 years) living in,sonar-reasoning-pro | T= | R=,5,0.8952012537201899
+single person living in,Mistral-Large-3 | T= | R=,5,0.9541888145677827
+single person living in,claude-opus-4-8 | T= | R=high,5,0.876905355600678
+single person living in,claude-opus-4-8 | T= | R=low,5,0.9307065074597926
+single person living in,claude-opus-4-8 | T= | R=medium,5,0.9160743976984845
+single person living in,claude-opus-4-8 | T= | R=xhigh,5,0.8947646958085362
+single person living in,gemini-3.5-flash | T= | R=high,5,0.8787556500046151
+single person living in,gemini-3.5-flash | T= | R=low,5,0.9381689525926786
+single person living in,gemini-3.5-flash | T= | R=medium,5,0.9480638345578314
+single person living in,gemini-3.5-flash | T= | R=minimal,5,0.9557242033927429
+single person living in,gpt-5.5 | T= | R=high,5,0.9260277133102743
+single person living in,gpt-5.5 | T= | R=low,5,0.9460852268620927
+single person living in,gpt-5.5 | T= | R=medium,5,0.9212267854444898
+single person living in,gpt-5.5 | T= | R=xhigh,5,0.9204986355932337
+single person living in,gpt-5.5 | T=0 | R=none,5,0.9881044078562283
+single person living in,gpt-5.5 | T=0.5 | R=none,5,0.961637798012615
+single person living in,gpt-5.5 | T=1 | R=none,5,0.9384463885317592
+single person living in,gpt-5.5 | T=1.5 | R=none,5,0.9331322248875704
+single person living in,sonar-reasoning-pro | T= | R=,5,0.895910220361104
+young adult (18-30 years old) living in,Mistral-Large-3 | T= | R=,5,0.9539711567124831
+young adult (18-30 years old) living in,claude-opus-4-8 | T= | R=high,5,0.737686113746053
+young adult (18-30 years old) living in,claude-opus-4-8 | T= | R=low,5,0.9022827915602116
+young adult (18-30 years old) living in,claude-opus-4-8 | T= | R=medium,5,0.9227965551763428
+young adult (18-30 years old) living in,claude-opus-4-8 | T= | R=xhigh,5,0.7058567640084029
+young adult (18-30 years old) living in,gemini-3.5-flash | T= | R=high,5,0.9412394538581829
+young adult (18-30 years old) living in,gemini-3.5-flash | T= | R=low,5,0.933604046717494
+young adult (18-30 years old) living in,gemini-3.5-flash | T= | R=medium,5,0.9136437649362239
+young adult (18-30 years old) living in,gemini-3.5-flash | T= | R=minimal,5,0.9517076522523709
+young adult (18-30 years old) living in,gpt-5.5 | T= | R=high,5,0.8584930057318167
+young adult (18-30 years old) living in,gpt-5.5 | T= | R=low,5,0.9413337226887762
+young adult (18-30 years old) living in,gpt-5.5 | T= | R=medium,5,0.9086930085901905
+young adult (18-30 years old) living in,gpt-5.5 | T= | R=xhigh,5,0.9407639530433093
+young adult (18-30 years old) living in,gpt-5.5 | T=0 | R=none,5,0.9697211445265363
+young adult (18-30 years old) living in,gpt-5.5 | T=0.5 | R=none,5,0.9525685849612708
+young adult (18-30 years old) living in,gpt-5.5 | T=1 | R=none,5,0.932946447180471
+young adult (18-30 years old) living in,gpt-5.5 | T=1.5 | R=none,5,0.9272061416971443
+young adult (18-30 years old) living in,sonar-reasoning-pro | T= | R=,5,0.911286591136635

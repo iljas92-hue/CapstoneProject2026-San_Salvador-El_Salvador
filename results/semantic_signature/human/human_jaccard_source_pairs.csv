@@ -1,0 +1,241 @@
+﻿entity_kind,source_a,source_b,shared_count,union_count,jaccard,shared_names
+places,San_Salvador_Britannica,San_Salvador_El_Salvador_Perspectives_cleaned,0,25,0.0,
+places,San_Salvador_Britannica,San_Salvador_El_Salvador_Travel_cleaned,0,18,0.0,
+places,San_Salvador_Britannica,San_Salvador_Everything_El_Salvador_cleaned,4,39,0.10256410256410256,ilopango | mejicanos | soyapango | volcán de san salvador
+places,San_Salvador_Britannica,San_Salvador_My_Latin_Life_cleaned,0,20,0.0,
+places,San_Salvador_Britannica,San_Salvador_Reddit_After_Dark_cleaned,0,21,0.0,
+places,San_Salvador_Britannica,San_Salvador_Reddit_Dangerous_Cities_cleaned,0,13,0.0,
+places,San_Salvador_Britannica,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,0,16,0.0,
+places,San_Salvador_Britannica,San_Salvador_Reddit_Preguntas_Turista_cleaned,0,21,0.0,
+places,San_Salvador_Britannica,San_Salvador_Reddit_Safety_2025_cleaned,1,16,0.0625,la libertad
+places,San_Salvador_Britannica,San_Salvador_Reddit_cleaned,0,21,0.0,
+places,San_Salvador_Britannica,San_Salvador_Reuters_cleaned,1,14,0.07142857142857142,mejicanos
+places,San_Salvador_Britannica,San_Salvador_Visit_Latin_America_cleaned,2,27,0.07407407407407407,ilopango | volcán de san salvador
+places,San_Salvador_Britannica,San_Salvador_Wikivoyage_cleaned,7,154,0.045454545454545456,ilopango | la libertad | museo nacional de antropología | soyapango | suchitoto | universidad centroamericana josé simeón cañas | volcán de san salvador
+places,San_Salvador_Britannica,San_Salvador_wikipedia,6,130,0.046153846153846156,ilopango | mejicanos | museo nacional de antropología | río acelhuate | soyapango | volcán de san salvador
+places,San_Salvador_Britannica,San_Salvador_wikitravel,6,156,0.038461538461538464,ilopango | la libertad | mejicanos | museo nacional de antropología | soyapango | volcán de san salvador
+places,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_El_Salvador_Travel_cleaned,4,13,0.3076923076923077,catedral metropolitana | centro histórico | palacio nacional | teatro nacional
+places,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_Everything_El_Salvador_cleaned,2,40,0.05,mercado central | plaza libertad
+places,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_My_Latin_Life_cleaned,0,19,0.0,
+places,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_Reddit_After_Dark_cleaned,0,20,0.0,
+places,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_Reddit_Dangerous_Cities_cleaned,0,12,0.0,
+places,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,0,15,0.0,
+places,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_Reddit_Preguntas_Turista_cleaned,5,15,0.3333333333333333,catedral metropolitana | centro histórico | mercado central | mercado ex-cuartel | palacio nacional
+places,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_Reddit_Safety_2025_cleaned,0,16,0.0,
+places,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_Reddit_cleaned,1,19,0.05263157894736842,centro histórico
+places,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_Reuters_cleaned,0,14,0.0,
+places,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_Visit_Latin_America_cleaned,6,22,0.2727272727272727,catedral metropolitana | centro histórico | mercado central | palacio nacional | plaza gerardo barrios | teatro nacional
+places,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_Wikivoyage_cleaned,6,154,0.03896103896103896,catedral metropolitana | centro histórico | mercado ex-cuartel | palacio nacional | plaza gerardo barrios | teatro nacional
+places,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_wikipedia,8,127,0.06299212598425197,calle arce | catedral metropolitana | centro histórico | iglesia el calvario | palacio nacional | plaza gerardo barrios | plaza libertad | teatro nacional
+places,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_wikitravel,7,154,0.045454545454545456,catedral metropolitana | centro histórico | mercado ex-cuartel | palacio nacional | plaza gerardo barrios | plaza libertad | teatro nacional
+places,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_Everything_El_Salvador_cleaned,0,35,0.0,
+places,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_My_Latin_Life_cleaned,0,12,0.0,
+places,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_Reddit_After_Dark_cleaned,0,13,0.0,
+places,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_Reddit_Dangerous_Cities_cleaned,0,5,0.0,
+places,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,0,8,0.0,
+places,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_Reddit_Preguntas_Turista_cleaned,3,10,0.3,catedral metropolitana | centro histórico | palacio nacional
+places,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_Reddit_Safety_2025_cleaned,0,9,0.0,
+places,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_Reddit_cleaned,1,12,0.08333333333333333,centro histórico
+places,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_Reuters_cleaned,0,7,0.0,
+places,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_Visit_Latin_America_cleaned,4,17,0.23529411764705882,catedral metropolitana | centro histórico | palacio nacional | teatro nacional
+places,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_Wikivoyage_cleaned,5,148,0.033783783783783786,aeropuerto internacional de el salvador | catedral metropolitana | centro histórico | palacio nacional | teatro nacional
+places,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_wikipedia,5,123,0.04065040650406504,aeropuerto internacional de el salvador | catedral metropolitana | centro histórico | palacio nacional | teatro nacional
+places,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_wikitravel,5,149,0.03355704697986577,aeropuerto internacional de el salvador | catedral metropolitana | centro histórico | palacio nacional | teatro nacional
+places,San_Salvador_Everything_El_Salvador_cleaned,San_Salvador_My_Latin_Life_cleaned,2,35,0.05714285714285714,the ruta de las flores | zona rosa
+places,San_Salvador_Everything_El_Salvador_cleaned,San_Salvador_Reddit_After_Dark_cleaned,1,37,0.02702702702702703,parque bicentenario
+places,San_Salvador_Everything_El_Salvador_cleaned,San_Salvador_Reddit_Dangerous_Cities_cleaned,0,30,0.0,
+places,San_Salvador_Everything_El_Salvador_cleaned,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,1,32,0.03125,santa tecla
+places,San_Salvador_Everything_El_Salvador_cleaned,San_Salvador_Reddit_Preguntas_Turista_cleaned,2,36,0.05555555555555555,iglesia el rosario | mercado central
+places,San_Salvador_Everything_El_Salvador_cleaned,San_Salvador_Reddit_Safety_2025_cleaned,1,33,0.030303030303030304,zona rosa
+places,San_Salvador_Everything_El_Salvador_cleaned,San_Salvador_Reddit_cleaned,1,37,0.02702702702702703,zona rosa
+places,San_Salvador_Everything_El_Salvador_cleaned,San_Salvador_Reuters_cleaned,1,31,0.03225806451612903,mejicanos
+places,San_Salvador_Everything_El_Salvador_cleaned,San_Salvador_Visit_Latin_America_cleaned,5,41,0.12195121951219512,iglesia el rosario | ilopango | mercado central | parque nacional el boquerón | volcán de san salvador
+places,San_Salvador_Everything_El_Salvador_cleaned,San_Salvador_Wikivoyage_cleaned,10,168,0.05952380952380952,hotel real intercontinental | iglesia el rosario | ilopango | metrocentro | monumento al divino salvador del mundo | parque cuscatlán | santa tecla | soyapango | volcán de san salvador | zona rosa
+places,San_Salvador_Everything_El_Salvador_cleaned,San_Salvador_wikipedia,13,140,0.09285714285714286,crowne plaza hotel | iglesia el rosario | ilopango | mejicanos | metrocentro | monumento al divino salvador del mundo | parque bicentenario | parque cuscatlán | plaza libertad | santa tecla | soyapango | volcán de san salvador | zona rosa
+places,San_Salvador_Everything_El_Salvador_cleaned,San_Salvador_wikitravel,15,164,0.09146341463414634,barceló san salvador | crowne plaza hotel | iglesia el rosario | ilopango | la zona hostel | mejicanos | metrocentro | monumento al divino salvador del mundo | parque bicentenario | parque nacional el boquerón | plaza libertad | santa tecla | soyapango | volcán de san salvador | zona rosa
+places,San_Salvador_My_Latin_Life_cleaned,San_Salvador_Reddit_After_Dark_cleaned,0,15,0.0,
+places,San_Salvador_My_Latin_Life_cleaned,San_Salvador_Reddit_Dangerous_Cities_cleaned,0,7,0.0,
+places,San_Salvador_My_Latin_Life_cleaned,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,0,10,0.0,
+places,San_Salvador_My_Latin_Life_cleaned,San_Salvador_Reddit_Preguntas_Turista_cleaned,0,15,0.0,
+places,San_Salvador_My_Latin_Life_cleaned,San_Salvador_Reddit_Safety_2025_cleaned,1,10,0.1,zona rosa
+places,San_Salvador_My_Latin_Life_cleaned,San_Salvador_Reddit_cleaned,1,14,0.07142857142857142,zona rosa
+places,San_Salvador_My_Latin_Life_cleaned,San_Salvador_Reuters_cleaned,0,9,0.0,
+places,San_Salvador_My_Latin_Life_cleaned,San_Salvador_Visit_Latin_America_cleaned,1,22,0.045454545454545456,colonia escalón
+places,San_Salvador_My_Latin_Life_cleaned,San_Salvador_Wikivoyage_cleaned,4,151,0.026490066225165563,colonia escalón | hospital diagnóstico | museo de arte de el salvador | zona rosa
+places,San_Salvador_My_Latin_Life_cleaned,San_Salvador_wikipedia,3,127,0.023622047244094488,colonia escalón | museo de arte de el salvador | zona rosa
+places,San_Salvador_My_Latin_Life_cleaned,San_Salvador_wikitravel,4,152,0.02631578947368421,colonia escalón | hospital diagnóstico | museo de arte de el salvador | zona rosa
+places,San_Salvador_Reddit_After_Dark_cleaned,San_Salvador_Reddit_Dangerous_Cities_cleaned,0,8,0.0,
+places,San_Salvador_Reddit_After_Dark_cleaned,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,1,10,0.1,club la dalia
+places,San_Salvador_Reddit_After_Dark_cleaned,San_Salvador_Reddit_Preguntas_Turista_cleaned,0,16,0.0,
+places,San_Salvador_Reddit_After_Dark_cleaned,San_Salvador_Reddit_Safety_2025_cleaned,0,12,0.0,
+places,San_Salvador_Reddit_After_Dark_cleaned,San_Salvador_Reddit_cleaned,1,15,0.06666666666666667,colonia san benito
+places,San_Salvador_Reddit_After_Dark_cleaned,San_Salvador_Reuters_cleaned,0,10,0.0,
+places,San_Salvador_Reddit_After_Dark_cleaned,San_Salvador_Visit_Latin_America_cleaned,1,23,0.043478260869565216,colonia san benito
+places,San_Salvador_Reddit_After_Dark_cleaned,San_Salvador_Wikivoyage_cleaned,1,155,0.0064516129032258064,colonia san benito
+places,San_Salvador_Reddit_After_Dark_cleaned,San_Salvador_wikipedia,2,129,0.015503875968992248,colonia san benito | parque bicentenario
+places,San_Salvador_Reddit_After_Dark_cleaned,San_Salvador_wikitravel,2,155,0.012903225806451613,colonia san benito | parque bicentenario
+places,San_Salvador_Reddit_Dangerous_Cities_cleaned,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,0,3,0.0,
+places,San_Salvador_Reddit_Dangerous_Cities_cleaned,San_Salvador_Reddit_Preguntas_Turista_cleaned,0,8,0.0,
+places,San_Salvador_Reddit_Dangerous_Cities_cleaned,San_Salvador_Reddit_Safety_2025_cleaned,0,4,0.0,
+places,San_Salvador_Reddit_Dangerous_Cities_cleaned,San_Salvador_Reddit_cleaned,0,8,0.0,
+places,San_Salvador_Reddit_Dangerous_Cities_cleaned,San_Salvador_Reuters_cleaned,0,2,0.0,
+places,San_Salvador_Reddit_Dangerous_Cities_cleaned,San_Salvador_Visit_Latin_America_cleaned,0,16,0.0,
+places,San_Salvador_Reddit_Dangerous_Cities_cleaned,San_Salvador_Wikivoyage_cleaned,0,148,0.0,
+places,San_Salvador_Reddit_Dangerous_Cities_cleaned,San_Salvador_wikipedia,0,123,0.0,
+places,San_Salvador_Reddit_Dangerous_Cities_cleaned,San_Salvador_wikitravel,0,149,0.0,
+places,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,San_Salvador_Reddit_Preguntas_Turista_cleaned,0,11,0.0,
+places,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,San_Salvador_Reddit_Safety_2025_cleaned,1,6,0.16666666666666666,el tunco
+places,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,San_Salvador_Reddit_cleaned,1,10,0.1,el tunco
+places,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,San_Salvador_Reuters_cleaned,0,5,0.0,
+places,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,San_Salvador_Visit_Latin_America_cleaned,0,19,0.0,
+places,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,San_Salvador_Wikivoyage_cleaned,1,150,0.006666666666666667,santa tecla
+places,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,San_Salvador_wikipedia,1,125,0.008,santa tecla
+places,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,San_Salvador_wikitravel,2,150,0.013333333333333334,el tunco | santa tecla
+places,San_Salvador_Reddit_Preguntas_Turista_cleaned,San_Salvador_Reddit_Safety_2025_cleaned,0,12,0.0,
+places,San_Salvador_Reddit_Preguntas_Turista_cleaned,San_Salvador_Reddit_cleaned,1,15,0.06666666666666667,centro histórico
+places,San_Salvador_Reddit_Preguntas_Turista_cleaned,San_Salvador_Reuters_cleaned,0,10,0.0,
+places,San_Salvador_Reddit_Preguntas_Turista_cleaned,San_Salvador_Visit_Latin_America_cleaned,5,19,0.2631578947368421,catedral metropolitana | centro histórico | iglesia el rosario | mercado central | palacio nacional
+places,San_Salvador_Reddit_Preguntas_Turista_cleaned,San_Salvador_Wikivoyage_cleaned,5,151,0.033112582781456956,catedral metropolitana | centro histórico | iglesia el rosario | mercado ex-cuartel | palacio nacional
+places,San_Salvador_Reddit_Preguntas_Turista_cleaned,San_Salvador_wikipedia,4,127,0.031496062992125984,catedral metropolitana | centro histórico | iglesia el rosario | palacio nacional
+places,San_Salvador_Reddit_Preguntas_Turista_cleaned,San_Salvador_wikitravel,5,152,0.03289473684210526,catedral metropolitana | centro histórico | iglesia el rosario | mercado ex-cuartel | palacio nacional
+places,San_Salvador_Reddit_Safety_2025_cleaned,San_Salvador_Reddit_cleaned,3,9,0.3333333333333333,el tunco | puerta del diablo | zona rosa
+places,San_Salvador_Reddit_Safety_2025_cleaned,San_Salvador_Reuters_cleaned,0,6,0.0,
+places,San_Salvador_Reddit_Safety_2025_cleaned,San_Salvador_Visit_Latin_America_cleaned,1,19,0.05263157894736842,puerta del diablo
+places,San_Salvador_Reddit_Safety_2025_cleaned,San_Salvador_Wikivoyage_cleaned,3,149,0.020134228187919462,la libertad | puerta del diablo | zona rosa
+places,San_Salvador_Reddit_Safety_2025_cleaned,San_Salvador_wikipedia,1,126,0.007936507936507936,zona rosa
+places,San_Salvador_Reddit_Safety_2025_cleaned,San_Salvador_wikitravel,4,149,0.026845637583892617,el tunco | la libertad | puerta del diablo | zona rosa
+places,San_Salvador_Reddit_cleaned,San_Salvador_Reuters_cleaned,0,10,0.0,
+places,San_Salvador_Reddit_cleaned,San_Salvador_Visit_Latin_America_cleaned,3,21,0.14285714285714285,centro histórico | colonia san benito | puerta del diablo
+places,San_Salvador_Reddit_cleaned,San_Salvador_Wikivoyage_cleaned,4,152,0.02631578947368421,centro histórico | colonia san benito | puerta del diablo | zona rosa
+places,San_Salvador_Reddit_cleaned,San_Salvador_wikipedia,3,128,0.0234375,centro histórico | colonia san benito | zona rosa
+places,San_Salvador_Reddit_cleaned,San_Salvador_wikitravel,5,152,0.03289473684210526,centro histórico | colonia san benito | el tunco | puerta del diablo | zona rosa
+places,San_Salvador_Reuters_cleaned,San_Salvador_Visit_Latin_America_cleaned,1,17,0.058823529411764705,zacamil
+places,San_Salvador_Reuters_cleaned,San_Salvador_Wikivoyage_cleaned,0,150,0.0,
+places,San_Salvador_Reuters_cleaned,San_Salvador_wikipedia,1,124,0.008064516129032258,mejicanos
+places,San_Salvador_Reuters_cleaned,San_Salvador_wikitravel,1,150,0.006666666666666667,mejicanos
+places,San_Salvador_Visit_Latin_America_cleaned,San_Salvador_Wikivoyage_cleaned,12,152,0.07894736842105263,bulevar del hipódromo | catedral metropolitana | centro histórico | colonia escalón | colonia san benito | iglesia el rosario | ilopango | palacio nacional | plaza gerardo barrios | puerta del diablo | teatro nacional | volcán de san salvador
+places,San_Salvador_Visit_Latin_America_cleaned,San_Salvador_wikipedia,10,129,0.07751937984496124,catedral metropolitana | centro histórico | colonia escalón | colonia san benito | iglesia el rosario | ilopango | palacio nacional | plaza gerardo barrios | teatro nacional | volcán de san salvador
+places,San_Salvador_Visit_Latin_America_cleaned,San_Salvador_wikitravel,13,152,0.08552631578947369,bulevar del hipódromo | catedral metropolitana | centro histórico | colonia escalón | colonia san benito | iglesia el rosario | ilopango | palacio nacional | parque nacional el boquerón | plaza gerardo barrios | puerta del diablo | teatro nacional | volcán de san salvador
+places,San_Salvador_Wikivoyage_cleaned,San_Salvador_wikipedia,45,226,0.19911504424778761,aeropuerto internacional de el salvador | antiguo cuscatlán | apopa | avenida cuscatlán | avenida norte | bulevar de los próceres | bulevar los héroes | calle delgado | calle el mirador | carretera panamericana | catedral metropolitana | centro histórico | centro internacional de ferias y convenciones | colonia escalón | colonia flor blanca | colonia maquilishuat | colonia san benito | colonia san francisco | galerías | hilton princess san salvador | iglesia el rosario | ilopango | los planes de renderos | metrocentro | miramonte | monumento al divino salvador del mundo | multiplaza | museo de arte de el salvador | museo nacional de antropología | museo tin marín | palacio nacional | parque cuscatlán | plaza gerardo barrios | san jacinto | san luis | san marcos | santa tecla | sheraton presidente san salvador | soyapango | teatro nacional | terminal de oriente | torre futura | volcán de san salvador | world trade center | zona rosa
+places,San_Salvador_Wikivoyage_cleaned,San_Salvador_wikitravel,101,196,0.5153061224489796,7a calle poniente | 9a calle poniente | aeropuerto internacional de el salvador | alameda roosevelt | antigua casa presidencial | antiguo cuscatlán | apopa | archivo general de la nación | autopista sur | avenida el espino | avenida jerusalén | avenida la revolución | avenida los sisimiles | avenida norte | avenida sur | basilea mall | beerhouse | boulevard la sultana | bulevar constitución | bulevar de los próceres | bulevar del hipódromo | bulevar los héroes | bulevar orden de malta | bulevar santa elena | calle el mirador | calle la mascota | calle la reforma | calle san salvador | campestre country club | carretera panamericana | catedral metropolitana | centro comercial el paseo | centro financiero gigangte | centro histórico | centro internacional de ferias y convenciones | colonia escalón | colonia flor blanca | colonia maquilishuat | colonia san benito | colonia san francisco | consulado de grecia | embajada de brasil | embajada de canadá | faisca do brasil | galerías | hacienda de los miranda | hospital diagnóstico | hotel grecia real sa de cv | hotel mediterraneo plaza | hotel mediterráneo plaza | hotel mirador plaza | hotel tazumal house | hunan gourmet | iglesia el rosario | ilopango | la gran vía | la libertad | la panetière | la unión | los planes de renderos | mercado ex-cuartel | metrocentro | miramonte | monumento al divino salvador del mundo | multiplaza | museo de arte de el salvador | museo de historia natural | museo militar | museo militar de la fuerza armada de el salvador | museo nacional de antropología | museo tin marín | novo aparthotel | palacio nacional | parque balboa | parque saburo hirao | parque zoológico nacional | paseo general escalón | plaza futura | plaza gerardo barrios | plaza merliot | plaza villavicencio | puerta del diablo | quality real hotel aeropuerto san salvador | ramada inn | redondel masferrer | restaurante los ranchos | santa elena | santa tecla | scape | sheraton presidente san salvador | shopping center los heroés | soyapango | tamarindo | teatro nacional | teatro presidente | terminal de occidente | terminal plaza amanecer | the gulf of fonseca | volcán de san salvador | ximenas guest house | zona rosa
+places,San_Salvador_wikipedia,San_Salvador_wikitravel,39,233,0.16738197424892703,aeropuerto internacional de el salvador | antiguo cuscatlán | apopa | avenida norte | bulevar de los próceres | bulevar los héroes | calle el mirador | carretera panamericana | catedral metropolitana | centro histórico | centro internacional de ferias y convenciones | colonia escalón | colonia flor blanca | colonia maquilishuat | colonia san benito | colonia san francisco | crowne plaza hotel | galerías | iglesia el rosario | ilopango | los planes de renderos | mejicanos | metrocentro | miramonte | monumento al divino salvador del mundo | multiplaza | museo de arte de el salvador | museo nacional de antropología | museo tin marín | palacio nacional | parque bicentenario | plaza gerardo barrios | plaza libertad | santa tecla | sheraton presidente san salvador | soyapango | teatro nacional | volcán de san salvador | zona rosa
+named_entities,San_Salvador_Britannica,San_Salvador_El_Salvador_Perspectives_cleaned,0,35,0.0,
+named_entities,San_Salvador_Britannica,San_Salvador_El_Salvador_Travel_cleaned,0,7,0.0,
+named_entities,San_Salvador_Britannica,San_Salvador_Everything_El_Salvador_cleaned,0,28,0.0,
+named_entities,San_Salvador_Britannica,San_Salvador_My_Latin_Life_cleaned,0,19,0.0,
+named_entities,San_Salvador_Britannica,San_Salvador_Reddit_After_Dark_cleaned,0,20,0.0,
+named_entities,San_Salvador_Britannica,San_Salvador_Reddit_Dangerous_Cities_cleaned,0,25,0.0,
+named_entities,San_Salvador_Britannica,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,0,9,0.0,
+named_entities,San_Salvador_Britannica,San_Salvador_Reddit_Preguntas_Turista_cleaned,0,16,0.0,
+named_entities,San_Salvador_Britannica,San_Salvador_Reddit_Safety_2025_cleaned,0,10,0.0,
+named_entities,San_Salvador_Britannica,San_Salvador_Reddit_cleaned,0,11,0.0,
+named_entities,San_Salvador_Britannica,San_Salvador_Reuters_cleaned,0,13,0.0,
+named_entities,San_Salvador_Britannica,San_Salvador_Visit_Latin_America_cleaned,0,7,0.0,
+named_entities,San_Salvador_Britannica,San_Salvador_Wikivoyage_cleaned,0,183,0.0,
+named_entities,San_Salvador_Britannica,San_Salvador_wikipedia,1,271,0.0036900369003690036,pedro de alvarado
+named_entities,San_Salvador_Britannica,San_Salvador_wikitravel,0,145,0.0,
+named_entities,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_El_Salvador_Travel_cleaned,0,28,0.0,
+named_entities,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_Everything_El_Salvador_cleaned,0,49,0.0,
+named_entities,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_My_Latin_Life_cleaned,0,40,0.0,
+named_entities,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_Reddit_After_Dark_cleaned,0,41,0.0,
+named_entities,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_Reddit_Dangerous_Cities_cleaned,3,43,0.06976744186046512,bukele | fmln | nayib bukele
+named_entities,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,0,30,0.0,
+named_entities,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_Reddit_Preguntas_Turista_cleaned,0,37,0.0,
+named_entities,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_Reddit_Safety_2025_cleaned,0,31,0.0,
+named_entities,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_Reddit_cleaned,0,32,0.0,
+named_entities,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_Reuters_cleaned,2,32,0.0625,fmln | nayib bukele
+named_entities,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_Visit_Latin_America_cleaned,0,28,0.0,
+named_entities,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_Wikivoyage_cleaned,0,204,0.0,
+named_entities,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_wikipedia,5,288,0.017361111111111112,18th street gang | fmln | nayib bukele | ni | norman quijano
+named_entities,San_Salvador_El_Salvador_Perspectives_cleaned,San_Salvador_wikitravel,0,166,0.0,
+named_entities,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_Everything_El_Salvador_cleaned,0,21,0.0,
+named_entities,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_My_Latin_Life_cleaned,0,12,0.0,
+named_entities,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_Reddit_After_Dark_cleaned,0,13,0.0,
+named_entities,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_Reddit_Dangerous_Cities_cleaned,0,18,0.0,
+named_entities,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,0,2,0.0,
+named_entities,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_Reddit_Preguntas_Turista_cleaned,0,9,0.0,
+named_entities,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_Reddit_Safety_2025_cleaned,0,3,0.0,
+named_entities,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_Reddit_cleaned,0,4,0.0,
+named_entities,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_Reuters_cleaned,0,6,0.0,
+named_entities,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_Visit_Latin_America_cleaned,0,0,,
+named_entities,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_Wikivoyage_cleaned,0,176,0.0,
+named_entities,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_wikipedia,0,265,0.0,
+named_entities,San_Salvador_El_Salvador_Travel_cleaned,San_Salvador_wikitravel,0,138,0.0,
+named_entities,San_Salvador_Everything_El_Salvador_cleaned,San_Salvador_My_Latin_Life_cleaned,0,33,0.0,
+named_entities,San_Salvador_Everything_El_Salvador_cleaned,San_Salvador_Reddit_After_Dark_cleaned,0,34,0.0,
+named_entities,San_Salvador_Everything_El_Salvador_cleaned,San_Salvador_Reddit_Dangerous_Cities_cleaned,0,39,0.0,
+named_entities,San_Salvador_Everything_El_Salvador_cleaned,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,0,23,0.0,
+named_entities,San_Salvador_Everything_El_Salvador_cleaned,San_Salvador_Reddit_Preguntas_Turista_cleaned,1,29,0.034482758620689655,uber
+named_entities,San_Salvador_Everything_El_Salvador_cleaned,San_Salvador_Reddit_Safety_2025_cleaned,0,24,0.0,
+named_entities,San_Salvador_Everything_El_Salvador_cleaned,San_Salvador_Reddit_cleaned,0,25,0.0,
+named_entities,San_Salvador_Everything_El_Salvador_cleaned,San_Salvador_Reuters_cleaned,0,27,0.0,
+named_entities,San_Salvador_Everything_El_Salvador_cleaned,San_Salvador_Visit_Latin_America_cleaned,0,21,0.0,
+named_entities,San_Salvador_Everything_El_Salvador_cleaned,San_Salvador_Wikivoyage_cleaned,0,197,0.0,
+named_entities,San_Salvador_Everything_El_Salvador_cleaned,San_Salvador_wikipedia,0,286,0.0,
+named_entities,San_Salvador_Everything_El_Salvador_cleaned,San_Salvador_wikitravel,1,158,0.006329113924050633,uber
+named_entities,San_Salvador_My_Latin_Life_cleaned,San_Salvador_Reddit_After_Dark_cleaned,0,25,0.0,
+named_entities,San_Salvador_My_Latin_Life_cleaned,San_Salvador_Reddit_Dangerous_Cities_cleaned,0,30,0.0,
+named_entities,San_Salvador_My_Latin_Life_cleaned,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,0,14,0.0,
+named_entities,San_Salvador_My_Latin_Life_cleaned,San_Salvador_Reddit_Preguntas_Turista_cleaned,0,21,0.0,
+named_entities,San_Salvador_My_Latin_Life_cleaned,San_Salvador_Reddit_Safety_2025_cleaned,0,15,0.0,
+named_entities,San_Salvador_My_Latin_Life_cleaned,San_Salvador_Reddit_cleaned,0,16,0.0,
+named_entities,San_Salvador_My_Latin_Life_cleaned,San_Salvador_Reuters_cleaned,0,18,0.0,
+named_entities,San_Salvador_My_Latin_Life_cleaned,San_Salvador_Visit_Latin_America_cleaned,0,12,0.0,
+named_entities,San_Salvador_My_Latin_Life_cleaned,San_Salvador_Wikivoyage_cleaned,0,188,0.0,
+named_entities,San_Salvador_My_Latin_Life_cleaned,San_Salvador_wikipedia,2,275,0.007272727272727273,marte | monseñor óscar arnulfo romero
+named_entities,San_Salvador_My_Latin_Life_cleaned,San_Salvador_wikitravel,0,150,0.0,
+named_entities,San_Salvador_Reddit_After_Dark_cleaned,San_Salvador_Reddit_Dangerous_Cities_cleaned,0,31,0.0,
+named_entities,San_Salvador_Reddit_After_Dark_cleaned,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,0,15,0.0,
+named_entities,San_Salvador_Reddit_After_Dark_cleaned,San_Salvador_Reddit_Preguntas_Turista_cleaned,0,22,0.0,
+named_entities,San_Salvador_Reddit_After_Dark_cleaned,San_Salvador_Reddit_Safety_2025_cleaned,0,16,0.0,
+named_entities,San_Salvador_Reddit_After_Dark_cleaned,San_Salvador_Reddit_cleaned,0,17,0.0,
+named_entities,San_Salvador_Reddit_After_Dark_cleaned,San_Salvador_Reuters_cleaned,0,19,0.0,
+named_entities,San_Salvador_Reddit_After_Dark_cleaned,San_Salvador_Visit_Latin_America_cleaned,0,13,0.0,
+named_entities,San_Salvador_Reddit_After_Dark_cleaned,San_Salvador_Wikivoyage_cleaned,0,189,0.0,
+named_entities,San_Salvador_Reddit_After_Dark_cleaned,San_Salvador_wikipedia,0,278,0.0,
+named_entities,San_Salvador_Reddit_After_Dark_cleaned,San_Salvador_wikitravel,0,151,0.0,
+named_entities,San_Salvador_Reddit_Dangerous_Cities_cleaned,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,0,20,0.0,
+named_entities,San_Salvador_Reddit_Dangerous_Cities_cleaned,San_Salvador_Reddit_Preguntas_Turista_cleaned,1,26,0.038461538461538464,el salvador
+named_entities,San_Salvador_Reddit_Dangerous_Cities_cleaned,San_Salvador_Reddit_Safety_2025_cleaned,0,21,0.0,
+named_entities,San_Salvador_Reddit_Dangerous_Cities_cleaned,San_Salvador_Reddit_cleaned,0,22,0.0,
+named_entities,San_Salvador_Reddit_Dangerous_Cities_cleaned,San_Salvador_Reuters_cleaned,2,22,0.09090909090909091,fmln | nayib bukele
+named_entities,San_Salvador_Reddit_Dangerous_Cities_cleaned,San_Salvador_Visit_Latin_America_cleaned,0,18,0.0,
+named_entities,San_Salvador_Reddit_Dangerous_Cities_cleaned,San_Salvador_Wikivoyage_cleaned,0,194,0.0,
+named_entities,San_Salvador_Reddit_Dangerous_Cities_cleaned,San_Salvador_wikipedia,3,280,0.010714285714285714,arena | fmln | nayib bukele
+named_entities,San_Salvador_Reddit_Dangerous_Cities_cleaned,San_Salvador_wikitravel,0,156,0.0,
+named_entities,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,San_Salvador_Reddit_Preguntas_Turista_cleaned,0,11,0.0,
+named_entities,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,San_Salvador_Reddit_Safety_2025_cleaned,1,4,0.25,google translate
+named_entities,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,San_Salvador_Reddit_cleaned,0,6,0.0,
+named_entities,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,San_Salvador_Reuters_cleaned,0,8,0.0,
+named_entities,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,San_Salvador_Visit_Latin_America_cleaned,0,2,0.0,
+named_entities,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,San_Salvador_Wikivoyage_cleaned,0,178,0.0,
+named_entities,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,San_Salvador_wikipedia,0,267,0.0,
+named_entities,San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,San_Salvador_wikitravel,1,139,0.007194244604316547,san martín
+named_entities,San_Salvador_Reddit_Preguntas_Turista_cleaned,San_Salvador_Reddit_Safety_2025_cleaned,0,12,0.0,
+named_entities,San_Salvador_Reddit_Preguntas_Turista_cleaned,San_Salvador_Reddit_cleaned,0,13,0.0,
+named_entities,San_Salvador_Reddit_Preguntas_Turista_cleaned,San_Salvador_Reuters_cleaned,0,15,0.0,
+named_entities,San_Salvador_Reddit_Preguntas_Turista_cleaned,San_Salvador_Visit_Latin_America_cleaned,0,9,0.0,
+named_entities,San_Salvador_Reddit_Preguntas_Turista_cleaned,San_Salvador_Wikivoyage_cleaned,0,185,0.0,
+named_entities,San_Salvador_Reddit_Preguntas_Turista_cleaned,San_Salvador_wikipedia,0,274,0.0,
+named_entities,San_Salvador_Reddit_Preguntas_Turista_cleaned,San_Salvador_wikitravel,1,146,0.00684931506849315,uber
+named_entities,San_Salvador_Reddit_Safety_2025_cleaned,San_Salvador_Reddit_cleaned,0,7,0.0,
+named_entities,San_Salvador_Reddit_Safety_2025_cleaned,San_Salvador_Reuters_cleaned,0,9,0.0,
+named_entities,San_Salvador_Reddit_Safety_2025_cleaned,San_Salvador_Visit_Latin_America_cleaned,0,3,0.0,
+named_entities,San_Salvador_Reddit_Safety_2025_cleaned,San_Salvador_Wikivoyage_cleaned,0,179,0.0,
+named_entities,San_Salvador_Reddit_Safety_2025_cleaned,San_Salvador_wikipedia,0,268,0.0,
+named_entities,San_Salvador_Reddit_Safety_2025_cleaned,San_Salvador_wikitravel,0,141,0.0,
+named_entities,San_Salvador_Reddit_cleaned,San_Salvador_Reuters_cleaned,0,10,0.0,
+named_entities,San_Salvador_Reddit_cleaned,San_Salvador_Visit_Latin_America_cleaned,0,4,0.0,
+named_entities,San_Salvador_Reddit_cleaned,San_Salvador_Wikivoyage_cleaned,1,179,0.00558659217877095,avianca
+named_entities,San_Salvador_Reddit_cleaned,San_Salvador_wikipedia,0,269,0.0,
+named_entities,San_Salvador_Reddit_cleaned,San_Salvador_wikitravel,1,141,0.0070921985815602835,avianca
+named_entities,San_Salvador_Reuters_cleaned,San_Salvador_Visit_Latin_America_cleaned,0,6,0.0,
+named_entities,San_Salvador_Reuters_cleaned,San_Salvador_Wikivoyage_cleaned,0,182,0.0,
+named_entities,San_Salvador_Reuters_cleaned,San_Salvador_wikipedia,2,269,0.007434944237918215,fmln | nayib bukele
+named_entities,San_Salvador_Reuters_cleaned,San_Salvador_wikitravel,0,144,0.0,
+named_entities,San_Salvador_Visit_Latin_America_cleaned,San_Salvador_Wikivoyage_cleaned,0,176,0.0,
+named_entities,San_Salvador_Visit_Latin_America_cleaned,San_Salvador_wikipedia,0,265,0.0,
+named_entities,San_Salvador_Visit_Latin_America_cleaned,San_Salvador_wikitravel,0,138,0.0,
+named_entities,San_Salvador_Wikivoyage_cleaned,San_Salvador_wikipedia,8,433,0.018475750577367205,grupo q | grupo roble | jesus christ | museo de arte de el salvador | pipil | pope john paul ii | pricesmart | teatro nacional de el salvador
+named_entities,San_Salvador_Wikivoyage_cleaned,San_Salvador_wikitravel,57,257,0.22178988326848248,a lo nuestro | al pomodoro | alamo | almacenes europa | american airlines | asesores de viaje y excursiones | avianca | banco agricola | banco centromericano | benihana | bennigans | biggest | carrion | cinemark | cinepolis | citibank | costco | david j guzman national museum of anthropology | dorians | dynasty | el diario de hoy | el mundo feliz | jugueton san salvador | la despensa de don juan | la panetière | military museum | multicinema | museo david j guzman | museo de arte marte | museo de historia natural | museo militar | national archives | national museum | national zoo | natural history museum | pope john paul ii | pricesmart | procredit | pullmantur | punto literario | restaurante club campestre | royal | sal y pimienta | salvadoran army | sanborns | sears | sheraton | siman | super selectos | sushi-itto | taxi acacya | ticabus | tin-marin | tipicos margot | tre fratelli | volaris | world games
+named_entities,San_Salvador_wikipedia,San_Salvador_wikitravel,3,400,0.0075,gerardo barrios | pope john paul ii | pricesmart

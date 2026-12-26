@@ -1,0 +1,17 @@
+﻿source_id,places,mentions,bandwidth_m,cell_m,color_scale_max,file,status
+San_Salvador_Britannica,2,3,500,100,43.403523185443206,human_kde_01.png,KDE generated
+San_Salvador_El_Salvador_Perspectives_cleaned,12,42,500,100,43.403523185443206,human_kde_02.png,KDE generated
+San_Salvador_El_Salvador_Travel_cleaned,4,4,500,100,43.403523185443206,human_kde_03.png,KDE generated
+San_Salvador_Everything_El_Salvador_cleaned,15,29,500,100,43.403523185443206,human_kde_04.png,KDE generated
+San_Salvador_My_Latin_Life_cleaned,6,17,500,100,43.403523185443206,human_kde_05.png,KDE generated
+San_Salvador_Reddit_After_Dark_cleaned,3,3,500,100,43.403523185443206,human_kde_06.png,KDE generated
+San_Salvador_Reddit_Dangerous_Cities_cleaned,0,0,500,100,43.403523185443206,,no in-district data
+San_Salvador_Reddit_First_Time_Spanish_Speaking_cleaned,1,1,500,100,43.403523185443206,human_kde_08.png,KDE generated
+San_Salvador_Reddit_Preguntas_Turista_cleaned,7,14,500,100,43.403523185443206,human_kde_09.png,KDE generated
+San_Salvador_Reddit_Safety_2025_cleaned,1,1,500,100,43.403523185443206,human_kde_10.png,KDE generated
+San_Salvador_Reddit_cleaned,3,5,500,100,43.403523185443206,human_kde_11.png,KDE generated
+San_Salvador_Reuters_cleaned,0,0,500,100,43.403523185443206,,no in-district data
+San_Salvador_Visit_Latin_America_cleaned,10,10,500,100,43.403523185443206,human_kde_13.png,KDE generated
+San_Salvador_Wikivoyage_cleaned,85,203,500,100,43.403523185443206,human_kde_14.png,KDE generated
+San_Salvador_wikipedia,64,132,500,100,43.403523185443206,human_kde_15.png,KDE generated
+San_Salvador_wikitravel,83,207,500,100,43.403523185443206,human_kde_16.png,KDE generated

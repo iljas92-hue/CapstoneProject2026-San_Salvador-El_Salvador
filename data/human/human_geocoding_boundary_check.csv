@@ -1,0 +1,306 @@
+﻿place_normalized,frequency,sources,latitude,longitude,coordinate_source,inside_district,coordinate_status
+11a Calle Poniente,1,1,13.9898418,-89.5590118,Human-data reviewed coordinates,False,outside
+12a Calle Poniente,1,1,,,,,unresolved
+1a Calle Poniente,1,1,13.7002744,-89.194941,Human-data reviewed coordinates,True,inside
+3a Calle Poniente,2,1,13.6953992,-89.1097686,Human-data reviewed coordinates,False,outside
+7a Calle Poniente,2,2,,,,,unresolved
+7a Calle Poniente Bis,1,1,13.7072548,-89.2466535,Human-data reviewed coordinates,True,inside
+9a Calle Poniente,2,2,,,,,unresolved
+Academia Britanica Cuscatleca,1,1,13.673841,-89.275835,Human-data reviewed coordinates,False,outside
+Academia Británica Cuscatleca,2,1,13.673848,-89.27589,Human-data reviewed coordinates,False,outside
+Aeropuerto Internacional de El Salvador,5,4,13.4464583,-89.053554,Human-data reviewed coordinates,False,outside
+Aeropuerto de El Tamarindo,1,1,13.1620586,-87.9048787,Human-data reviewed coordinates,False,outside
+Ahuachapán,1,1,13.8634993,-89.9273861,Human-data reviewed coordinates,False,outside
+Alameda Manuel Enrique Araujo,3,1,13.6877312,-89.2364355,Human-data reviewed coordinates,True,inside
+Alameda Roosevelt,5,2,13.700232,-89.212871,Reused LLM coordinates,True,inside
+Antigua Casa Presidencial,2,2,13.683261,-89.192892,Human-data reviewed coordinates,True,inside
+Antiguo Cuscatlán,9,3,13.6728051,-89.2466483,Reused LLM coordinates,False,outside
+Apopa,7,3,13.8013036,-89.1790784,Human-data reviewed coordinates,False,outside
+Archivo General de la Nación,2,2,13.698844,-89.200715,Human-data reviewed coordinates,True,inside
+Asilo Sara Zaldívar,1,1,13.6786622,-89.1991674,Human-data reviewed coordinates,True,inside
+Autopista Sur,2,2,13.6835398,-89.2242552,Reused LLM coordinates,True,inside
+Avenida Bolívar,1,1,13.4896162,-89.3208852,Human-data reviewed coordinates,False,outside
+Avenida Cuscatlán,2,2,13.6945533,-89.1918897,Reused LLM coordinates,True,inside
+Avenida El Almendro,1,1,13.7007705,-89.244684,Human-data reviewed coordinates,True,inside
+Avenida El Espino,2,2,13.6661021,-89.2536495,Reused LLM coordinates,False,outside
+Avenida España,1,1,13.587064,-89.2879021,Reused LLM coordinates,False,outside
+Avenida Jerusalén,2,2,13.6994764,-89.2498054,Reused LLM coordinates,True,inside
+Avenida La Capilla,2,1,13.6871864,-89.2415943,Reused LLM coordinates,True,inside
+Avenida La Revolución,5,2,13.6894844,-89.2397669,Reused LLM coordinates,True,inside
+Avenida Los Andes,1,1,13.7268524,-89.2216704,Human-data reviewed coordinates,False,outside
+Avenida Los Sisimiles,4,2,13.710866,-89.21539,Human-data reviewed coordinates,True,inside
+Avenida Masferrer,1,1,13.7107587,-89.169471,Reused LLM coordinates,False,outside
+Avenida Norte,15,3,13.7126934,-89.2036074,Reused LLM coordinates,True,inside
+Avenida Olímpica,1,1,13.7000829,-89.2286265,Reused LLM coordinates,True,inside
+Avenida Peralta,1,1,13.7004894,-89.1810509,Human-data reviewed coordinates,True,inside
+Avenida Sur,2,2,13.5730433,-89.2640308,Reused LLM coordinates,False,outside
+Bambu City Center,1,1,13.6918092,-89.2376798,Reused LLM coordinates,True,inside
+Barceló San Salvador,2,2,13.6929498,-89.2376352,Human-data reviewed coordinates,True,inside
+Basilea Mall,3,2,13.6927612,-89.2370407,Human-data reviewed coordinates,True,inside
+Basílica de Guadalupe,1,1,13.6814961,-89.241883,Reused LLM coordinates,False,outside
+Beerhouse,2,2,13.689982,-89.227352,Human-data reviewed coordinates,True,inside
+Biblioteca Nacional de El Salvador,1,1,13.6967435,-89.191254,Reused LLM coordinates,True,inside
+Boulevard La Sultana,2,2,13.681242,-89.23901,Human-data reviewed coordinates,False,outside
+Boulevard Venezuela,2,1,13.692542,-89.201496,Reused LLM coordinates,True,inside
+Boulevard del Ejército,2,1,13.6953536,-89.131699,Reused LLM coordinates,False,outside
+Bulevar Constitución,2,2,13.736106,-89.217601,Reused LLM coordinates,False,outside
+Bulevar Los Héroes,11,3,13.709428,-89.209339,Reused LLM coordinates,True,inside
+Bulevar Monseñor Romero,1,1,13.6849423,-89.2511514,Human-data reviewed coordinates,False,outside
+Bulevar Orden de Malta,2,2,13.6675902,-89.2700932,Reused LLM coordinates,False,outside
+Bulevar Santa Elena,3,2,13.3720729,-88.4101682,Human-data reviewed coordinates,False,outside
+Bulevar de los Próceres,4,3,13.682987,-89.228163,Reused LLM coordinates,True,inside
+Bulevar del Hipódromo,13,3,13.6910861,-89.2381153,Reused LLM coordinates,True,inside
+CC Metrosur,1,1,13.684544,-89.27178,Human-data reviewed coordinates,False,outside
+Cadejo Brewing Company,1,1,13.6938396,-89.2352385,Reused LLM coordinates,True,inside
+Cadejo Montaña,1,1,14.580805,-90.568335,Human-data reviewed coordinates,False,outside
+Cafe Albania,1,1,13.859153,-89.8081565,Human-data reviewed coordinates,False,outside
+Café Café,1,1,13.7330406,-89.2657363,Human-data reviewed coordinates,True,inside
+Calle Antigua al Matazano,1,1,13.7020334,-89.1487236,Human-data reviewed coordinates,False,outside
+Calle Arce,8,2,13.6998498,-89.1990569,Reused LLM coordinates,True,inside
+Calle Circunvalación,3,1,13.6702916,-89.2492782,Human-data reviewed coordinates,False,outside
+Calle Delgado,2,2,13.7208349,-89.1776817,Human-data reviewed coordinates,False,outside
+Calle El Lirio,1,1,,,,,unresolved
+Calle El Mirador,7,3,13.710638,-89.245687,Human-data reviewed coordinates,True,inside
+Calle La Mascota,5,2,13.6971682,-89.2456661,Reused LLM coordinates,True,inside
+Calle La Reforma,4,2,13.6935803,-89.2328439,Reused LLM coordinates,True,inside
+Calle Los Bambués,1,1,13.7242917,-89.2253628,Human-data reviewed coordinates,True,inside
+Calle Los Sisimiles,1,1,13.7151486,-89.2224984,Human-data reviewed coordinates,True,inside
+Calle Maquilishuat,1,1,13.7118307,-89.2099928,Human-data reviewed coordinates,True,inside
+Calle Rubén Darío,1,1,13.6993253,-89.2031108,Reused LLM coordinates,True,inside
+Calle San Antonio Abad,1,1,13.7180816,-89.2192987,Human-data reviewed coordinates,True,inside
+Calle San Salvador,2,2,13.7113181,-89.2134439,Human-data reviewed coordinates,True,inside
+Campestre Country club,2,2,13.701726,-89.254923,Human-data reviewed coordinates,True,inside
+Capilla El Calvario,2,1,13.696561,-89.194092,Human-data reviewed coordinates,True,inside
+Carretera Este Oeste,2,1,13.7868924,-89.1760253,Human-data reviewed coordinates,False,outside
+Carretera Panamericana,4,3,13.6932691,-89.2270423,Reused LLM coordinates,True,inside
+Carretera a Comalapa,1,1,13.5105082,-89.0861548,Human-data reviewed coordinates,False,outside
+Casa Ku Ku,1,1,13.6630058,-89.2501762,Human-data reviewed coordinates,False,outside
+Castillo Venturoso,1,1,13.7001243,-89.2140693,Human-data reviewed coordinates,True,inside
+Catedral Metropolitana,12,7,13.6985228,-89.1910796,Reused LLM coordinates,True,inside
+Centro Comercial El Paseo,2,2,13.7016568,-89.2353943,Reused LLM coordinates,True,inside
+Centro Comercial Las Cascadas,1,1,13.6779832,-89.2508233,Human-data reviewed coordinates,False,outside
+Centro Financiero Gigangte,2,2,,,,,unresolved
+Centro Financiero Gigante,2,1,13.7005749,-89.2229901,Human-data reviewed coordinates,True,inside
+Centro Histórico,41,8,13.6988604,-89.1941269,Reused LLM coordinates,True,inside
+Centro Internacional de Ferias y Convenciones,4,3,13.664152,-89.262632,Human-data reviewed coordinates,False,outside
+Centro Urbano Candelaria,1,1,13.6899357,-89.1930944,Human-data reviewed coordinates,True,inside
+Centro de Intercambio y Solidaridad,2,1,13.721853,-89.20455,Human-data reviewed coordinates,True,inside
+Centro integral de atención al Cliente,1,1,13.9691299,-89.564597,Human-data reviewed coordinates,False,outside
+Cerro El Picacho,3,1,13.7453787,-89.2564853,Human-data reviewed coordinates,False,outside
+Chalatenango,1,1,14.1765311,-89.0932963,Human-data reviewed coordinates,False,outside
+Circo,1,1,13.7042698,-89.2313829,Human-data reviewed coordinates,True,inside
+Ciudad Delgado,1,1,13.722637,-89.1705245,Human-data reviewed coordinates,False,outside
+Ciudad Vieja,1,1,13.8595598,-89.0325732,Human-data reviewed coordinates,False,outside
+Club La Dalia,2,2,13.6979636,-89.1897284,Reused LLM coordinates,True,inside
+Colonia Centro América,1,1,13.6763098,-89.193009,Human-data reviewed coordinates,True,inside
+Colonia Escalón,53,5,13.7048287,-89.2414868,Reused LLM coordinates,True,inside
+Colonia Flor Blanca,4,3,13.6996395,-89.2138615,Reused LLM coordinates,True,inside
+Colonia La Cima,1,1,13.7984353,-89.1851972,Human-data reviewed coordinates,False,outside
+Colonia La Mascota,1,1,13.695957,-89.232952,Human-data reviewed coordinates,True,inside
+Colonia La Rábida,1,1,13.715621,-89.186022,Human-data reviewed coordinates,True,inside
+Colonia Layco,1,1,13.7133929,-89.1966549,Human-data reviewed coordinates,True,inside
+Colonia Maquilishuat,6,3,13.699031,-89.2442678,Human-data reviewed coordinates,True,inside
+Colonia Miralvalle,1,1,13.70769,-89.223119,Reused LLM coordinates,True,inside
+Colonia Modelo,1,1,13.67746,-89.194429,Human-data reviewed coordinates,True,inside
+Colonia Monserrat,1,1,13.6832408,-89.2138281,Human-data reviewed coordinates,True,inside
+Colonia San Benito,44,6,13.6933904,-89.2424473,Reused LLM coordinates,True,inside
+Colonia San Francisco,5,3,13.6886521,-89.2263109,Reused LLM coordinates,True,inside
+Consulado de Grecia,3,2,,,,,unresolved
+Cordillera del Bálsamo,2,1,,,,,unresolved
+Crowne Plaza Hotel,3,3,,,,,unresolved
+Cuscatancingo,1,1,13.7761368,-89.1784929,Human-data reviewed coordinates,False,outside
+Cutuco,1,1,13.7523996,-88.6599211,Human-data reviewed coordinates,False,outside
+Daniel Hernández Park,1,1,13.6737425,-89.2886095,Human-data reviewed coordinates,False,outside
+Edificio Avante,1,1,13.6616589,-89.2514053,Human-data reviewed coordinates,False,outside
+Edificio Insigne,1,1,13.6922061,-89.2383838,Human-data reviewed coordinates,True,inside
+El Chiringuito,1,1,13.701485,-89.241179,Human-data reviewed coordinates,True,inside
+El Mirador Plaza,1,1,13.710202,-89.245066,Human-data reviewed coordinates,True,inside
+El Tamarindo,1,1,13.1836612,-87.9172674,Human-data reviewed coordinates,False,outside
+El Tunco,15,4,13.4948348,-89.3828612,Reused LLM coordinates,False,outside
+El Zonte,3,1,13.4977884,-89.4407366,Reused LLM coordinates,False,outside
+Embajada de Brasil,4,2,13.6937748,-89.2367251,Human-data reviewed coordinates,True,inside
+Embajada de Canadá,3,2,13.7003238,-89.2228461,Human-data reviewed coordinates,True,inside
+Embajada de Estados Unidos,1,1,13.664918,-89.2569999,Human-data reviewed coordinates,False,outside
+Embajada de Israel,1,1,13.7006105,-89.2227283,Human-data reviewed coordinates,True,inside
+Escuela Alemana,1,1,13.6798632,-89.2384093,Human-data reviewed coordinates,False,outside
+Escuela Americana,1,1,13.69661,-89.2429784,Human-data reviewed coordinates,True,inside
+Escuela Bilingüe Maquilishuat,1,1,13.6917936,-89.2437059,Human-data reviewed coordinates,True,inside
+Escuela Panamericana,1,1,13.7117722,-89.2564091,Human-data reviewed coordinates,True,inside
+Estadio Cuscatlán,5,1,13.6811279,-89.2223484,Reused LLM coordinates,True,inside
+Estadio Jorge,2,1,13.698293,-89.2154046,Reused LLM coordinates,True,inside
+Estadio Universitario UES,1,1,,,,,unresolved
+Faisca do Brasil,2,2,13.707471,-89.213644,Human-data reviewed coordinates,True,inside
+Frontera La Chinamas,1,1,,,,,unresolved
+Fulanos Coffee,1,1,,,,,unresolved
+Galerías,7,3,13.702387,-89.229883,Reused LLM coordinates,True,inside
+Guadalupe,1,1,13.6186458,-88.8799582,Human-data reviewed coordinates,False,outside
+Hacienda de los Miranda,2,2,13.6780583,-89.2452526,Human-data reviewed coordinates,False,outside
+Hilton Princess San Salvador,2,2,13.709614,-89.24157,Human-data reviewed coordinates,True,inside
+Hospital Diagnóstico,3,3,13.7101817,-89.2025771,Reused LLM coordinates,True,inside
+Hospital Rosales,1,1,13.7007445,-89.2042393,Human-data reviewed coordinates,True,inside
+Hostal de Asturias,1,1,13.7096074,-89.2137272,Human-data reviewed coordinates,True,inside
+Hotel Grecia Real SA de CV,2,2,13.70899,-89.213421,Human-data reviewed coordinates,True,inside
+Hotel Mediterraneo Plaza,2,2,13.710603,-89.238517,Human-data reviewed coordinates,True,inside
+Hotel Mediterráneo Plaza,2,2,,,,,unresolved
+Hotel Merliot,1,1,13.6751014,-89.2628858,Human-data reviewed coordinates,False,outside
+Hotel Mirador Plaza,2,2,13.7108698,-89.2451905,Human-data reviewed coordinates,True,inside
+Hotel Radisson Col,1,1,,,,,unresolved
+Hotel Real Intercontinental,3,2,13.7073594,-89.2132374,Human-data reviewed coordinates,True,inside
+Hotel Tazumal House,2,2,13.720093,-89.207353,Human-data reviewed coordinates,True,inside
+Hotel Terraza,1,1,13.7021556,-89.2401404,Human-data reviewed coordinates,True,inside
+Hunan Gourmet,2,2,13.701666,-89.228842,Human-data reviewed coordinates,True,inside
+Iglesia El Calvario,2,2,13.6966202,-89.1941127,Human-data reviewed coordinates,True,inside
+Iglesia El Rosario,7,6,13.6973445,-89.188509,Reused LLM coordinates,True,inside
+Ilopango,22,6,13.6941885,-89.1104745,Reused LLM coordinates,False,outside
+International Guest House,1,1,,,,,unresolved
+Joya de Cerén,1,1,13.8234739,-89.360317,Human-data reviewed coordinates,False,outside
+Kaleo Hotel Boutique,1,1,13.687542,-89.240678,Human-data reviewed coordinates,True,inside
+La Casona,1,1,13.4839497,-88.4673899,Reused LLM coordinates,False,outside
+La Gran Vía,5,2,13.6778814,-89.253887,Reused LLM coordinates,False,outside
+La Libertad,6,4,13.4888353,-89.3191395,Human-data reviewed coordinates,False,outside
+La Media Cancha,1,1,13.706984,-89.214165,Human-data reviewed coordinates,True,inside
+La Pampa El Volcán,1,1,13.7174025,-89.2750603,Human-data reviewed coordinates,False,outside
+La Panetière,2,2,13.70188,-89.2351255,Human-data reviewed coordinates,True,inside
+La Unión,3,2,13.5326319,-87.902582,Human-data reviewed coordinates,False,outside
+La Zona Hostel,2,2,13.6892381,-89.241513,Human-data reviewed coordinates,True,inside
+Lago de Coatepeque,1,1,13.8633342,-89.5473298,Human-data reviewed coordinates,False,outside
+Las Colinas,1,1,13.6983476,-89.1724431,Human-data reviewed coordinates,True,inside
+Las Orquideas,1,1,13.7915931,-89.179604,Human-data reviewed coordinates,False,outside
+Las Palmas Shopping Center,1,1,,,,,unresolved
+Linda Vista Gardens,1,1,,,,,unresolved
+Los Balcones,1,1,13.469365,-89.064799,Human-data reviewed coordinates,False,outside
+Los Balcones Buffet,1,1,,,,,unresolved
+Los Chorros,2,1,13.8944608,-87.883077,Human-data reviewed coordinates,False,outside
+Los Planes de Renderos,3,3,13.6440727,-89.1843934,Reused LLM coordinates,False,outside
+MEJICANOS,1,1,13.722484,-89.1869905,Human-data reviewed coordinates,False,outside
+Mariscal Hotel & Suites,1,1,,,,,unresolved
+Mejicanos,7,5,13.722484,-89.1869905,Human-data reviewed coordinates,False,outside
+Mercado Central,5,4,13.694801,-89.1957725,Reused LLM coordinates,True,inside
+Mercado Ex-Cuartel,4,4,13.6989482,-89.1874583,Reused LLM coordinates,True,inside
+Mercado La Tiendona,1,1,13.7031803,-89.1792643,Human-data reviewed coordinates,True,inside
+Mercado Nacional de Artesanías,1,1,13.6900142,-89.2329078,Reused LLM coordinates,True,inside
+Metrocentro,9,4,13.7063597,-89.2130952,Reused LLM coordinates,True,inside
+Millenium,1,1,,,,,unresolved
+Mirador Municipal de San Salvador,1,1,13.7097278,-89.2432176,Human-data reviewed coordinates,True,inside
+Miramonte,7,3,13.7075093,-89.2166459,Reused LLM coordinates,True,inside
+Montebello,1,1,13.8283681,-89.5364338,Human-data reviewed coordinates,False,outside
+Monumento a la Constitución,2,1,13.7180772,-89.2224427,Human-data reviewed coordinates,True,inside
+Monumento a la Libertad,1,1,13.9948098,-89.5568218,Human-data reviewed coordinates,False,outside
+Monumento a la Revolución,2,1,13.692513,-89.2418364,Reused LLM coordinates,True,inside
+Monumento al Divino Salvador del Mundo,8,4,13.7012746,-89.2244537,Reused LLM coordinates,True,inside
+Monumento de los Héroes,1,1,13.704604,-89.215466,Human-data reviewed coordinates,True,inside
+Multiplaza,19,3,13.6795108,-89.2483987,Reused LLM coordinates,False,outside
+Museo Militar,2,2,13.6816228,-89.1930133,Human-data reviewed coordinates,True,inside
+Museo Militar de la Fuerza Armada de El Salvador,2,2,13.6816228,-89.1930133,Human-data reviewed coordinates,True,inside
+Museo Nacional de Antropología,12,4,13.6870101,-89.2384871,Reused LLM coordinates,True,inside
+Museo Nacional de Aviación,1,1,,,,,unresolved
+Museo Tin Marín,4,3,13.698799,-89.208925,Reused LLM coordinates,True,inside
+Museo de Arte de El Salvador,23,4,13.6927716,-89.2420699,Reused LLM coordinates,True,inside
+Museo de Historia Natural,2,2,13.6755025,-89.1973461,Human-data reviewed coordinates,True,inside
+Museo del Ferrocarril,1,1,13.7007333,-89.1775052,Human-data reviewed coordinates,True,inside
+Nomada,1,1,,,,,unresolved
+Novo Aparthotel,2,2,,,,,unresolved
+Palacio Nacional,20,7,13.6977245,-89.1918089,Reused LLM coordinates,True,inside
+Parque Balboa,4,2,13.6391052,-89.1889179,Reused LLM coordinates,True,inside
+Parque Bicentenario,6,4,13.690728,-89.2536233,Reused LLM coordinates,False,outside
+Parque Cuscatlán,3,3,13.698802,-89.206713,Reused LLM coordinates,True,inside
+Parque El Principito,1,1,13.679984,-89.263427,Human-data reviewed coordinates,False,outside
+Parque Nacional El Boquerón,3,3,13.7349697,-89.2794963,Reused LLM coordinates,False,outside
+Parque Natural Walter Thilo Deininger,1,1,,,,,unresolved
+Parque Pancho Lara,1,1,13.6811606,-89.2094611,Human-data reviewed coordinates,True,inside
+Parque Saburo Hirao,4,2,13.6773253,-89.1959898,Reused LLM coordinates,True,inside
+Parque Zoológico Nacional,6,2,13.6843229,-89.1952627,Human-data reviewed coordinates,True,inside
+Parque de los Pericos,1,1,,,,,unresolved
+Pasaje Los Héroes,2,1,14.0124577,-89.558724,Human-data reviewed coordinates,False,outside
+Paseo El Carmen,1,1,13.6752757,-89.2856972,Reused LLM coordinates,False,outside
+Paseo General Escalón,7,2,13.7041756,-89.255376,Reused LLM coordinates,True,inside
+Picnic Steakhouse,1,1,13.7098448,-89.2822616,Human-data reviewed coordinates,False,outside
+Plaza Futura,5,2,13.7082145,-89.2409167,Reused LLM coordinates,True,inside
+Plaza Gerardo Barrios,8,5,13.697617,-89.1911714,Reused LLM coordinates,True,inside
+Plaza Libertad,8,4,13.6974443,-89.189405,Reused LLM coordinates,True,inside
+Plaza Merliot,2,2,13.6788568,-89.2767113,Human-data reviewed coordinates,False,outside
+Plaza Morazán,2,1,13.6993168,-89.1903383,Reused LLM coordinates,True,inside
+Plaza Mundo,1,1,13.701302,-89.2244449,Reused LLM coordinates,True,inside
+Plaza Villavicencio,2,2,13.703532,-89.247144,Human-data reviewed coordinates,True,inside
+Plaza Volcán,1,1,13.71559,-89.2782866,Human-data reviewed coordinates,False,outside
+Plaza de la Salud,1,1,13.700226,-89.204852,Human-data reviewed coordinates,True,inside
+Portal de Occidente,1,1,13.697578,-89.1898729,Human-data reviewed coordinates,True,inside
+Potonico,1,1,13.9646624,-88.891664,Human-data reviewed coordinates,False,outside
+Presidente Plaza,1,1,13.6912505,-89.2405061,Reused LLM coordinates,True,inside
+Puerta del Diablo,5,5,13.625119,-89.1901036,Reused LLM coordinates,False,outside
+Quality Real Hotel Aeropuerto San Salvador,2,2,,,,,unresolved
+Ramada Inn,2,2,13.7021039,-89.2396731,Human-data reviewed coordinates,True,inside
+Real Comfort Inn,1,1,,,,,unresolved
+Redondel Masferrer,5,2,13.70356,-89.24989,Reused LLM coordinates,True,inside
+Republik Bar,1,1,13.6930018,-89.2359963,Human-data reviewed coordinates,True,inside
+Restaurante Basilea,1,1,13.6928709,-89.2370479,Human-data reviewed coordinates,True,inside
+Restaurante Chileno Hey,1,1,,,,,unresolved
+Restaurante Pueblo Viejo,1,1,13.3435511,-88.1467454,Human-data reviewed coordinates,False,outside
+Restaurante los ranchos,2,2,13.6966217,-89.2380677,Human-data reviewed coordinates,True,inside
+Río Acelhuate,4,2,13.8582906,-89.179905,Human-data reviewed coordinates,False,outside
+San Antonio River,1,1,,,,,unresolved
+San Jacinto,6,2,13.9725877,-89.4685006,Reused LLM coordinates,False,outside
+San Juan Opico,1,1,13.8764033,-89.3584546,Human-data reviewed coordinates,False,outside
+San Luis,4,2,13.7692003,-89.5885049,Reused LLM coordinates,False,outside
+San Marcos,2,2,13.6578749,-89.1829957,Reused LLM coordinates,False,outside
+San Martin,1,1,13.7386182,-89.055216,Human-data reviewed coordinates,False,outside
+Sanborns Multiplaza,1,1,,,,,unresolved
+Santa Elena,8,2,13.3816098,-88.4115828,Reused LLM coordinates,False,outside
+Santa Tecla,17,5,13.673752,-89.2885987,Reused LLM coordinates,False,outside
+Scape,3,2,13.70441,-89.222035,Human-data reviewed coordinates,True,inside
+Sheraton Presidente San Salvador,7,3,,,,,unresolved
+Shopping center los Heroés,2,2,13.7130981,-89.2038937,Human-data reviewed coordinates,True,inside
+Siesta Casino-Hotel,1,1,,,,,unresolved
+Sitio del Niño,1,1,13.8002201,-89.3521211,Human-data reviewed coordinates,False,outside
+Sonsonate,2,1,13.7115105,-89.6605842,Human-data reviewed coordinates,False,outside
+Sopón Zacamil,1,1,13.726628,-89.200518,Human-data reviewed coordinates,False,outside
+Soyapango,12,5,13.7037442,-89.1500703,Reused LLM coordinates,False,outside
+Squirrel Eye Brewing,1,1,13.6885841,-89.2414552,Human-data reviewed coordinates,True,inside
+Suchitoto,2,2,13.9367228,-89.0259345,Human-data reviewed coordinates,False,outside
+Suites Las Palmas Aparthotel,1,1,13.691294,-89.237744,Human-data reviewed coordinates,True,inside
+Supreme court of justice,2,1,13.706696,-89.198516,Human-data reviewed coordinates,True,inside
+Tabernáculo Bíblico Bautista Amigos de Israel,2,1,13.7131169,-89.2236111,Human-data reviewed coordinates,True,inside
+Tamarindo,2,2,13.2453015,-88.644611,Human-data reviewed coordinates,False,outside
+Teatro Nacional,16,6,13.6986371,-89.1903826,Reused LLM coordinates,True,inside
+Teatro Presidente,3,2,13.6933695,-89.2414357,Reused LLM coordinates,True,inside
+Temple of Santo Domingo,1,1,,,,,unresolved
+Terminal Plaza Amanecer,4,2,13.695521,-89.139746,Human-data reviewed coordinates,False,outside
+Terminal de Autobuses del Sur,2,1,,,,,unresolved
+Terminal de Occidente,5,2,13.6936382,-89.2192653,Human-data reviewed coordinates,True,inside
+Terminal de Oriente,6,2,13.3433662,-88.4294567,Reused LLM coordinates,False,outside
+The Bunker Bar,1,1,13.691331,-89.237046,Human-data reviewed coordinates,True,inside
+The Cerrón Grande Reservoir,1,1,,,,,unresolved
+The French School,1,1,,,,,unresolved
+The International School of San Salvador,1,1,,,,,unresolved
+Torre Alisios 115,1,1,13.6948583,-89.2368187,Human-data reviewed coordinates,True,inside
+Torre El Pedregal,1,1,13.6807227,-89.2471331,Human-data reviewed coordinates,False,outside
+Torre Futura,2,2,13.7086313,-89.2408562,Reused LLM coordinates,True,inside
+Torre Millenium,1,1,,,,,unresolved
+Torre Roble,1,1,,,,,unresolved
+Torre Terra Alta,1,1,13.7034072,-89.2526767,Human-data reviewed coordinates,True,inside
+Universidad Centroamericana José Simeón Cañas,2,2,13.6806499,-89.2358773,Human-data reviewed coordinates,False,outside
+Universidad de El Salvador,2,1,13.7193765,-89.2029235,Reused LLM coordinates,True,inside
+Usulután,1,1,13.4324703,-88.5398358,Human-data reviewed coordinates,False,outside
+Valle de las Hamacas,1,1,,,,,unresolved
+Verapaz,1,1,13.6598632,-88.8723119,Human-data reviewed coordinates,False,outside
+Vista Hermosa,1,1,13.5596315,-89.6852897,Human-data reviewed coordinates,False,outside
+Volcán de San Salvador,15,6,13.731222,-89.289788,Reused LLM coordinates,False,outside
+World Trade Center,5,2,13.7085238,-89.2416049,Reused LLM coordinates,True,inside
+Ximenas Guest House,2,2,,,,,unresolved
+Zacamil,6,2,13.727626,-89.203684,Human-data reviewed coordinates,False,outside
+Zona 2 Alcadia de San Salvador centro,1,1,13.712807,-89.210014,Human-data reviewed coordinates,True,inside
+Zona Rosa,70,7,13.689979,-89.239494,Reused LLM coordinates,True,inside
+Zone 3 municipality of san salvador centro,2,1,,,,,unresolved
+el restaurante kuskatan,1,1,,,,,unresolved
+ministry of labor and social welfare,1,1,,,,,unresolved
+the Banco Azteca Center,1,1,,,,,unresolved
+the Banco Promerica Financial Center,1,1,,,,,unresolved
+the Channel 2 & 4 Studio Center,1,1,,,,,unresolved
+the Channel 6 Studio Center,1,1,,,,,unresolved
+the Gulf of Fonseca,2,2,,,,,unresolved
+the HSBC Central Office,1,1,,,,,unresolved
+the Lempa River,1,1,,,,,unresolved
+the Ministry of Public Works,1,1,13.691426,-89.237536,Human-data reviewed coordinates,True,inside
+the Ministry of Tourism,1,1,,,,,unresolved
+the National Museum of Science and Industry,1,1,,,,,unresolved
+the Ruta de las Flores,2,2,,,,,unresolved
