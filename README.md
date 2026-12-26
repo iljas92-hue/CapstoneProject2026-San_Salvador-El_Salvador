@@ -32,35 +32,25 @@ The cleaned Notebook contains 1.440 descriptions, covering 16 perspectives, 18 m
 
 
 
-Model label in dataset			configurations		descriptions
+| Model label in the dataset | Configurations | Descriptions |
 
-\----------------------------------------------------------------------------
+| --- | ---: | ---: |
 
-gpt-5.5					8			640
+| gpt-5.5 | 8 | 640 |
 
-\----------------------------------------------------------------------------
+| claude-opus-4-8 | 4 | 320 |
 
-claude-opus-4.8				8			320
+| gemini-3.5-flash | 4 | 320 |
 
-\----------------------------------------------------------------------------
+| Mistral-Large-3 | 1 | 80 |
 
-gemini-3.5-flash			4			320
-
-\----------------------------------------------------------------------------
-
-Mistral-Large-3				1			80
-
-\----------------------------------------------------------------------------
-
-sonar-reasoning-pro			1			80	
-
-\----------------------------------------------------------------------------
+| sonar-reasoning-pro | 1 | 80 |
 
 
 
 GPT configurations include four temperature Settings without reasoning and four reasoning effort Settings. Claude and Gemini each include four reasoning effort Settings.
 
-The workbook records the perspectives, temperature, reasoning effort, Repetition, description, and reported token usage. Empty configuration fields mean that no value is recorded for that Parameter. 
+The workbook records the perspectives, temperature, reasoning effort, Repetition, description, and reported token usage. Empty configuration fields mean that no value is recorded for that Parameter.
 
 
 
@@ -447,6 +437,4 @@ Visit Latin America
 
 
 Wikivoyage: San Salvador
-
-
 
